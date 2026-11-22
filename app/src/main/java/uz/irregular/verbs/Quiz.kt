@@ -19,6 +19,10 @@ enum class Mode(val title: String, val desc: String, val types: List<QType>) {
 /**
  * Bitta savol.
  * options bo'sh bo'lsa — yoziladigan savol (labels bo'yicha maydonlar), aks holda variantli.
+ *
+ * promptPron  — savol so'zining talaffuzi, masalan "[gou]"
+ * correctPron — to'g'ri javobning talaffuzi, masalan "[vent]"
+ * optionPron  — variantlar talaffuzi (options bilan bir xil tartibda)
  */
 class Question(
     val verb: Verb,
@@ -28,7 +32,10 @@ class Question(
     val labels: List<String>,
     val accepted: List<List<String>>,
     val options: List<String>,
-    val correct: String
+    val correct: String,
+    val promptPron: String = "",
+    val correctPron: String = "",
+    val optionPron: List<String> = emptyList()
 ) {
     fun check(input: List<String>): Boolean {
         if (options.isNotEmpty()) return input.firstOrNull() == correct
@@ -53,13 +60,6 @@ object Quiz {
         "We have ___ (%s) it before."
     )
 
-    /** Oddiy (regular) -ed shakl — chalg'ituvchi variant sifatida ishlatiladi */
-    private fun reg(v: String): String = when {
-        v.endsWith("e") -> v + "d"
-        v.length > 1 && v.endsWith("y") && v[v.length - 2] !in "aeiou" -> v.dropLast(1) + "ied"
-        else -> v + "ed"
-    }
-
     private fun disp(s: String) = s.replace("/", " / ")
 
     /** "was/were" -> ["was", "were", "was/were", "was / were"] */
@@ -68,7 +68,13 @@ object Quiz {
         return (parts + s.lowercase() + disp(s).lowercase()).distinct()
     }
 
-    private fun options(correct: String, priority: List<String>, pool: List<String>): List<String> {
+    /** Variantlar va ularning talaffuzi. form: 1/2/3 yoki 0 (talaffuz kerak emas). */
+    private fun options(
+        correct: String,
+        priority: List<String>,
+        pool: List<String>,
+        form: Int
+    ): Pair<List<String>, List<String>> {
         val bad = acc(correct).toSet()
         fun ok(p: String) = acc(p).none { it in bad }
         val res = LinkedHashSet<String>()
@@ -81,7 +87,10 @@ object Quiz {
             if (ok(p)) res.add(p)
         }
         res.add(correct)
-        return res.map { disp(it) }.shuffled()
+        val list = res.shuffled()
+        val shown = list.map { disp(it) }
+        val prons = list.map { if (form == 0) "" else Pron.br(it, form) }
+        return Pair(shown, prons)
     }
 
     fun generate(mode: Mode, count: Int, pool: List<Verb>): List<Question> {
@@ -90,64 +99,82 @@ object Quiz {
         return verbs.take(count).map { make(mode.types.random(), it) }
     }
 
-    private fun make(t: QType, v: Verb): Question = when (t) {
-        QType.TYPE_V2 -> Question(
-            v, "Past Simple (V2) ni yozing", v.v1, "(${v.uz})",
-            listOf("V2"), listOf(acc(v.v2)), emptyList(), disp(v.v2)
-        )
+    private fun make(t: QType, v: Verb): Question {
+        val p1 = Pron.br(v.v1, 1)
+        val p2 = Pron.br(v.v2, 2)
+        val p3 = Pron.br(v.v3, 3)
+        val fake = Pron.regular(v.v1)
 
-        QType.TYPE_V3 -> Question(
-            v, "Past Participle (V3) ni yozing", v.v1, "(${v.uz})",
-            listOf("V3"), listOf(acc(v.v3)), emptyList(), disp(v.v3)
-        )
-
-        QType.TYPE_BOTH -> Question(
-            v, "V2 va V3 ni yozing", v.v1, "(${v.uz})",
-            listOf("V2 (Past Simple)", "V3 (Past Participle)"),
-            listOf(acc(v.v2), acc(v.v3)), emptyList(),
-            "${disp(v.v2)} · ${disp(v.v3)}"
-        )
-
-        QType.CH_V2 -> Question(
-            v, "Past Simple (V2) ni tanlang", v.v1, "(${v.uz})",
-            emptyList(), emptyList(),
-            options(v.v2, listOf(reg(v.v1), v.v3, v.v1), Verbs.all.map { it.v2 }),
-            disp(v.v2)
-        )
-
-        QType.CH_V3 -> Question(
-            v, "Past Participle (V3) ni tanlang", v.v1, "(${v.uz})",
-            emptyList(), emptyList(),
-            options(v.v3, listOf(reg(v.v1), v.v2, v.v1), Verbs.all.map { it.v3 }),
-            disp(v.v3)
-        )
-
-        QType.MEANING ->
-            if ((0..1).random() == 0) Question(
-                v, "Ma'nosini tanlang", v.v1, "",
-                emptyList(), emptyList(),
-                options(v.uz, emptyList(), Verbs.all.map { it.uz }),
-                disp(v.uz)
-            ) else Question(
-                v, "Inglizcha fe'lni (V1) tanlang", v.uz, "",
-                emptyList(), emptyList(),
-                options(v.v1, emptyList(), Verbs.all.map { it.v1 }),
-                disp(v.v1)
+        return when (t) {
+            QType.TYPE_V2 -> Question(
+                v, "Past Simple (V2) ni yozing", v.v1, "(${v.uz})",
+                listOf("V2"), listOf(acc(v.v2)), emptyList(), disp(v.v2),
+                p1, p2
             )
 
-        QType.SENTENCE ->
-            if ((0..1).random() == 0) Question(
-                v, "Past Simple — gapni to'ldiring",
-                pastSentences.random().format(v.v1), "(${v.uz})",
-                emptyList(), emptyList(),
-                options(v.v2, listOf(reg(v.v1), v.v3, v.v1), Verbs.all.map { it.v2 }),
-                disp(v.v2)
-            ) else Question(
-                v, "Present Perfect — gapni to'ldiring",
-                perfectSentences.random().format(v.v1), "(${v.uz})",
-                emptyList(), emptyList(),
-                options(v.v3, listOf(reg(v.v1), v.v2, v.v1), Verbs.all.map { it.v3 }),
-                disp(v.v3)
+            QType.TYPE_V3 -> Question(
+                v, "Past Participle (V3) ni yozing", v.v1, "(${v.uz})",
+                listOf("V3"), listOf(acc(v.v3)), emptyList(), disp(v.v3),
+                p1, p3
             )
+
+            QType.TYPE_BOTH -> Question(
+                v, "V2 va V3 ni yozing", v.v1, "(${v.uz})",
+                listOf("V2 (Past Simple)", "V3 (Past Participle)"),
+                listOf(acc(v.v2), acc(v.v3)), emptyList(),
+                "${disp(v.v2)} · ${disp(v.v3)}",
+                p1, "$p2  |  $p3"
+            )
+
+            QType.CH_V2 -> {
+                val (o, op) = options(v.v2, listOf(fake, v.v3, v.v1), Verbs.all.map { it.v2 }, 2)
+                Question(
+                    v, "Past Simple (V2) ni tanlang", v.v1, "(${v.uz})",
+                    emptyList(), emptyList(), o, disp(v.v2), p1, p2, op
+                )
+            }
+
+            QType.CH_V3 -> {
+                val (o, op) = options(v.v3, listOf(fake, v.v2, v.v1), Verbs.all.map { it.v3 }, 3)
+                Question(
+                    v, "Past Participle (V3) ni tanlang", v.v1, "(${v.uz})",
+                    emptyList(), emptyList(), o, disp(v.v3), p1, p3, op
+                )
+            }
+
+            QType.MEANING ->
+                if ((0..1).random() == 0) {
+                    val (o, op) = options(v.uz, emptyList(), Verbs.all.map { it.uz }, 0)
+                    Question(
+                        v, "Ma'nosini tanlang", v.v1, "",
+                        emptyList(), emptyList(), o, disp(v.uz), p1, "", op
+                    )
+                } else {
+                    val (o, op) = options(v.v1, emptyList(), Verbs.all.map { it.v1 }, 1)
+                    Question(
+                        v, "Inglizcha fe'lni (V1) tanlang", v.uz, "",
+                        emptyList(), emptyList(), o, disp(v.v1), "", p1, op
+                    )
+                }
+
+            QType.SENTENCE ->
+                if ((0..1).random() == 0) {
+                    val (o, op) = options(v.v2, listOf(fake, v.v3, v.v1), Verbs.all.map { it.v2 }, 2)
+                    Question(
+                        v, "Past Simple — gapni to'ldiring",
+                        pastSentences.random().format(v.v1), "(${v.uz})",
+                        emptyList(), emptyList(), o, disp(v.v2),
+                        "${v.v1} $p1", p2, op
+                    )
+                } else {
+                    val (o, op) = options(v.v3, listOf(fake, v.v2, v.v1), Verbs.all.map { it.v3 }, 3)
+                    Question(
+                        v, "Present Perfect — gapni to'ldiring",
+                        perfectSentences.random().format(v.v1), "(${v.uz})",
+                        emptyList(), emptyList(), o, disp(v.v3),
+                        "${v.v1} $p1", p3, op
+                    )
+                }
+        }
     }
 }

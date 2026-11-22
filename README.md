@@ -24,3 +24,8 @@ Qo'shimcha: fe'llar ro'yxati + qidiruv, savollar soni (10/20/30), eng yaxshi nat
 
 ## APK olish
 GitHub'ga yuklang (push) → **Actions → Build APK** → tugagach pastdagi **Artifacts → IrregularVerbs-APK** ni yuklab oling.
+
+## Talaffuz (v1.1)
+- Har bir fe'l yonida IPA va o'zbekcha o'qilishi: `/ɡəʊ/ (gou)`. Ma'lumotlar: `Pron.kt` (o'zbekcha) va `Ipa.kt` (IPA).
+- Yangi fe'l qo'shsangiz, uning barcha shakllarini `Pron.kt` va `Ipa.kt` ga ham qo'shing.
+- 🔊 tugmasi telefonning matndan nutq (TTS) dvigatelidan foydalanadi.

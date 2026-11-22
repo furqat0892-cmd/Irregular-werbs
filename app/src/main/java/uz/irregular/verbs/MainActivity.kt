@@ -7,6 +7,7 @@ import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
+import android.speech.tts.TextToSpeech
 import android.text.Editable
 import android.text.InputType
 import android.text.TextWatcher
@@ -22,6 +23,7 @@ import android.widget.ProgressBar
 import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
+import java.util.Locale
 
 class MainActivity : Activity() {
 
@@ -48,8 +50,45 @@ class MainActivity : Activity() {
         window.navigationBarColor = cBg
         prefs = getSharedPreferences("verbs", Context.MODE_PRIVATE)
         count = prefs.getInt("count", 20)
+        tts = TextToSpeech(this) { status ->
+            if (status == TextToSpeech.SUCCESS) {
+                val r = tts?.setLanguage(Locale.US)
+                ttsOk = r != null && r != TextToSpeech.LANG_MISSING_DATA &&
+                        r != TextToSpeech.LANG_NOT_SUPPORTED
+            }
+        }
         showMenu()
     }
+
+    override fun onDestroy() {
+        tts?.shutdown()
+        super.onDestroy()
+    }
+
+    // ---------- Ovoz va talaffuz ----------
+
+    private var tts: TextToSpeech? = null
+    private var ttsOk = false
+
+    private fun say(text: String) {
+        if (!ttsOk) {
+            Toast.makeText(
+                this,
+                "Ovoz ishlamayapti: telefon sozlamalarida inglizcha matndan nutq (Google TTS) ni yoqing",
+                Toast.LENGTH_LONG
+            ).show()
+            return
+        }
+        tts?.speak(text.replace("/", ", "), TextToSpeech.QUEUE_FLUSH, null, "v")
+    }
+
+    private fun sayVerb(v: Verb) = say("${v.v1}, ${v.v2}, ${v.v3}")
+
+    private fun disp(s: String) = s.replace("/", " / ")
+
+    /** Uch qator: so'z + talaffuzi (IPA va o'zbekcha o'qilishi) */
+    private fun triple(v: Verb): String =
+        "${v.v1}  ${Pron.br(v.v1, 1)}\n${disp(v.v2)}  ${Pron.br(v.v2, 2)}\n${disp(v.v3)}  ${Pron.br(v.v3, 3)}"
 
     @Suppress("DEPRECATION")
     override fun onBackPressed() {
@@ -170,8 +209,13 @@ class MainActivity : Activity() {
 
         val list = box { showList() }
         list.addView(tv("Fe'llar ro'yxati", 17f, cText, true))
-        list.addView(tv("V1 · V2 · V3 jadvali va qidiruv", 13f, cMuted), lp(2))
+        list.addView(tv("V1 · V2 · V3 jadvali, talaffuz, ovoz va qidiruv", 13f, cMuted), lp(2))
         col.addView(list, lp(18))
+
+        val help = box { showHelp() }
+        help.addView(tv("Talaffuz qo'llanmasi", 17f, cText, true))
+        help.addView(tv("Belgilar qanday o'qilishi", 13f, cMuted), lp(2))
+        col.addView(help, lp(10))
 
         setContentView(page(col))
     }
@@ -217,11 +261,23 @@ class MainActivity : Activity() {
         pc.gravity = Gravity.CENTER_HORIZONTAL
         pc.addView(tv(q.kind, 13f, cAccent, false, true), lp())
         pc.addView(tv(q.prompt, 28f, cText, true, true), lp(12))
+        if (q.promptPron.isNotEmpty()) pc.addView(tv(q.promptPron, 17f, cAccent, false, true), lp(4))
         if (q.hint.isNotEmpty()) pc.addView(tv(q.hint, 15f, cMuted, false, true), lp(6))
+        val speak = tv("🔊 Eshitish", 15f, cAccent, true, true)
+        speak.setPadding(dp(12), dp(10), dp(12), dp(4))
+        pc.addView(speak, lp(6))
         col.addView(pc, lp(18))
 
         val fb = tv("", 16f, cText, true, true)
         fb.visibility = View.GONE
+        val detail = tv("", 14f, cMuted, false, false)
+        detail.visibility = View.GONE
+        detail.setPadding(dp(8), dp(10), dp(8), dp(2))
+        speak.setOnClickListener {
+            if (answered) sayVerb(q.verb)
+            else if (q.promptPron.isNotEmpty()) say(q.verb.v1)
+            else Toast.makeText(this, "Javob bergach eshitasiz", Toast.LENGTH_SHORT).show()
+        }
         val next = btn(if (i + 1 < qs.size) "Keyingisi →" else "Natijani ko'rish", cAccent, cBg, 17f)
         next.visibility = View.GONE
         next.setOnClickListener {
@@ -239,17 +295,22 @@ class MainActivity : Activity() {
                 set.add(q.verb.v1)
             }
             prefs.edit().putStringSet("wrong", set).apply()
-            fb.text = if (ok) "To'g'ri! ✓" else "Xato ✗   To'g'ri javob: ${q.correct}"
+            val cp = if (q.correctPron.isEmpty()) "" else "\n${q.correctPron}"
+            fb.text = if (ok) "To'g'ri! ✓   ${q.correct}$cp" else "Xato ✗   To'g'ri javob: ${q.correct}$cp"
             fb.setTextColor(if (ok) Color.parseColor("#4ADE80") else Color.parseColor("#F87171"))
             fb.visibility = View.VISIBLE
+            detail.text = triple(q.verb)
+            detail.visibility = View.VISIBLE
+            sayVerb(q.verb)
             next.visibility = View.VISIBLE
         }
 
         if (q.options.isNotEmpty()) {
             // Variantli savol
             val bs = ArrayList<Button>()
-            for (o in q.options) {
-                val b = btn(o, cCard, cText, 18f)
+            for ((oi, o) in q.options.withIndex()) {
+                val op = q.optionPron.getOrNull(oi) ?: ""
+                val b = btn(if (op.isEmpty()) o else "$o\n$op", cCard, cText, 18f)
                 b.background = rounded(cCard, 14, cLine)
                 bs.add(b)
                 b.setOnClickListener {
@@ -313,6 +374,7 @@ class MainActivity : Activity() {
         }
 
         col.addView(fb, lp(18))
+        col.addView(detail, lp(6))
         col.addView(next, lp(12))
 
         setContentView(page(col))
@@ -349,8 +411,10 @@ class MainActivity : Activity() {
                     "${v.v1}  →  ${v.v2.replace("/", " / ")}  →  ${v.v3.replace("/", " / ")}",
                     16f, cText, true
                 )
-                b.addView(r, lp(if (k == 0) 0 else 8))
+                b.addView(r, lp(if (k == 0) 0 else 14))
                 b.addView(tv(v.uz, 12f, cMuted), lp(0))
+                b.addView(tv(triple(v), 13f, cAccent), lp(4))
+                r.setOnClickListener { sayVerb(v) }
             }
             col.addView(b, lp(8))
         }
@@ -363,6 +427,53 @@ class MainActivity : Activity() {
         menu.setOnClickListener { showMenu() }
         col.addView(menu, lp(10))
 
+        setContentView(page(col))
+    }
+
+    // ---------- Talaffuz qo'llanmasi ----------
+
+    private fun showHelp() {
+        onMenu = false
+        val col = vertical()
+        val back = tv("← Menyu", 15f, cAccent, true)
+        back.setOnClickListener { showMenu() }
+        col.addView(back, lp())
+        col.addView(tv("Talaffuz qo'llanmasi", 24f, cText, true), lp(10))
+        col.addView(
+            tv(
+                "Har bir fe'l yonida ikki xil yozuv bor:\n" +
+                        "/ɡəʊ/ — xalqaro transkripsiya (IPA)\n" +
+                        "(gou) — o'zbekcha harflarda o'qilishi\n\n" +
+                        "O'zbekcha o'qilish taxminiy: ingliz tovushlariga eng yaqin o'zbek harflari tanlangan.",
+                15f, cMuted
+            ), lp(10)
+        )
+
+        val b = box()
+        val rows = listOf(
+            "ey" to "«ey» kabi — make → meyk",
+            "ou" to "«o'u» kabi, cho'zib — go → gou",
+            "ay" to "«ay» kabi — buy → bay",
+            "ö" to "«yo/ö» oralig'idagi cho'ziq tovush — learn → lörn",
+            "e" to "«e» va «a» oralig'idagi ochiq tovush — sat → set",
+            "θ" to "til uchini tishlar orasiga qo'yib «s» ga o'xshash — think → θink",
+            "v" to "inglizcha «w» — lablarni dumaloq qilib: was → voz",
+            "a" to "qisqa, «a»ga yaqin — come → kam",
+            "🔊" to "telefon ovozi bilan o'qib beradi (savolda va ro'yxatda)"
+        )
+        rows.forEachIndexed { k, (sym, txt) ->
+            val r = LinearLayout(this)
+            r.orientation = LinearLayout.HORIZONTAL
+            r.addView(tv(sym, 18f, cAccent, true), LinearLayout.LayoutParams(dp(44), WRAP))
+            r.addView(tv(txt, 14f, cText), LinearLayout.LayoutParams(0, WRAP, 1f))
+            b.addView(r, lp(if (k == 0) 0 else 10))
+        }
+        col.addView(b, lp(8))
+
+        val menu = btn("Menyu", cCard, cText, 17f)
+        menu.background = rounded(cCard, 14, cLine)
+        menu.setOnClickListener { showMenu() }
+        col.addView(menu, lp(18))
         setContentView(page(col))
     }
 
@@ -403,7 +514,7 @@ class MainActivity : Activity() {
                 if (q.isNotEmpty() && !(v.v1.contains(q) || v.v2.contains(q) || v.v3.contains(q) ||
                             v.uz.lowercase().contains(q))
                 ) continue
-                val b = box()
+                val b = box { sayVerb(v) }
                 val r = LinearLayout(this)
                 r.orientation = LinearLayout.HORIZONTAL
                 r.addView(tv(v.v1, 16f, cText, true), LinearLayout.LayoutParams(0, WRAP, 1f))
@@ -413,7 +524,13 @@ class MainActivity : Activity() {
                     LinearLayout.LayoutParams(0, WRAP, 1.2f)
                 )
                 b.addView(r, lp())
-                b.addView(tv(v.uz, 13f, cMuted), lp(2))
+                b.addView(tv(v.uz + "   🔊", 13f, cMuted), lp(2))
+                b.addView(
+                    tv(
+                        "${Pron.br(v.v1, 1)}\n${Pron.br(v.v2, 2)}\n${Pron.br(v.v3, 3)}",
+                        13f, cAccent
+                    ), lp(4)
+                )
                 listCol.addView(b, lp(8))
             }
         }
