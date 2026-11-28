@@ -29,3 +29,10 @@ GitHub'ga yuklang (push) → **Actions → Build APK** → tugagach pastdagi **A
 - Har bir fe'l yonida IPA va o'zbekcha o'qilishi: `/ɡəʊ/ (gou)`. Ma'lumotlar: `Pron.kt` (o'zbekcha) va `Ipa.kt` (IPA).
 - Yangi fe'l qo'shsangiz, uning barcha shakllarini `Pron.kt` va `Ipa.kt` ga ham qo'shing.
 - 🔊 tugmasi telefonning matndan nutq (TTS) dvigatelidan foydalanadi.
+
+## So'zlar testi (Word List, v1.2)
+- Round Up 2 oxiridagi Word List (158–159-betlar), 426 ta so'z, A–Z harflar bo'yicha.
+- Har bir harf alohida test; savol turlari: Aralash, EN→UZ, UZ→EN, Yozish. Inglizcha so'zlar qizil rangda.
+- Ma'lumotlar: `app/src/main/assets/words.txt`, format: `Harf|Inglizcha|O'zbekcha|IPA|O'zbekcha o'qilishi`.
+  Tarjima yoki talaffuzni shu faylda o'zgartirish yoki yangi qator qo'shish mumkin (kod o'zgarmaydi).
+- Dastur logikasi: `Words.kt`, ekranlar: `MainActivity.kt` (showWordMenu / showWordQuestion / showWordResult).

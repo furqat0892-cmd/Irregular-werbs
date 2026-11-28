@@ -50,6 +50,7 @@ class MainActivity : Activity() {
         window.navigationBarColor = cBg
         prefs = getSharedPreferences("verbs", Context.MODE_PRIVATE)
         count = prefs.getInt("count", 20)
+        Words.load(this)
         tts = TextToSpeech(this) { status ->
             if (status == TextToSpeech.SUCCESS) {
                 val r = tts?.setLanguage(Locale.US)
@@ -92,8 +93,11 @@ class MainActivity : Activity() {
 
     @Suppress("DEPRECATION")
     override fun onBackPressed() {
-        if (onMenu) super.onBackPressed() else showMenu()
+        if (onMenu) super.onBackPressed() else (backAction ?: { showMenu() })()
     }
+
+    /** "Orqaga" tugmasi bosilganda qaysi ekranga qaytish (null = bosh menyu) */
+    private var backAction: (() -> Unit)? = null
 
     // ---------- Yordamchi funksiyalar ----------
 
@@ -173,6 +177,7 @@ class MainActivity : Activity() {
 
     private fun showMenu() {
         onMenu = true
+        backAction = null
         val col = vertical()
         col.addView(tv("Irregular Verbs", 30f, cAccent, true))
         col.addView(tv("Noto'g'ri fe'llar testi · ${Verbs.all.size} ta fe'l", 14f, cMuted), lp(4))
@@ -207,10 +212,18 @@ class MainActivity : Activity() {
             col.addView(c, lp(10))
         }
 
+        val wc = box { showWordMenu() }
+        wc.addView(tv("So'zlar testi (Word List)", 17f, cText, true))
+        wc.addView(
+            tv("Round Up 2 lug'ati: A–Z harflar bo'yicha, ${Words.all.size} ta so'z, talaffuz bilan", 13f, cMuted),
+            lp(2)
+        )
+        col.addView(wc, lp(18))
+
         val list = box { showList() }
         list.addView(tv("Fe'llar ro'yxati", 17f, cText, true))
         list.addView(tv("V1 · V2 · V3 jadvali, talaffuz, ovoz va qidiruv", 13f, cMuted), lp(2))
-        col.addView(list, lp(18))
+        col.addView(list, lp(10))
 
         val help = box { showHelp() }
         help.addView(tv("Talaffuz qo'llanmasi", 17f, cText, true))
@@ -425,6 +438,305 @@ class MainActivity : Activity() {
         val menu = btn("Menyu", cCard, cText, 17f)
         menu.background = rounded(cCard, 14, cLine)
         menu.setOnClickListener { showMenu() }
+        col.addView(menu, lp(10))
+
+        setContentView(page(col))
+    }
+
+    // ---------- So'zlar testi (Word List) ----------
+
+    private val cEn = Color.parseColor("#EF4444")      // inglizcha so'zlar — qizil
+    private val cEnSoft = Color.parseColor("#F87171")  // inglizcha talaffuz — och qizil
+
+    private fun letterTitle(key: String) = when (key) {
+        "*" -> "Hamma harflar (aralash)"
+        "!" -> "Xato so'zlar"
+        else -> "$key harfi"
+    }
+
+    private fun showWordMenu() {
+        onMenu = false
+        backAction = { showMenu() }
+        val col = vertical()
+        val back = tv("← Menyu", 15f, cAccent, true)
+        back.setOnClickListener { showMenu() }
+        col.addView(back, lp())
+        col.addView(tv("So'zlar testi", 26f, cText, true), lp(10))
+        col.addView(
+            tv("Word List · ${Words.all.size} ta so'z. Inglizcha so'zlar qizil rangda.", 13f, cMuted),
+            lp(4)
+        )
+        if (Words.all.isEmpty()) {
+            col.addView(tv("So'zlar fayli (assets/words.txt) topilmadi.", 15f, cRed), lp(20))
+            setContentView(page(col))
+            return
+        }
+
+        col.addView(tv("Savol turi", 13f, cMuted), lp(20))
+        val types = listOf("Aralash", "EN→UZ", "UZ→EN", "Yozish")
+        val cur = prefs.getInt("wtype", 0)
+        val row = LinearLayout(this)
+        row.orientation = LinearLayout.HORIZONTAL
+        types.forEachIndexed { idx, name ->
+            val sel = idx == cur
+            val b = btn(name, if (sel) cAccent else cCard, if (sel) cBg else cText, 13f)
+            b.setOnClickListener {
+                prefs.edit().putInt("wtype", idx).apply()
+                showWordMenu()
+            }
+            val p = LinearLayout.LayoutParams(0, dp(44), 1f)
+            p.rightMargin = dp(6)
+            row.addView(b, p)
+        }
+        col.addView(row, lp(8))
+
+        col.addView(tv("Harfni tanlang (ostida so'zlar soni)", 13f, cMuted), lp(20))
+        val letters = Words.all.map { it.letter }.distinct()
+        letters.chunked(5).forEach { chunk ->
+            val r = LinearLayout(this)
+            r.orientation = LinearLayout.HORIZONTAL
+            for (L in chunk) {
+                val n = Words.all.count { it.letter == L }
+                val best = prefs.getInt("wbest_$L", -1)
+                val b = btn("$L\n$n", cCard, cText, 17f)
+                b.background = rounded(cCard, 14, if (best >= 90) cGreen else cLine)
+                b.setOnClickListener { startWordQuiz(L) }
+                val p = LinearLayout.LayoutParams(0, dp(66), 1f)
+                p.rightMargin = dp(6)
+                r.addView(b, p)
+            }
+            for (k in chunk.size until 5) {
+                val p = LinearLayout.LayoutParams(0, dp(66), 1f)
+                p.rightMargin = dp(6)
+                r.addView(View(this), p)
+            }
+            col.addView(r, lp(6))
+        }
+
+        val allCard = box { startWordQuiz("*") }
+        allCard.addView(tv("Hamma harflar (aralash)", 17f, cText, true))
+        allCard.addView(tv("Tasodifiy $count ta so'z", 13f, cMuted), lp(2))
+        col.addView(allCard, lp(18))
+
+        val wn = prefs.getStringSet("wwrong", emptySet())!!.size
+        val wrongCard = box { startWordQuiz("!") }
+        wrongCard.addView(tv("Xato so'zlar", 17f, cText, true))
+        wrongCard.addView(tv("Oldin xato qilgan so'zlaringiz: $wn ta", 13f, cMuted), lp(2))
+        col.addView(wrongCard, lp(10))
+
+        setContentView(page(col))
+    }
+
+    private fun startWordQuiz(key: String) {
+        val all = Words.all
+        val pool: List<Word> = when (key) {
+            "*" -> all.shuffled().take(count)
+            "!" -> {
+                val w = prefs.getStringSet("wwrong", emptySet())!!
+                all.filter { it.en in w }.shuffled()
+            }
+            else -> all.filter { it.letter == key }.shuffled()
+        }
+        if (pool.isEmpty()) {
+            Toast.makeText(this, "Hozircha xato so'z yo'q — avval harf testini yeching!", Toast.LENGTH_LONG).show()
+            return
+        }
+        val t = prefs.getInt("wtype", 0)
+        val qs = pool.map { Words.make(it, if (t == 0) (0..2).random() else t - 1, all) }
+        showWordQuestion(key, qs, 0, 0, mutableListOf())
+    }
+
+    private fun showWordQuestion(key: String, qs: List<WQuestion>, i: Int, score: Int, wrong: MutableList<Word>) {
+        onMenu = false
+        backAction = { showWordMenu() }
+        val q = qs[i]
+        var answered = false
+        var now = score
+
+        val col = vertical()
+
+        val head = LinearLayout(this)
+        head.orientation = LinearLayout.HORIZONTAL
+        head.addView(
+            tv("${letterTitle(key)} · ${i + 1} / ${qs.size}", 14f, cMuted),
+            LinearLayout.LayoutParams(0, WRAP, 1f)
+        )
+        head.addView(tv("✔ $score", 14f, cAccent, true))
+        col.addView(head, lp())
+
+        val bar = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal)
+        bar.max = qs.size
+        bar.progress = i
+        col.addView(bar, lp(8, dp(8)))
+
+        val pc = box()
+        pc.gravity = Gravity.CENTER_HORIZONTAL
+        pc.addView(tv(q.title, 13f, cAccent, false, true), lp())
+        if (q.kind == 0) {
+            pc.addView(tv(q.prompt, 32f, cEn, true, true), lp(12))
+            pc.addView(tv(q.promptPron, 17f, cEnSoft, false, true), lp(4))
+        } else {
+            pc.addView(tv(q.prompt, 26f, cText, true, true), lp(12))
+        }
+        val speak = tv("🔊 Eshitish", 15f, cAccent, true, true)
+        speak.setPadding(dp(12), dp(10), dp(12), dp(4))
+        pc.addView(speak, lp(6))
+        col.addView(pc, lp(18))
+
+        val fb = tv("", 16f, cText, true, true)
+        fb.visibility = View.GONE
+        val dEn = tv(q.w.en, 22f, cEn, true, true)
+        val dPr = tv(q.w.pron(), 16f, cEnSoft, false, true)
+        val dUz = tv(q.w.uz, 14f, cMuted, false, true)
+        val dBox = vertical()
+        dBox.addView(dEn)
+        dBox.addView(dPr, lp(2))
+        dBox.addView(dUz, lp(2))
+        dBox.visibility = View.GONE
+
+        speak.setOnClickListener {
+            if (q.kind == 0 || answered) say(q.w.en)
+            else Toast.makeText(this, "Javob bergach eshitasiz", Toast.LENGTH_SHORT).show()
+        }
+
+        val next = btn(if (i + 1 < qs.size) "Keyingisi →" else "Natijani ko'rish", cAccent, cBg, 17f)
+        next.visibility = View.GONE
+        next.setOnClickListener {
+            if (i + 1 < qs.size) showWordQuestion(key, qs, i + 1, now, wrong)
+            else showWordResult(key, qs.size, now, wrong)
+        }
+
+        fun afterAnswer(ok: Boolean) {
+            answered = true
+            if (ok) now++ else wrong.add(q.w)
+            val set = prefs.getStringSet("wwrong", emptySet())!!.toMutableSet()
+            if (ok) {
+                if (key == "!") set.remove(q.w.en)
+            } else {
+                set.add(q.w.en)
+            }
+            prefs.edit().putStringSet("wwrong", set).apply()
+            fb.text = when {
+                ok -> "To'g'ri! ✓"
+                q.kind == 0 -> "Xato ✗   To'g'ri javob: ${q.correct}"
+                else -> "Xato ✗"
+            }
+            fb.setTextColor(if (ok) Color.parseColor("#4ADE80") else Color.parseColor("#F87171"))
+            fb.visibility = View.VISIBLE
+            dBox.visibility = View.VISIBLE
+            next.visibility = View.VISIBLE
+            say(q.w.en)
+        }
+
+        if (q.options.isNotEmpty()) {
+            val bs = ArrayList<Button>()
+            for ((oi, o) in q.options.withIndex()) {
+                val op = q.optionPron.getOrNull(oi) ?: ""
+                val b = btn(if (op.isEmpty()) o else "$o\n$op", cCard, if (q.optionsEn) cEn else cText, 18f)
+                b.background = rounded(cCard, 14, cLine)
+                bs.add(b)
+                b.setOnClickListener {
+                    if (answered) return@setOnClickListener
+                    val ok = q.check(o)
+                    for (k in q.options.indices) {
+                        if (q.options[k] == q.correct) {
+                            bs[k].background = rounded(cGreen, 14)
+                            bs[k].setTextColor(Color.WHITE)
+                        }
+                    }
+                    if (!ok) {
+                        b.background = rounded(cRed, 14)
+                        b.setTextColor(Color.WHITE)
+                    }
+                    afterAnswer(ok)
+                }
+                col.addView(b, lp(10))
+            }
+        } else {
+            val imm = getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager
+            val e = EditText(this)
+            e.hint = "Inglizcha so'z"
+            e.setHintTextColor(cMuted)
+            e.setTextColor(cEn)
+            e.textSize = 22f
+            e.background = rounded(cCard, 14, cLine)
+            e.setPadding(dp(16), dp(12), dp(16), dp(12))
+            e.setSingleLine(true)
+            e.inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
+            e.imeOptions = EditorInfo.IME_ACTION_DONE
+            val check = btn("Tekshirish", cAccent, cBg, 17f)
+
+            fun doCheck() {
+                if (answered) return
+                val s = e.text.toString().trim()
+                if (s.isEmpty()) {
+                    Toast.makeText(this, "Javobni yozing", Toast.LENGTH_SHORT).show()
+                    return
+                }
+                e.isEnabled = false
+                imm.hideSoftInputFromWindow(col.windowToken, 0)
+                check.visibility = View.GONE
+                afterAnswer(q.check(s))
+            }
+            e.setOnEditorActionListener { _, _, _ ->
+                doCheck()
+                true
+            }
+            check.setOnClickListener { doCheck() }
+            col.addView(e, lp(14))
+            col.addView(check, lp(14))
+            e.requestFocus()
+            e.postDelayed({ imm.showSoftInput(e, InputMethodManager.SHOW_IMPLICIT) }, 250)
+        }
+
+        col.addView(fb, lp(18))
+        col.addView(dBox, lp(8))
+        col.addView(next, lp(12))
+
+        setContentView(page(col))
+    }
+
+    private fun showWordResult(key: String, total: Int, score: Int, wrong: List<Word>) {
+        onMenu = false
+        backAction = { showWordMenu() }
+        val pct = score * 100 / total
+        val bk = "wbest_$key"
+        if (pct > prefs.getInt(bk, -1)) prefs.edit().putInt(bk, pct).apply()
+
+        val msg = when {
+            pct >= 90 -> "Ajoyib! 🏆"
+            pct >= 70 -> "Yaxshi! 👍"
+            pct >= 50 -> "Yomon emas, davom eting 💪"
+            else -> "Ko'proq mashq qiling 📚"
+        }
+
+        val col = vertical()
+        col.addView(tv(letterTitle(key), 14f, cMuted, false, true), lp())
+        col.addView(tv("$pct%", 56f, cAccent, true, true), lp(16))
+        col.addView(tv("$score / $total to'g'ri", 18f, cText, false, true), lp(4))
+        col.addView(tv(msg, 18f, cText, true, true), lp(8))
+
+        val uniq = wrong.distinctBy { it.en }
+        if (uniq.isNotEmpty()) {
+            col.addView(tv("Xatolar (bossangiz ovoz chiqadi)", 13f, cMuted), lp(26))
+            val b = box()
+            uniq.forEachIndexed { k, w ->
+                val item = vertical()
+                item.addView(tv(w.en, 18f, cEn, true))
+                item.addView(tv(w.pron(), 14f, cEnSoft), lp(1))
+                item.addView(tv(w.uz, 13f, cMuted), lp(1))
+                item.setOnClickListener { say(w.en) }
+                b.addView(item, lp(if (k == 0) 0 else 14))
+            }
+            col.addView(b, lp(8))
+        }
+
+        val again = btn("Qayta boshlash", cAccent, cBg, 17f)
+        again.setOnClickListener { startWordQuiz(key) }
+        col.addView(again, lp(26))
+        val menu = btn("So'zlar menyusi", cCard, cText, 17f)
+        menu.background = rounded(cCard, 14, cLine)
+        menu.setOnClickListener { showWordMenu() }
         col.addView(menu, lp(10))
 
         setContentView(page(col))
