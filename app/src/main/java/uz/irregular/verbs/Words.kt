@@ -5,18 +5,17 @@ import android.content.Context
 /**
  * Round Up 2 "Word List" so'zlari.
  * Ma'lumotlar app/src/main/assets/words.txt faylida:
- *   Harf|Inglizcha|O'zbekcha|IPA|O'zbekcha o'qilishi
+ *   Harf|Inglizcha|O'zbekcha|O'zbekcha o'qilishi
  * Yangi so'z qo'shish yoki tarjimani o'zgartirish uchun shu faylni tahrirlang.
  */
 data class Word(
     val letter: String,
     val en: String,
     val uz: String,
-    val ipa: String,
     val read: String
 ) {
-    /** "/ɡəʊ/ (gou)" ko'rinishida */
-    fun pron(): String = if (ipa.isEmpty()) "($read)" else "/$ipa/ ($read)"
+    /** "(gou)" ko'rinishida */
+    fun pron(): String = "($read)"
 }
 
 /**
@@ -48,7 +47,7 @@ object Words {
                 .filter { it.isNotBlank() && !it.startsWith("#") }
                 .mapNotNull {
                     val p = it.split("|")
-                    if (p.size >= 5) Word(p[0].trim(), p[1].trim(), p[2].trim(), p[3].trim(), p[4].trim())
+                    if (p.size >= 4) Word(p[0].trim(), p[1].trim(), p[2].trim(), p[3].trim())
                     else null
                 }
         } catch (e: Exception) {

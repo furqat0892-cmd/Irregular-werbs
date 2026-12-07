@@ -1,7 +1,7 @@
 package uz.irregular.verbs
 
 /**
- * Talaffuz — o'zbek harflarida yozilgan yaqinlashtirilgan transkripsiya.
+ * O'qilishi — o'zbek harflarida yozilgan yaqinlashtirilgan talaffuz.
  * Yangi fe'l qo'shsangiz, shu yerga ham uning shakllarini qo'shing.
  *
  * Belgilar:
@@ -122,9 +122,8 @@ object Pron {
         "write" to "rayt", "wrote" to "rout", "written" to "ritn"
     )
 
-    /** Qo'shilgan "soxta" (chalg'ituvchi) -ed shakllar: [IPA, o'zbekcha o'qilishi] */
+    /** Qo'shilgan "soxta" (chalg'ituvchi) -ed shakllar uchun o'qilishi */
     private val extraUz = HashMap<String, String>()
-    private val extraIpa = HashMap<String, String>()
 
     private fun uz(word: String, form: Int): String {
         val w = word.trim().lowercase()
@@ -132,36 +131,19 @@ object Pron {
         return map[w] ?: extraUz[w] ?: ""
     }
 
-    private fun ipa(word: String, form: Int): String {
-        val w = word.trim().lowercase()
-        if (w == "read" && form == 1) return "riːd"
-        return Ipa.map[w] ?: extraIpa[w] ?: ""
-    }
-
-    /** Faqat o'zbekcha o'qilishi (masalan "vent"). "was/were" -> "voz / vör". */
+    /** O'zbekcha harflarda o'qilishi (masalan "vent"). "was/were" -> "voz / vör". */
     fun uzOf(word: String, form: Int): String {
         val p = word.split("/").map { uz(it, form) }
         return if (p.any { it.isEmpty() }) "" else p.joinToString(" / ")
     }
 
-    /** Faqat IPA (masalan "went"). */
-    fun ipaOf(word: String, form: Int): String {
-        val p = word.split("/").map { ipa(it, form) }
-        return if (p.any { it.isEmpty() }) "" else p.joinToString(" / ")
-    }
-
-    /**
-     * Ko'rsatish uchun: "/ɡəʊ/ (gou)" — avval xalqaro transkripsiya, qavsda o'zbekcha o'qilishi.
-     * form: 1=V1, 2=V2, 3=V3 ("read" uchun muhim). Topilmasa bo'sh qator.
-     */
+    /** Ko'rsatish uchun: "(gou)". form: 1=V1, 2=V2, 3=V3 ("read" uchun muhim). Topilmasa bo'sh qator. */
     fun br(word: String, form: Int): String {
         val u = uzOf(word, form)
-        if (u.isEmpty()) return ""
-        val i = ipaOf(word, form)
-        return if (i.isEmpty()) "($u)" else "/$i/ ($u)"
+        return if (u.isEmpty()) "" else "($u)"
     }
 
-    /** Oddiy (to'g'ri) -ed shakl hosil qiladi va talaffuzini eslab qoladi. */
+    /** Oddiy (to'g'ri) -ed shakl hosil qiladi va o'qilishini eslab qoladi. */
     fun regular(v1: String): String {
         val w = when {
             v1.endsWith("e") -> v1 + "d"
@@ -169,21 +151,12 @@ object Pron {
             else -> v1 + "ed"
         }
         val bu = uz(v1, 1)
-        val bi = ipa(v1, 1).replace("ˈ", "").replace("ˌ", "")
         if (bu.isNotEmpty() && w !in map) {
             val l = bu.last()
             extraUz[w] = bu + when {
                 l == 't' || l == 'd' -> "id"
                 l in "pkfsθh" -> "t"
                 else -> "d"
-            }
-            if (bi.isNotEmpty()) {
-                val c = bi.last()
-                extraIpa[w] = bi + when {
-                    c == 't' || c == 'd' -> "ɪd"
-                    c in "pkfsʃθ" -> "t"
-                    else -> "d"
-                }
             }
         }
         return w

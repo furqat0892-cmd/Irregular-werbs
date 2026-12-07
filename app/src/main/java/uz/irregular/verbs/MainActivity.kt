@@ -753,10 +753,8 @@ class MainActivity : Activity() {
         col.addView(tv("Talaffuz qo'llanmasi", 24f, cText, true), lp(10))
         col.addView(
             tv(
-                "Har bir fe'l yonida ikki xil yozuv bor:\n" +
-                        "/ɡəʊ/ — xalqaro transkripsiya (IPA)\n" +
-                        "(gou) — o'zbekcha harflarda o'qilishi\n\n" +
-                        "O'zbekcha o'qilish taxminiy: ingliz tovushlariga eng yaqin o'zbek harflari tanlangan.",
+                "Har bir inglizcha so'z yonida qavs ichida o'zbekcha harflarda o'qilishi yozilgan, masalan go (gou).\n\n" +
+                        "Bu taxminiy o'qilish: ingliz tovushlariga eng yaqin o'zbek harflari tanlangan.",
                 15f, cMuted
             ), lp(10)
         )

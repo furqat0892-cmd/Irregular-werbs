@@ -1,427 +1,427 @@
-# Harf|Inglizcha|O'zbekcha|IPA|O'zbekcha o'qilishi  (yangi so'z qo'shish uchun shu formatda qator yozing)
-A|above|tepada, yuqorida|əˈbʌv|ibav
-A|action|harakat|ˈækʃən|ekshin
-A|address|manzil|ˈæˌdrɛs|edres
-A|adjective|sifat (grammatika)|ˈædʒɪktɪv|ejiktiv
-A|adverb|ravish (grammatika)|ˈædvərb|edverb
-A|affirmative|tasdiq (gap)|əˈfɜrmətɪv|iförmitiv
-A|alligator|alligator|ˈæləˌɡeɪtər|eligeyter
-A|angry|jahldor, g'azabli|ˈæŋɡriː|enggri
-A|animal|hayvon|ˈænəməl|enimil
-A|apartment|kvartira|əˈpɑrtmənt|ipartmint
-A|appetite|ishtaha|ˈæpəˌtaɪt|epitayt
-A|aspirin|aspirin|ˈæsprɪn|esprin
-A|autograph|avtograf|ˈɔːtəˌɡræf|otigref
-A|awful|dahshatli, juda yomon|ˈɔːfəl|ofil
-B|baked|pishirilgan (pechda)|beɪkt|beykt
-B|baker's|novvoyxona|ˈbeɪkərz|beykerz
-B|bank|bank|bæŋk|bengk
-B|basket|savat|ˈbæskət|beskit
-B|beach|plyaj|biːtʃ|bich
-B|beard|soqol|bɪrd|bird
-B|bee|asalari|biː|bi
-B|behind|orqasida|bɪˈhaɪnd|bihaynd
-B|below|pastda|bɪˈloʊ|bilou
-B|bench|skameyka|bɛntʃ|bench
-B|between|orasida|bɪtˈwiːn|bitvin
-B|biology|biologiya|baɪˈɑːlədʒiː|bayaliji
-B|bird|qush|ˈbɜrd|börd
-B|biscuit|pechenye|ˈbɪskət|biskit
-B|blanket|ko'rpa|ˈblæŋkɪt|blengkit
-B|boat|qayiq|boʊt|bout
-B|bone|suyak|boʊn|boun
-B|boot|etik|buːt|but
-B|bored|zerikkan|bɔrd|bord
-B|boring|zerikarli|ˈbɔrɪŋ|boring
-B|bottle|shisha|ˈbɑːtəl|batil
-B|bowl|kosa|boʊl|boul
-B|boxer|bokschi|ˈbɑːksər|bakser
-B|bracket|qavs|ˈbrækɪt|brekit
-B|brick|g'isht|brɪk|brik
-B|brightly|yorqin|ˈbraɪtliː|braytli
-B|brush|cho'tka|ˈbrʌʃ|brash
-B|burger|burger|ˈbɜrɡər|börger
-B|burglary|o'g'rilik (uyga bostirib kirish)|ˈbɜrɡləriː|börgleri
-B|bus stop|avtobus bekati|bʌs stɑːp|bas stap
-B|busy|band|ˈbɪziː|bizi
-B|butter|sariyog'|ˈbʌtər|bater
-B|butterfly|kapalak|ˈbʌtərˌflaɪ|baterflay
-C|camera|fotoapparat|ˈkæmərə|kemeri
-C|can|banka; -a olmoq|kæn|ken
-C|carrot|sabzi|ˈkɛrət|kerit
-C|carton|karton quti|ˈkɑrtən|kartin
-C|cartoon|multfilm|kɑrˈtuːn|kartun
-C|catch|ushlamoq|kætʃ|kech
-C|celebrate|nishonlamoq|ˈsɛləˌbreɪt|selibreyt
-C|cereal|don (bo'tqa)|ˈsɪriːəl|siriil
-C|cheap|arzon|tʃiːp|chip
-C|chicken|tovuq|ˈtʃɪkən|chikin
-C|child|bola|tʃaɪld|chayld
-C|chocolate|shokolad|ˈtʃɔːklət|choklit
-C|circus|sirk|ˈsɜrkəs|sörkis
-C|clap your hands|qarsak chaling|klæp jʊr hænz|klep yur henz
-C|classroom|sinf xonasi|ˈklæsˌruːm|klesrum
-C|climb|ko'tarilmoq, chiqmoq|klaɪm|klaym
-C|clothes|kiyim|kloʊðz|klouz
-C|clown|masxaraboz|klaʊn|klaun
-C|coat|palto|koʊt|kout
-C|coconut|kokos|ˈkoʊkəˌnʌt|koukinat
-C|cola|kola|ˈkoʊlə|kouli
-C|collect|yig'moq|kəˈlɛkt|kilekt
-C|command|buyruq|kəˈmænd|kimend
-C|compare|solishtirmoq|kəmˈpɛr|kimper
-C|compose|bastalamoq|kəmˈpoʊz|kimpouz
-C|concert|konsert|ˈkɑːnsərt|kansert
-C|consonant|undosh (harf)|ˈkɑːnsənənt|kansinint
-C|cook|pishirmoq|kʊk|kuk
-C|countable|sanaladigan|ˈkaʊntəbəl|kauntibil
-C|cousin|amakivachcha|ˈkʌzən|kazin
-C|cup|piyola|ˈkʌp|kap
-C|cupboard|shkaf|ˈkʌbərd|kaberd
-C|customer|xaridor|ˈkʌstəmər|kastimer
-C|cut|kesmoq|ˈkʌt|kat
-D|dangerous|xavfli|ˈdeɪndʒərəs|deynjeris
-D|decision|qaror|dɪˈsɪʒən|disijin
-D|deer|kiyik|dɪr|dir
-D|definite|aniq|ˈdɛfənət|definit
-D|delicious|mazali|dɪˈlɪʃəs|dilishis
-D|describe|tasvirlamoq|dɪˈskraɪb|diskrayb
-D|dessert|desert|dɪˈzɜrt|dizört
-D|diary|kundalik|ˈdaɪəriː|dayeri
-D|dictionary|lug'at|ˈdɪkʃəˌnɛriː|dikshineri
-D|difference|farq|ˈdɪfərəns|diferins
-D|dig|kovlamoq|dɪɡ|dig
-D|dinner|kechki ovqat|ˈdɪnər|diner
-D|dirty|iflos|ˈdɜrtiː|dörti
-D|disco|diskoteka|ˈdɪskoʊ|diskou
-D|dish|idish, taom|dɪʃ|dish
-D|drop|tushirmoq; tomchi|drɔːp|drop
-D|drum|baraban|ˈdrʌm|dram
-D|dry|quruq|draɪ|dray
-D|duck|o'rdak|ˈdʌk|dak
-E|electricity|elektr|ɪˌlɛkˈtrɪsətiː|ilektrisiti
-E|email|elektron pochta|iːˈmeɪl|imeyl
-E|empty|bo'sh|ˈɛmtiː|emti
-E|ending|oxiri, tugash|ˈɛndɪŋ|ending
-E|Europe|Yevropa|ˈjʊrəp|yurip
-E|evening|kechqurun|ˈiːvnɪŋ|ivning
-E|everywhere|hamma joyda|ˈɛvriːˌwɛr|evriver
-E|evidence|dalil|ˈɛvədəns|evidins
-E|excuse|bahona; uzr|ɪkˈskjuːz|ikskyuz
-E|expensive|qimmat|ɪkˈspɛnsɪv|ikspensiv
-E|expression|ibora|ɪkˈsprɛʃən|ikspreshin
-F|far|uzoq|fɑr|far
-F|fast food|tez tayyor ovqat|fæst fuːd|fest fud
-F|feed|oziqlantirmoq|fiːd|fid
-F|feet|oyoqlar|fiːt|fit
-F|fence|to'siq|fɛns|fens
-F|fight|urushmoq|faɪt|fayt
-F|fish|baliq|fɪʃ|fish
-F|flight|parvoz|flaɪt|flayt
-F|floor|pol; qavat|flɔr|flor
-F|flour|un|flaʊər|flauer
-F|fly-fishing|sun'iy pashsha bilan baliq tutish|flaɪ ˈfɪʃɪŋ|flay fishing
-F|foot|oyoq (panja)|fʊt|fut
-F|fork|sanchqi|fɔrk|fork
-F|form|shakl; blanka|fɔrm|form
-F|fortune teller|folbin|ˈfɔrtʃən ˈtɛlər|forchin teler
-F|fox|tulki|fɑːks|faks
-F|frequency|chastota|ˈfriːkwənsiː|frikvinsi
-F|fridge|muzlatgich|frɪdʒ|frij
-F|friendly|do'stona|ˈfrɛndliː|frendli
-F|furniture|mebel|ˈfɜrnɪtʃər|förnicher
-F|future|kelajak|ˈfjuːtʃər|fyucher
-G|gently|sekin, muloyimlik bilan|ˈdʒɛntliː|jentli
-G|get dressed|kiyinmoq|ɡɪt drɛst|git drest
-G|giraffe|jirafa|dʒəˈræf|jiref
-G|give|bermoq|ɡɪv|giv
-G|glasses|ko'zoynak|ˈɡlæsɪz|glesiz
-G|goldfish|oltin baliqcha|ˈɡoʊldˌfɪʃ|gouldfish
-G|goose|g'oz|ɡuːs|gus
-G|grandfather|bobo|ˈɡrænˌfɑːðər|grenfazer
-G|grandma|buvi|ˈɡrændmɑː|grendma
-G|grass|o't|ɡræs|gres
-G|greengrocer's|sabzavot-meva do'koni|ˈɡriːnˌɡroʊsərz|gringrouserz
-G|ground|yer|ɡraʊnd|graund
-G|grow|o'smoq|ɡroʊ|grou
-G|guest|mehmon|ɡɛst|gest
-G|guitar|gitara|ɡɪˈtɑr|gitar
-H|habit|odat|ˈhæbət|hebit
-H|happen|sodir bo'lmoq|ˈhæpən|hepin
-H|hate|yomon ko'rmoq|heɪt|heyt
-H|have to|majbur bo'lmoq|hæv tuː|hev tu
-H|helicopter|vertolyot|ˈhɛlɪˌkɑːptər|helikapter
-H|hill|tepalik|hɪl|hil
-H|hippo|begemot|ˈhɪpoʊ|hipou
-H|hole|teshik|hoʊl|houl
-H|homework|uy vazifasi|ˈhoʊmˌwɜrk|houmvörk
-H|honey|asal|ˈhʌniː|hani
-H|hoop|halqa|huːp|hup
-H|hospital|kasalxona|ˈhɑːˌspɪtəl|haspitil
-H|housework|uy ishlari|ˈhaʊsˌwɜrk|hausvörk
-H|hungry|och|ˈhʌŋɡriː|hanggri
-H|hurry up|shoshiling|ˈhɜriː ʌp|höri ap
-H|hurt|og'riq bermoq; jarohatlamoq|ˈhɜrt|hört
-I|I'm starving|qornim juda och|aɪm ˈstɑrvɪŋ|aym starving
-I|imperative|buyruq mayli|ˌɪmˈpɛrətɪv|imperitiv
-I|in|ichida|ɪn|in
-I|in front of|oldida|ɪn frʌnt əv|in frant iv
-I|in the country|qishloqda|ɪn ðə ˈkʌntriː|in zi kantri
-I|information|ma'lumot|ˌɪnˌfɔrˈmeɪʃən|informeyshin
-I|inside|ichkarida|ˌɪnˈsaɪd|insayd
-I|instead|o'rniga|ˌɪnˈstɛd|insted
-I|intention|niyat|ˌɪnˈtɛntʃən|intenchin
-I|interesting|qiziqarli|ˈɪntəˌrɛstɪŋ|intiresting
-I|interrogative|so'roq (gap)|ˌɪntəˈrɑːɡətɪv|intiragitiv
-I|iron|dazmol; temir|aɪərn|ayern
-I|item|narsa, buyum|ˈaɪtəm|aytim
-J|jam|murabbo|dʒæm|jem
-J|jar|shisha banka|dʒɑr|jar
-J|joke|hazil|dʒoʊk|jouk
-J|juice|sharbat|dʒuːs|jus
-K|keep off|yaqinlashmang|kiːp ɔːf|kip of
-K|kite|varrak|kaɪt|kayt
-K|knife|pichoq|naɪf|nayf
-K|knit|to'qimoq|nɪt|nit
-K|know|bilmoq|noʊ|nou
-L|lady|xonim|ˈleɪdiː|leydi
-L|lake|ko'l|leɪk|leyk
-L|late|kech|leɪt|leyt
-L|laugh|kulmoq|læf|lef
-L|lay|qo'ymoq, yotqizmoq|leɪ|ley
-L|lazy|dangasa|ˈleɪziː|leyzi
-L|leaf|barg|liːf|lif
-L|leave|tark etmoq|liːv|liv
-L|lemonade|limonad|ˈlɛməˈneɪd|lemineyd
-L|liar|yolg'onchi|laɪər|layer
-L|library|kutubxona|ˈlaɪbrɛˌriː|laybreri
-L|lie|yolg'on; yotmoq|laɪ|lay
-L|lime|laym (yashil limon)|laɪm|laym
-L|lion|sher|laɪən|layin
-L|live|yashamoq|lɪv|liv
-L|lizard|kaltakesak|ˈlɪzərd|lizerd
-L|loaf|non (bir dona)|loʊf|louf
-L|lollipop|chupa-chups|ˈlɑːliːˌpɑːp|lalipap
-L|long|uzun|lɔːŋ|long
-L|long form|to'liq shakl|lɔːŋ fɔrm|long form
-L|look after|qaramoq, g'amxo'rlik qilmoq|lʊk ˈæftər|luk efter
-L|lorry|yuk mashinasi|ˈlɔriː|lori
-L|lose|yo'qotmoq|luːz|luz
-L|loud music|baland musiqa|laʊd ˈmjuːzɪk|laud myuzik
-L|lunch|tushlik|ˈlʌntʃ|lanch
-M|magazine|jurnal|ˈmæɡəˌziːn|megizin
-M|main|asosiy|meɪn|meyn
-M|make|yasamoq|meɪk|meyk
-M|manners|odob|ˈmænərz|menerz
-M|map|xarita|mæp|mep
-M|march|yurish; mart|mɑrtʃ|march
-M|maths|matematika|mæθs|meθs
-M|may|mumkin (ruxsat so'rash)|meɪ|mey
-M|mean|anglatmoq|miːn|min
-M|meat|go'sht|miːt|mit
-M|medicine|dori|ˈmɛdəsən|medisin
-M|memory|xotira|ˈmɛməriː|memeri
-M|metal|metall|ˈmɛtəl|metil
-M|midnight|yarim tun|ˈmɪdˌnaɪt|midnayt
-M|mime|pantomima|maɪm|maym
-M|minute|daqiqa|ˈmɪnət|minit
-M|mirror|oyna|ˈmɪrər|mirer
-M|miss|sog'inmoq; o'tkazib yubormoq|mɪs|mis
-M|money|pul|ˈmʌniː|mani
-M|monkey|maymun|ˈmʌŋkiː|mangki
-M|monster|maxluq|ˈmɑːnstər|manster
-M|month|oy (taqvim)|ˈmʌnθ|manθ
-M|moon|oy (osmonda)|muːn|mun
-M|mop|polartgich|mɑːp|map
-M|morning|ertalab|ˈmɔrnɪŋ|morning
-M|mosquito|chivin|məˈskiːtoʊ|miskitou
-M|motorbike|mototsikl|ˈmoʊtərˌbaɪk|mouterbayk
-M|mountain|tog'|ˈmaʊntən|mauntin
-M|moustache|mo'ylov|məˈstɑːʃ|mistash
-M|move|ko'chmoq; harakatlanmoq|muːv|muv
-M|museum|muzey|ˈmjuːziːəm|myuziim
-M|must|kerak (majburiy)|ˈmʌst|mast
-M|my turn|mening navbatim|maɪ ˈtɜrn|may törn
-N|near|yaqin|nɪr|nir
-N|necessary|zarur|ˈnɛsəˌsɛriː|nesiseri
-N|necessity|zaruriyat|nəˈsɛsɪtiː|nisesiti
-N|need|kerak bo'lmoq|niːd|nid
-N|negative|inkor|ˈnɛɡətɪv|negitiv
-N|newspaper|gazeta|ˈnuːzˌpeɪpər|nuzpeyper
-N|next to|yonida|nɛkst tuː|nekst tu
-N|nod your head|bosh irg'ang|nɑːd jʊr hɛd|nad yur hed
-N|noisy|shovqinli|ˈnɔɪziː|noyzi
-N|noon|tush payti|nuːn|nun
-N|noun|ot (grammatika)|naʊn|naun
-N|number|raqam; son|ˈnʌmbər|namber
-O|object|buyum; to'ldiruvchi|ˈɑːbdʒɛkt|abjekt
-O|obligation|majburiyat|ˌɑːbləˈɡeɪʃən|abligeyshin
-O|obligatory|majburiy|əˈblɪɡəˌtɔriː|ibligitori
-O|office|ofis|ˈɔːfəs|ofis
-O|olive|zaytun|ˈɑːlɪv|aliv
-O|on|ustida|ɔːn|on
-O|onion|piyoz|ˈʌnjən|anyin
-O|opposite|qarama-qarshi|ˈɑːpəzɪt|apizit
-O|otherwise|aks holda|ˈʌðərˌwaɪz|azervayz
-O|outdoors|ochiq havoda|ˈaʊtˈdɔrz|autdorz
-O|outside|tashqarida|ˈaʊtˈsaɪd|autsayd
-O|own|o'z; ega bo'lmoq|oʊn|oun
-O|ox|ho'kiz|ɑːks|aks
-P|paint|bo'yoq; bo'yamoq|peɪnt|peynt
-P|paper|qog'oz|ˈpeɪpər|peyper
-P|parent|ota yoki ona|ˈpɛrənt|perint
-P|past|o'tgan|pæst|pest
-P|pasta|makaron|ˈpɑːstə|pasti
-P|path|yo'lak|pæθ|peθ
-P|people|odamlar|ˈpiːpəl|pipil
-P|permanent|doimiy|ˈpɜrmənənt|pörminint
-P|permission|ruxsat|pərˈmɪʃən|permishin
-P|person|shaxs, odam|ˈpɜrsən|pörsin
-P|phone|telefon|foʊn|foun
-P|photo|surat|ˈfoʊˌtoʊ|foutou
-P|phrase|ibora, so'z birikmasi|freɪz|freyz
-P|pick|terib olmoq|pɪk|pik
-P|pie|pirog|paɪ|pay
-P|piece|bo'lak|piːs|pis
-P|pineapple|ananas|ˈpaɪˌnæpəl|paynepil
-P|plan|reja|plæn|plen
-P|planet|sayyora|ˈplænət|plenit
-P|plant|o'simlik|plænt|plent
-P|plate|likopcha|pleɪt|pleyt
-P|plenty|ko'p|ˈplɛntiː|plenti
-P|plural|ko'plik|ˈplʊrəl|pluril
-P|poem|she'r|poʊəm|pouim
-P|polite|xushmuomala|pəˈlaɪt|pilayt
-P|politely|xushmuomalalik bilan|pəˈlaɪtliː|pilaytli
-P|pond|hovuz|pɑːnd|pand
-P|possessive|egalik|pəˈzɛsɪv|pizesiv
-P|possessive case|egalik kelishigi|pəˈzɛsɪv keɪs|pizesiv keys
-P|possibility|imkoniyat|ˌpɑːsəˈbɪləˌtiː|pasibiliti
-P|post|pochta|poʊst|poust
-P|preposition|predlog|ˌprɛpəˈzɪʃən|prepizishin
-P|present|sovg'a; hozirgi|ˈprɛzənt|prezint
-P|probably|ehtimol|ˈprɑːbəˌbliː|prabibli
-P|programme|dastur|ˈproʊˌɡræm|prougrem
-P|prohibition|taqiq|ˌproʊəˈbɪʃən|prouibishin
-P|pronoun|olmosh|ˈproʊnaʊn|prounaun
-P|pumpkin|qovoq|ˈpʌmpkɪn|pampkin
-P|put|qo'ymoq|pʊt|put
-Q|quiet|jim|kwaɪət|kvayit
-R|reach|yetib bormoq|riːtʃ|rich
-R|read|o'qimoq|rɛd|red
-R|reason|sabab|ˈriːzən|rizin
-R|relax|dam olmoq|rɪˈlæks|rileks
-R|remain|qolmoq|rɪˈmeɪn|rimeyn
-R|report|hisobot|rɪˈpɔrt|riport
-R|restaurant|restoran|ˈrɛˌstrɑːnt|restrant
-R|return|qaytmoq|rɪˈtɜrn|ritörn
-R|rhyme|qofiya|raɪm|raym
-R|ride a horse|ot minmoq|raɪd ə hɔrs|rayd i hors
-R|ring|uzuk; qo'ng'iroq qilmoq|rɪŋ|ring
-R|roller-skates|rolikli konki|ˈroʊlər skeɪts|rouler skeyts
-R|roof|tom|rʊf|ruf
-R|row|qator|roʊ|rou
-R|rubber|rezina|ˈrʌbər|raber
-R|rubbish|axlat|ˈrʌbɪʃ|rabish
-R|rude|qo'pol|ruːd|rud
-R|rug|gilamcha|ˈrʌɡ|rag
-R|rule|qoida|ruːl|rul
-S|sand|qum|sænd|send
-S|sandwich|buterbrod|ˈsænwɪtʃ|senvich
-S|scarf|sharf|skɑrf|skarf
-S|scary|qo'rqinchli|ˈskɛriː|skeri
-S|school subject|maktab fani|skuːl ˈsʌbdʒɪkt|skul sabjikt
-S|scream|qichqirmoq|skriːm|skrim
-S|seaside|dengiz bo'yi|ˈsiːˌsaɪd|sisayd
-S|send|yubormoq|sɛnd|send
-S|sentence|gap|ˈsɛntəns|sentins
-S|serve|xizmat qilmoq; taom tortmoq|ˈsɜrv|sörv
-S|shall|-aylikmi (taklif)|ʃæl|shel
-S|share|bo'lishmoq|ʃɛr|sher
-S|sheep|qo'y|ʃiːp|ship
-S|shell|chig'anoq|ʃɛl|shel
-S|shine|porlamoq|ʃaɪn|shayn
-S|short answer|qisqa javob|ʃɔrt ˈænsər|short enser
-S|short form|qisqa shakl|ʃɔrt fɔrm|short form
-S|shout|baqirmoq|ʃaʊt|shaut
-S|shower|dush|ʃaʊər|shauer
-S|similar|o'xshash|ˈsɪmələr|similer
-S|skate|konkida uchmoq|skeɪt|skeyt
-S|skirt|yubka|ˈskɜrt|skört
-S|sky|osmon|skaɪ|skay
-S|sleep|uxlamoq|sliːp|slip
-S|slice|tilim|slaɪs|slays
-S|slide|sirpanmoq|slaɪd|slayd
-S|slowly|sekin|ˈsloʊliː|slouli
-S|snail|salyangoz|sneɪl|sneyl
-S|snake|ilon|sneɪk|sneyk
-S|snowball|qor to'pi|ˈsnoʊˌbɔːl|snoubol
-S|snowman|qorbobo|ˈsnoʊˌmæn|snoumen
-S|someone|kimdir|ˈsʌmˌwʌn|samvan
-S|something|nimadir|ˈsʌmθɪŋ|samθing
-S|somewhere|qayerdadir|ˈsʌmˌwɛr|samver
-S|soup|sho'rva|suːp|sup
-S|spelling|imlo|ˈspɛlɪŋ|speling
-S|spider|o'rgimchak|ˈspaɪdər|spayder
-S|spot|dog'; joy|spɑːt|spat
-S|stamp your feet|oyog'ingizni depsinting|stæmp jʊr fiːt|stemp yur fit
-S|stand|turmoq|stænd|stend
-S|statue|haykal|ˈstæˌtʃuː|stechu
-S|stay|qolmoq|steɪ|stey
-S|strawberry|qulupnay|ˈstrɔːˌbɛriː|stroberi
-S|street|ko'cha|striːt|strit
-S|subject|fan; mavzu|ˈsʌbdʒɪkt|sabjikt
-S|sugar|shakar|ˈʃʊɡər|shuger
-S|sweater|sviter|ˈswɛtər|sveter
-S|sweet shop|shirinliklar do'koni|swiːt ʃɑːp|svit shap
-S|sweetie|konfet, shirinlik|ˈswiːtiː|sviti
-S|swimsuit|cho'milish kiyimi|ˈswɪmˌsuːt|svimsut
-S|swing|belanchak|swɪŋ|sving
-S|syllable|bo'g'in|ˈsɪləbəl|silibil
-T|tail|dum|teɪl|teyl
-T|take off|yechmoq; ko'tarilmoq (samolyot)|teɪk ɔːf|teyk of
-T|tasty|mazali|ˈteɪstiː|teysti
-T|tea|choy|tiː|ti
-T|theatre|teatr|ˈθiːətər|θiiter
-T|thief|o'g'ri|θiːf|θif
-T|thirsty|chanqagan|ˈθɜrstiː|θörsti
-T|throw|otmoq|θroʊ|θrou
-T|tidy|ozoda, tartibli|ˈtaɪdiː|taydi
-T|tiger|yo'lbars|ˈtaɪɡər|tayger
-T|tired|charchagan|taɪərd|tayerd
-T|toast|tost|toʊst|toust
-T|tomato|pomidor|təˈmɑːˌtoʊ|timatou
-T|toothbrush|tish cho'tkasi|ˈtuːθbrəʃ|tuθbrish
-T|touch|tegmoq|ˈtʌtʃ|tach
-T|traffic|tirbandlik, transport harakati|ˈtræfɪk|trefik
-T|tree-house|daraxtdagi uycha|triː haʊs|tri haus
-T|trick|hiyla|trɪk|trik
-T|tummy|qorin (bolalar tilida)|ˈtʌmiː|tami
-T|turn (around)|burilmoq|tɜrn əˈraʊnd|törn iraund
-U|uncountable|sanalmaydigan|ʌnˈkaʊntəbəl|ankauntibil
-U|under|ostida|ˈʌndər|ander
-U|underwater|suv ostida|ˈʌndərˌwɔːtər|andervoter
-U|uniform|forma (kiyim)|ˈjuːnəˌfɔrm|yuniform
-U|use|ishlatmoq|juːz|yuz
-V|vegetable|sabzavot|ˈvɛdʒtəbəl|vejtibil
-V|verb|fe'l|ˈvɜrb|vörb
-V|video camera|videokamera|ˈvɪdiːoʊ ˈkæmərə|vidiou kemeri
-V|violin|skripka|vaɪəˈlɪn|vayilin
-V|visit|tashrif buyurmoq|ˈvɪzɪt|vizit
-V|vowel|unli (harf)|vaʊəl|vauil
-W|wall|devor|wɔːl|vol
-W|wardrobe|kiyim shkafi|ˈwɔrˌdroʊb|vordroub
-W|warm|iliq|wɔrm|vorm
-W|wash|yuvmoq|wɑːʃ|vash
-W|watch TV|televizor ko'rmoq|wɑːtʃ ˌtiːˈviː|vach tivi
-W|watermelon|tarvuz|ˈwɔːtərˌmɛlən|votermelin
-W|wave your hands|qo'lingizni silkiting|weɪv jʊr hænz|veyv yur henz
-W|weather|ob-havo|ˈwɛðər|vezer
-W|weekend|dam olish kunlari|ˈwiːkɛnd|vikend
-W|wheel|g'ildirak|wiːl|vil
-W|wild|yovvoyi|waɪld|vayld
-W|winter|qish|ˈwɪntər|vinter
-W|wood|yog'och; o'rmon|wʊd|vud
-Y|yacht|yaxta|jɑːt|yat
-Y|year|yil|jɪr|yir
-Z|zoo|hayvonot bog'i|zuː|zu
+# Harf|Inglizcha|O'zbekcha|O'zbekcha o'qilishi  (yangi so'z qo'shish uchun shu formatda qator yozing)
+A|above|tepada, yuqorida|ibav
+A|action|harakat|ekshin
+A|address|manzil|edres
+A|adjective|sifat (grammatika)|ejiktiv
+A|adverb|ravish (grammatika)|edverb
+A|affirmative|tasdiq (gap)|iförmitiv
+A|alligator|alligator|eligeyter
+A|angry|jahldor, g'azabli|enggri
+A|animal|hayvon|enimil
+A|apartment|kvartira|ipartmint
+A|appetite|ishtaha|epitayt
+A|aspirin|aspirin|esprin
+A|autograph|avtograf|otigref
+A|awful|dahshatli, juda yomon|ofil
+B|baked|pishirilgan (pechda)|beykt
+B|baker's|novvoyxona|beykerz
+B|bank|bank|bengk
+B|basket|savat|beskit
+B|beach|plyaj|bich
+B|beard|soqol|bird
+B|bee|asalari|bi
+B|behind|orqasida|bihaynd
+B|below|pastda|bilou
+B|bench|skameyka|bench
+B|between|orasida|bitvin
+B|biology|biologiya|bayaliji
+B|bird|qush|börd
+B|biscuit|pechenye|biskit
+B|blanket|ko'rpa|blengkit
+B|boat|qayiq|bout
+B|bone|suyak|boun
+B|boot|etik|but
+B|bored|zerikkan|bord
+B|boring|zerikarli|boring
+B|bottle|shisha|batil
+B|bowl|kosa|boul
+B|boxer|bokschi|bakser
+B|bracket|qavs|brekit
+B|brick|g'isht|brik
+B|brightly|yorqin|braytli
+B|brush|cho'tka|brash
+B|burger|burger|börger
+B|burglary|o'g'rilik (uyga bostirib kirish)|börgleri
+B|bus stop|avtobus bekati|bas stap
+B|busy|band|bizi
+B|butter|sariyog'|bater
+B|butterfly|kapalak|baterflay
+C|camera|fotoapparat|kemeri
+C|can|banka; -a olmoq|ken
+C|carrot|sabzi|kerit
+C|carton|karton quti|kartin
+C|cartoon|multfilm|kartun
+C|catch|ushlamoq|kech
+C|celebrate|nishonlamoq|selibreyt
+C|cereal|don (bo'tqa)|siriil
+C|cheap|arzon|chip
+C|chicken|tovuq|chikin
+C|child|bola|chayld
+C|chocolate|shokolad|choklit
+C|circus|sirk|sörkis
+C|clap your hands|qarsak chaling|klep yur henz
+C|classroom|sinf xonasi|klesrum
+C|climb|ko'tarilmoq, chiqmoq|klaym
+C|clothes|kiyim|klouz
+C|clown|masxaraboz|klaun
+C|coat|palto|kout
+C|coconut|kokos|koukinat
+C|cola|kola|kouli
+C|collect|yig'moq|kilekt
+C|command|buyruq|kimend
+C|compare|solishtirmoq|kimper
+C|compose|bastalamoq|kimpouz
+C|concert|konsert|kansert
+C|consonant|undosh (harf)|kansinint
+C|cook|pishirmoq|kuk
+C|countable|sanaladigan|kauntibil
+C|cousin|amakivachcha|kazin
+C|cup|piyola|kap
+C|cupboard|shkaf|kaberd
+C|customer|xaridor|kastimer
+C|cut|kesmoq|kat
+D|dangerous|xavfli|deynjeris
+D|decision|qaror|disijin
+D|deer|kiyik|dir
+D|definite|aniq|definit
+D|delicious|mazali|dilishis
+D|describe|tasvirlamoq|diskrayb
+D|dessert|desert|dizört
+D|diary|kundalik|dayeri
+D|dictionary|lug'at|dikshineri
+D|difference|farq|diferins
+D|dig|kovlamoq|dig
+D|dinner|kechki ovqat|diner
+D|dirty|iflos|dörti
+D|disco|diskoteka|diskou
+D|dish|idish, taom|dish
+D|drop|tushirmoq; tomchi|drop
+D|drum|baraban|dram
+D|dry|quruq|dray
+D|duck|o'rdak|dak
+E|electricity|elektr|ilektrisiti
+E|email|elektron pochta|imeyl
+E|empty|bo'sh|emti
+E|ending|oxiri, tugash|ending
+E|Europe|Yevropa|yurip
+E|evening|kechqurun|ivning
+E|everywhere|hamma joyda|evriver
+E|evidence|dalil|evidins
+E|excuse|bahona; uzr|ikskyuz
+E|expensive|qimmat|ikspensiv
+E|expression|ibora|ikspreshin
+F|far|uzoq|far
+F|fast food|tez tayyor ovqat|fest fud
+F|feed|oziqlantirmoq|fid
+F|feet|oyoqlar|fit
+F|fence|to'siq|fens
+F|fight|urushmoq|fayt
+F|fish|baliq|fish
+F|flight|parvoz|flayt
+F|floor|pol; qavat|flor
+F|flour|un|flauer
+F|fly-fishing|sun'iy pashsha bilan baliq tutish|flay fishing
+F|foot|oyoq (panja)|fut
+F|fork|sanchqi|fork
+F|form|shakl; blanka|form
+F|fortune teller|folbin|forchin teler
+F|fox|tulki|faks
+F|frequency|chastota|frikvinsi
+F|fridge|muzlatgich|frij
+F|friendly|do'stona|frendli
+F|furniture|mebel|förnicher
+F|future|kelajak|fyucher
+G|gently|sekin, muloyimlik bilan|jentli
+G|get dressed|kiyinmoq|git drest
+G|giraffe|jirafa|jiref
+G|give|bermoq|giv
+G|glasses|ko'zoynak|glesiz
+G|goldfish|oltin baliqcha|gouldfish
+G|goose|g'oz|gus
+G|grandfather|bobo|grenfazer
+G|grandma|buvi|grendma
+G|grass|o't|gres
+G|greengrocer's|sabzavot-meva do'koni|gringrouserz
+G|ground|yer|graund
+G|grow|o'smoq|grou
+G|guest|mehmon|gest
+G|guitar|gitara|gitar
+H|habit|odat|hebit
+H|happen|sodir bo'lmoq|hepin
+H|hate|yomon ko'rmoq|heyt
+H|have to|majbur bo'lmoq|hev tu
+H|helicopter|vertolyot|helikapter
+H|hill|tepalik|hil
+H|hippo|begemot|hipou
+H|hole|teshik|houl
+H|homework|uy vazifasi|houmvörk
+H|honey|asal|hani
+H|hoop|halqa|hup
+H|hospital|kasalxona|haspitil
+H|housework|uy ishlari|hausvörk
+H|hungry|och|hanggri
+H|hurry up|shoshiling|höri ap
+H|hurt|og'riq bermoq; jarohatlamoq|hört
+I|I'm starving|qornim juda och|aym starving
+I|imperative|buyruq mayli|imperitiv
+I|in|ichida|in
+I|in front of|oldida|in frant iv
+I|in the country|qishloqda|in zi kantri
+I|information|ma'lumot|informeyshin
+I|inside|ichkarida|insayd
+I|instead|o'rniga|insted
+I|intention|niyat|intenchin
+I|interesting|qiziqarli|intiresting
+I|interrogative|so'roq (gap)|intiragitiv
+I|iron|dazmol; temir|ayern
+I|item|narsa, buyum|aytim
+J|jam|murabbo|jem
+J|jar|shisha banka|jar
+J|joke|hazil|jouk
+J|juice|sharbat|jus
+K|keep off|yaqinlashmang|kip of
+K|kite|varrak|kayt
+K|knife|pichoq|nayf
+K|knit|to'qimoq|nit
+K|know|bilmoq|nou
+L|lady|xonim|leydi
+L|lake|ko'l|leyk
+L|late|kech|leyt
+L|laugh|kulmoq|lef
+L|lay|qo'ymoq, yotqizmoq|ley
+L|lazy|dangasa|leyzi
+L|leaf|barg|lif
+L|leave|tark etmoq|liv
+L|lemonade|limonad|lemineyd
+L|liar|yolg'onchi|layer
+L|library|kutubxona|laybreri
+L|lie|yolg'on; yotmoq|lay
+L|lime|laym (yashil limon)|laym
+L|lion|sher|layin
+L|live|yashamoq|liv
+L|lizard|kaltakesak|lizerd
+L|loaf|non (bir dona)|louf
+L|lollipop|chupa-chups|lalipap
+L|long|uzun|long
+L|long form|to'liq shakl|long form
+L|look after|qaramoq, g'amxo'rlik qilmoq|luk efter
+L|lorry|yuk mashinasi|lori
+L|lose|yo'qotmoq|luz
+L|loud music|baland musiqa|laud myuzik
+L|lunch|tushlik|lanch
+M|magazine|jurnal|megizin
+M|main|asosiy|meyn
+M|make|yasamoq|meyk
+M|manners|odob|menerz
+M|map|xarita|mep
+M|march|yurish; mart|march
+M|maths|matematika|meθs
+M|may|mumkin (ruxsat so'rash)|mey
+M|mean|anglatmoq|min
+M|meat|go'sht|mit
+M|medicine|dori|medisin
+M|memory|xotira|memeri
+M|metal|metall|metil
+M|midnight|yarim tun|midnayt
+M|mime|pantomima|maym
+M|minute|daqiqa|minit
+M|mirror|oyna|mirer
+M|miss|sog'inmoq; o'tkazib yubormoq|mis
+M|money|pul|mani
+M|monkey|maymun|mangki
+M|monster|maxluq|manster
+M|month|oy (taqvim)|manθ
+M|moon|oy (osmonda)|mun
+M|mop|polartgich|map
+M|morning|ertalab|morning
+M|mosquito|chivin|miskitou
+M|motorbike|mototsikl|mouterbayk
+M|mountain|tog'|mauntin
+M|moustache|mo'ylov|mistash
+M|move|ko'chmoq; harakatlanmoq|muv
+M|museum|muzey|myuziim
+M|must|kerak (majburiy)|mast
+M|my turn|mening navbatim|may törn
+N|near|yaqin|nir
+N|necessary|zarur|nesiseri
+N|necessity|zaruriyat|nisesiti
+N|need|kerak bo'lmoq|nid
+N|negative|inkor|negitiv
+N|newspaper|gazeta|nuzpeyper
+N|next to|yonida|nekst tu
+N|nod your head|bosh irg'ang|nad yur hed
+N|noisy|shovqinli|noyzi
+N|noon|tush payti|nun
+N|noun|ot (grammatika)|naun
+N|number|raqam; son|namber
+O|object|buyum; to'ldiruvchi|abjekt
+O|obligation|majburiyat|abligeyshin
+O|obligatory|majburiy|ibligitori
+O|office|ofis|ofis
+O|olive|zaytun|aliv
+O|on|ustida|on
+O|onion|piyoz|anyin
+O|opposite|qarama-qarshi|apizit
+O|otherwise|aks holda|azervayz
+O|outdoors|ochiq havoda|autdorz
+O|outside|tashqarida|autsayd
+O|own|o'z; ega bo'lmoq|oun
+O|ox|ho'kiz|aks
+P|paint|bo'yoq; bo'yamoq|peynt
+P|paper|qog'oz|peyper
+P|parent|ota yoki ona|perint
+P|past|o'tgan|pest
+P|pasta|makaron|pasti
+P|path|yo'lak|peθ
+P|people|odamlar|pipil
+P|permanent|doimiy|pörminint
+P|permission|ruxsat|permishin
+P|person|shaxs, odam|pörsin
+P|phone|telefon|foun
+P|photo|surat|foutou
+P|phrase|ibora, so'z birikmasi|freyz
+P|pick|terib olmoq|pik
+P|pie|pirog|pay
+P|piece|bo'lak|pis
+P|pineapple|ananas|paynepil
+P|plan|reja|plen
+P|planet|sayyora|plenit
+P|plant|o'simlik|plent
+P|plate|likopcha|pleyt
+P|plenty|ko'p|plenti
+P|plural|ko'plik|pluril
+P|poem|she'r|pouim
+P|polite|xushmuomala|pilayt
+P|politely|xushmuomalalik bilan|pilaytli
+P|pond|hovuz|pand
+P|possessive|egalik|pizesiv
+P|possessive case|egalik kelishigi|pizesiv keys
+P|possibility|imkoniyat|pasibiliti
+P|post|pochta|poust
+P|preposition|predlog|prepizishin
+P|present|sovg'a; hozirgi|prezint
+P|probably|ehtimol|prabibli
+P|programme|dastur|prougrem
+P|prohibition|taqiq|prouibishin
+P|pronoun|olmosh|prounaun
+P|pumpkin|qovoq|pampkin
+P|put|qo'ymoq|put
+Q|quiet|jim|kvayit
+R|reach|yetib bormoq|rich
+R|read|o'qimoq|red
+R|reason|sabab|rizin
+R|relax|dam olmoq|rileks
+R|remain|qolmoq|rimeyn
+R|report|hisobot|riport
+R|restaurant|restoran|restrant
+R|return|qaytmoq|ritörn
+R|rhyme|qofiya|raym
+R|ride a horse|ot minmoq|rayd i hors
+R|ring|uzuk; qo'ng'iroq qilmoq|ring
+R|roller-skates|rolikli konki|rouler skeyts
+R|roof|tom|ruf
+R|row|qator|rou
+R|rubber|rezina|raber
+R|rubbish|axlat|rabish
+R|rude|qo'pol|rud
+R|rug|gilamcha|rag
+R|rule|qoida|rul
+S|sand|qum|send
+S|sandwich|buterbrod|senvich
+S|scarf|sharf|skarf
+S|scary|qo'rqinchli|skeri
+S|school subject|maktab fani|skul sabjikt
+S|scream|qichqirmoq|skrim
+S|seaside|dengiz bo'yi|sisayd
+S|send|yubormoq|send
+S|sentence|gap|sentins
+S|serve|xizmat qilmoq; taom tortmoq|sörv
+S|shall|-aylikmi (taklif)|shel
+S|share|bo'lishmoq|sher
+S|sheep|qo'y|ship
+S|shell|chig'anoq|shel
+S|shine|porlamoq|shayn
+S|short answer|qisqa javob|short enser
+S|short form|qisqa shakl|short form
+S|shout|baqirmoq|shaut
+S|shower|dush|shauer
+S|similar|o'xshash|similer
+S|skate|konkida uchmoq|skeyt
+S|skirt|yubka|skört
+S|sky|osmon|skay
+S|sleep|uxlamoq|slip
+S|slice|tilim|slays
+S|slide|sirpanmoq|slayd
+S|slowly|sekin|slouli
+S|snail|salyangoz|sneyl
+S|snake|ilon|sneyk
+S|snowball|qor to'pi|snoubol
+S|snowman|qorbobo|snoumen
+S|someone|kimdir|samvan
+S|something|nimadir|samθing
+S|somewhere|qayerdadir|samver
+S|soup|sho'rva|sup
+S|spelling|imlo|speling
+S|spider|o'rgimchak|spayder
+S|spot|dog'; joy|spat
+S|stamp your feet|oyog'ingizni depsinting|stemp yur fit
+S|stand|turmoq|stend
+S|statue|haykal|stechu
+S|stay|qolmoq|stey
+S|strawberry|qulupnay|stroberi
+S|street|ko'cha|strit
+S|subject|fan; mavzu|sabjikt
+S|sugar|shakar|shuger
+S|sweater|sviter|sveter
+S|sweet shop|shirinliklar do'koni|svit shap
+S|sweetie|konfet, shirinlik|sviti
+S|swimsuit|cho'milish kiyimi|svimsut
+S|swing|belanchak|sving
+S|syllable|bo'g'in|silibil
+T|tail|dum|teyl
+T|take off|yechmoq; ko'tarilmoq (samolyot)|teyk of
+T|tasty|mazali|teysti
+T|tea|choy|ti
+T|theatre|teatr|θiiter
+T|thief|o'g'ri|θif
+T|thirsty|chanqagan|θörsti
+T|throw|otmoq|θrou
+T|tidy|ozoda, tartibli|taydi
+T|tiger|yo'lbars|tayger
+T|tired|charchagan|tayerd
+T|toast|tost|toust
+T|tomato|pomidor|timatou
+T|toothbrush|tish cho'tkasi|tuθbrish
+T|touch|tegmoq|tach
+T|traffic|tirbandlik, transport harakati|trefik
+T|tree-house|daraxtdagi uycha|tri haus
+T|trick|hiyla|trik
+T|tummy|qorin (bolalar tilida)|tami
+T|turn (around)|burilmoq|törn iraund
+U|uncountable|sanalmaydigan|ankauntibil
+U|under|ostida|ander
+U|underwater|suv ostida|andervoter
+U|uniform|forma (kiyim)|yuniform
+U|use|ishlatmoq|yuz
+V|vegetable|sabzavot|vejtibil
+V|verb|fe'l|vörb
+V|video camera|videokamera|vidiou kemeri
+V|violin|skripka|vayilin
+V|visit|tashrif buyurmoq|vizit
+V|vowel|unli (harf)|vauil
+W|wall|devor|vol
+W|wardrobe|kiyim shkafi|vordroub
+W|warm|iliq|vorm
+W|wash|yuvmoq|vash
+W|watch TV|televizor ko'rmoq|vach tivi
+W|watermelon|tarvuz|votermelin
+W|wave your hands|qo'lingizni silkiting|veyv yur henz
+W|weather|ob-havo|vezer
+W|weekend|dam olish kunlari|vikend
+W|wheel|g'ildirak|vil
+W|wild|yovvoyi|vayld
+W|winter|qish|vinter
+W|wood|yog'och; o'rmon|vud
+Y|yacht|yaxta|yat
+Y|year|yil|yir
+Z|zoo|hayvonot bog'i|zu
