@@ -1,0 +1,335 @@
+# New Round-Up 2 — grammatika testlari
+# Savol:  mavzu|tur|savol|to'g'ri javob|noto'g'ri variantlar (;) bilan|tushuntirish
+# tur: MC = variantli (bo'sh joy ___), TR = o'zbekchasini ko'rib inglizcha gapni tanlash, TY = yozish
+# TY da bir nechta to'g'ri javob "/" bilan ajratiladi (masalan: isn't/is not)
+# Qoida: R|mavzu|matn   (qator ko'chirish uchun \n)
+R|1|Kishilik olmoshlari: I, you, he, she, it, we, you, they.\nbe: I am · he/she/it is · we/you/they are.\nhave got: I/you/we/they have got · he/she/it has got.\ncan + fe'l ("to"siz): I can swim. Inkor: can't. Savol: Can you swim?
+R|2|Ko'plik: odatda +s (book → books). s, x, ch, sh dan keyin +es (box → boxes, watch → watches). Undosh+y → ies (baby → babies).\nQoidasiz: man → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice.\nthis/these – yaqindagi (bitta/ko'p). that/those – uzoqdagi (bitta/ko'p).
+R|3|my, your, his, her, its, our, their + ot (my book).\nEgalik 's: Tom's bag.\nmine, yours, his, hers, ours, theirs – ot kelmaydi: The bag is mine.\nWhose bag? – Kimning sumkasi?
+R|4|There is + birlik yoki sanalmaydigan ot: There is a cat. There is some milk.\nThere are + ko'plik: There are two cats.\nsome – darak gapda, any – inkor va so'roq gapda: There aren't any apples. Are there any apples?
+R|5|am/is/are + fe'l-ing. Hozir bo'layotgan ish: now, at the moment, Look!, Listen!\nInkor: isn't playing. Savol: Is he playing?\nImlo: run → running, make → making, sit → sitting.
+R|6|Odatiy ish: every day, always, usually, often, sometimes, never.\nhe/she/it + fe'l-s: He plays. (goes, watches, studies, has).\nInkor: don't/doesn't + fe'l. Savol: Do/Does + ega + fe'l?
+R|7|Buyruq: fe'lning o'zi: Open the door. Inkor: Don't + fe'l: Don't run!\nTaklif: Let's + fe'l: Let's go!\nBe bilan: Be careful!
+R|8|in – ichida, on – ustida, at – nuqtada (at school), under – ostida, behind – orqasida, in front of – oldida, next to – yonida, between – orasida, opposite – qarshisida.
+R|9|at + soat, tun, dam olish kunlari: at 7 o'clock, at night.\non + kun, sana: on Monday, on 5th May.\nin + oy, yil, fasl, kun qismi: in May, in 2020, in winter, in the morning.\nfrom ... to ... – ...dan ...gacha.
+R|10|How many + sanaladigan ko'plik ot: How many books?\nHow much + sanalmaydigan ot: How much milk?\nNarx: How much is it?
+R|11|am/is/are going to + fe'l – reja yoki aniq belgiga asoslangan bashorat.\nI am going to study. Look at the clouds! It is going to rain.\nInkor: isn't going to. Savol: Are you going to ...?
+R|12|like / love / hate + fe'l-ing: I like swimming. She hates getting up early.\nInkor: doesn't like cooking. Savol: Do you like reading?
+R|13|must – kerak (kuchli); mustn't – mumkin emas (taqiq).\nhave to / has to – majburman; don't have to – shart emas.\nShall I/we ...? – taklif. May I ...? – ruxsat so'rash.
+R|14|was: I, he, she, it. were: you, we, they.\nInkor: wasn't / weren't. Savol: Was he ...? Were you ...?\nyesterday, last week, ago bilan ishlatiladi.
+R|15|have → had. Inkor/savol: didn't have, Did you have ...?\ncan → could (qila olardi). Inkor: couldn't. Savol: Could you ...?
+R|16|To'g'ri fe'l + ed: play → played; e bilan tugasa + d: like → liked; undosh+y → ied: study → studied; qisqa: stop → stopped.\nInkor: didn't + V1. Savol: Did + ega + V1?
+R|17|Noto'g'ri fe'llar 2-shaklda: go → went, see → saw, eat → ate, buy → bought, take → took ...\nInkor/savol: didn't / Did + V1 (asosiy fe'l o'zgarmaydi): I didn't see him. Did you see him?
+R|18|will + fe'l: va'da, qaror, bashorat. I will help you.\nInkor: won't (will not). Savol: Will you come?\ntomorrow, next week, soon bilan.
+R|19|What – nima; Who – kim; Where – qayerda; When – qachon; Why – nega; How – qanday; Which – qaysi; Whose – kimning; What time – soat nechada; How old – necha yosh; How much/many – qancha.
+R|20|Sifat – ot haqida: a quick dog. Ravish – fe'l haqida: runs quickly. Odatda sifat + ly: slow → slowly; happy → happily.\nQoidasiz: good → well. fast → fast, hard → hard.
+R|21|Qisqa sifat: tall → taller → the tallest (big → bigger → biggest; happy → happier → happiest).\nUzun sifat: more/most: more beautiful, the most beautiful.\nQoidasiz: good → better → best; bad → worse → worst.\nas ... as – ... kabi.
+R|22|and – va (qo'shish); but – lekin (qarama-qarshi); or – yoki (tanlov); because – chunki (sabab).
+1|MC|___ am a student.|I|You;He;She|am faqat I bilan ishlatiladi: I am.
+1|MC|She ___ got a red bike.|has|have;is;am|she/he/it bilan has got ishlatiladi.
+1|MC|They ___ at home now.|are|is;am;be|we/you/they bilan are ishlatiladi.
+1|MC|My brother ___ swim very well.|can|cans;is can;can to|can dan keyin fe'l o'zgarmaydi: can swim.
+1|MC|Look at Anna. ___ is my sister.|She|He;It;They|Anna – qiz, shuning uchun she.
+1|MC|Which sentence is correct?|He hasn't got a car.|He haven't got a car.;He doesn't got a car.;He isn't got a car.|has not got = hasn't got.
+1|MC|___ you got a pen?|Have|Has;Are;Do|you bilan have got: Have you got ...?
+1|TR|Men suzishni bilaman.|I can swim.|I can to swim.;I am swim.;I have swim.|"Qila olaman" = can + fe'l.
+1|TY|We ___ (be) good friends.|are||we bilan are.
+1|TY|He ___ got two sisters.|has||he bilan has got.
+1|TY|I ___ play the piano. (qila olmayman)|can't/cannot/can not||can inkori: can't.
+1|TY|She is tall. → She ___ tall. (inkor)|isn't/is not||is + not = isn't.
+1|TY|___ it a cat? (to be)|Is||it bilan Is ... ? savol.
+1|TY|He can run fast. → ___ he run fast? (savol)|Can||Savolda can ega oldiga chiqadi.
+2|MC|one box – two ___|boxes|boxs;boxies;boxen|x bilan tugasa +es.
+2|MC|one child – three ___|children|childs;childes;childrens|child → children (qoidasiz).
+2|MC|___ is my book. (yaqin, bitta)|This|These;That;Those|this – yaqindagi bitta narsa.
+2|MC|___ are my shoes. (yaqin)|These|This;That;Those|these – yaqindagi ko'p narsa.
+2|MC|Look at ___ birds over there!|those|these;this;that|over there – uzoqda, ko'plik: those.
+2|MC|one baby – two ___|babies|babys;babyes;babis|Undosh+y → ies.
+2|MC|Which is correct?|These are my feet.|These is my feet.;This are my feet.;Those is my foot.|these + are, ko'plik: feet.
+2|MC|one woman – two ___|women|womans;womens;womanes|woman → women.
+2|TR|Bu mening kitobim.|This is my book.|These is my book.;That is my book.;Those are my book.|Yaqindagi bitta narsa: This is ...
+2|TY|one tooth – two ___|teeth||tooth → teeth.
+2|TY|one watch – two ___|watches||ch bilan tugasa +es.
+2|TY|one man – two ___|men||man → men.
+2|TY|___ cars over there are fast. (that/those)|Those||Uzoqda va ko'plik: those.
+2|TY|one city – two ___|cities||Undosh+y → ies.
+3|MC|This is Anna. ___ bag is blue.|Her|His;She;Hers|Qizning (uning) = her + ot.
+3|MC|I have a dog. ___ name is Max.|Its|It's;Their;Her|its – hayvon/narsaning. It's = it is.
+3|MC|That's Tom's car. It's ___ car.|his|he;him;hers|Tom – o'g'il bola: his + ot.
+3|MC|We love ___ teacher.|our|we;us;ours|our + ot: bizning.
+3|MC|The books are ___. (meniki)|mine|my;me;I|mine – ot kelmaydi.
+3|MC|This is ___ book. (Mary)|Mary's|Marys;Marys';Mary|Egalik: ism + 's.
+3|MC|That is ___ house.|their|there;they;theirs|their – ularning. there – u yerda.
+3|MC|___ pen is this? – It's mine.|Whose|Who's;Who;Which|Whose – kimning.
+3|TR|Bu uning (qizning) sumkasi.|This is her bag.|This is she bag.;This is hers bag.;This is his bag.|Qiz: her + ot.
+3|TY|The bag is ___. (sizniki)|yours||yours – ot kelmaydi.
+3|TY|They love ___ new house. (they)|their||they → their + ot.
+3|TY|This is ___ pencil. (the boy)|the boy's||Egalik: the boy's.
+3|TY|___ shoes are these? (kimning)|Whose||Whose – kimning.
+3|TY|That bike is not mine. It's ___. (she)|hers||hers – uniki (qizniki), ot kelmaydi.
+4|MC|There ___ a cat on the sofa.|is|are;am;have|Bitta ot: there is.
+4|MC|There ___ three apples in the bag.|are|is;am;has|Ko'plik: there are.
+4|MC|There aren't ___ chairs.|any|some;a;an|Inkorda any.
+4|MC|Are there ___ biscuits?|any|some;a;an|Savolda any.
+4|MC|There is ___ milk in the fridge.|some|any;many;a|Darakda some.
+4|MC|Which is correct?|There aren't any books.|There isn't any books.;There not are any books.;There doesn't any books.|Ko'plik inkor: There aren't any + ko'plik.
+4|MC|___ there a park near here?|Is|Are;Do;Does|a park – birlik: Is there ...?
+4|MC|Would you like ___ tea?|some|any;many;a|Taklifda some ishlatiladi.
+4|TR|Stolda bir nechta olma bor.|There are some apples on the table.|There is some apples on the table.;There are any apples on the table.;They are some apples on the table.|Ko'plik darak: There are some ...
+4|TY|There ___ a book on the desk.|is||Bitta ot: there is.
+4|TY|There ___ two dogs in the garden.|are||Ko'plik: there are.
+4|TY|There isn't ___ water. (some/any)|any||Inkor: any.
+4|TY|Is there ___ sugar in your tea? (some/any)|any||Savol: any.
+4|TY|I can see ___ birds in the tree. (some/any)|some||Darak: some.
+5|MC|Look! The baby ___.|is sleeping|sleeps;sleep;is sleep|Look! – hozir: is + sleeping.
+5|MC|I ___ a letter now.|am writing|write;writes;is writing|I bilan am + fe'l-ing.
+5|MC|They ___ football at the moment.|are playing|plays;is playing;play|they bilan are + fe'l-ing.
+5|MC|She ___ TV now.|isn't watching|doesn't watching;not watching;isn't watch|Inkor: isn't + fe'l-ing.
+5|MC|___ you listening to me?|Are|Do;Is;Does|Savol: Are you + fe'l-ing?
+5|MC|run → ___ (V-ing)|running|runing;runs;runned|Qisqa unli+undosh: undosh ikkilanadi.
+5|MC|make → ___ (V-ing)|making|makeing;makking;maked|Oxirgi e tushib qoladi.
+5|MC|Which is correct?|We are having lunch now.|We having lunch now.;We are have lunch now.;We has lunch now.|are + fe'l-ing.
+5|TR|U hozir kitob o'qiyapti.|He is reading a book now.|He reads a book now.;He is read a book now.;He are reading a book now.|Hozir: is + reading.
+5|TY|The children ___ (play) in the garden now.|are playing||children – ko'plik: are playing.
+5|TY|I ___ (not/watch) TV now.|am not watching/'m not watching||I am not + fe'l-ing.
+5|TY|What ___ you doing?|are||you bilan are.
+5|TY|sit → V-ing|sitting||Undosh ikkilanadi.
+5|TY|Look! It ___ (rain).|is raining/'s raining||Look! – hozir.
+6|MC|He ___ to school by bus.|goes|go;going;is go|he + fe'l-es: goes.
+6|MC|I ___ coffee every morning.|drink|drinks;am drink;drinking|I bilan fe'l o'zgarmaydi.
+6|MC|She ___ like fish.|doesn't|don't;isn't;not|she + doesn't + fe'l.
+6|MC|___ you play tennis?|Do|Does;Are;Is|you bilan Do.
+6|MC|___ he work in a bank?|Does|Do;Is;Are|he bilan Does.
+6|MC|study → he ___|studies|studys;studyes;studis|Undosh+y → ies.
+6|MC|Which is correct?|She doesn't speak French.|She doesn't speaks French.;She don't speak French.;She not speak French.|doesn't dan keyin fe'l -s siz.
+6|MC|Which word means 100% (har doim)?|always|never;sometimes;often|always – har doim.
+6|TR|Siz inglizcha gapirasizmi?|Do you speak English?|Are you speak English?;Does you speak English?;You do speak English?|Savol: Do you + fe'l?
+6|TY|My mother ___ (cook) every day.|cooks||she/he/it + s.
+6|TY|Tom ___ (watch) TV in the evening.|watches||ch bilan tugasa +es.
+6|TY|They ___ (not/like) tea.|don't like/do not like||they + don't + fe'l.
+6|TY|___ she live here? (do/does)|Does||she bilan Does.
+6|TY|He ___ (have) a shower every morning.|has||have → has (he bilan).
+7|MC|___ the door, please.|Open|Opens;Opening;To open|Buyruq: fe'lning o'zi.
+7|MC|___ late for school!|Don't be|Not be;Aren't;Don't|Taqiq: Don't + fe'l.
+7|MC|___ go to the park! (taklif)|Let's|Let;Lets;We|Let's + fe'l: taklif.
+7|MC|Which is an order?|Sit down.|He sits down.;She is sitting.;They sit down.|Buyruqda ega yo'q, fe'lning o'zi.
+7|MC|Negative: Run in the corridor.|Don't run in the corridor.|Not run in the corridor.;Doesn't run in the corridor.;Don't to run in the corridor.|Don't + fe'l.
+7|MC|___ quiet, please!|Be|Is;Are;Being|Buyruqda be o'zgarmaydi.
+7|MC|___ me your pen.|Give|Gives;Giving;To give|Buyruq: fe'lning o'zi.
+7|TR|Eshikni yopmang.|Don't close the door.|Not close the door.;Doesn't close the door.;Close not the door.|Taqiq: Don't + fe'l.
+7|TY|___ (listen) to the teacher!|Listen||Buyruq: fe'lning o'zi.
+7|TY|___ (not/touch) the fire!|Don't touch/Do not touch||Taqiq: Don't + fe'l.
+7|TY|___ (be) careful!|Be||Buyruq: Be + sifat.
+7|TY|Let's ___ (go) to the cinema.|go||Let's + fe'l.
+7|TY|___ talk in class! (taqiq)|Don't||Taqiq: Don't + fe'l.
+8|MC|The book is ___ the table. (ustida)|on|in;at;under|on – ustida.
+8|MC|The cat is ___ the box. (ichida)|in|on;at;behind|in – ichida.
+8|MC|The ball is ___ the chair. (ostida)|under|on;in;next to|under – ostida.
+8|MC|I live ___ 25 Green Street.|at|in;on;under|Aniq manzil bilan at.
+8|MC|The bank is ___ the post office and the shop.|between|opposite;behind;under|between – ikki narsa orasida.
+8|MC|The school is ___ the park. (qarshisida)|opposite|between;under;in|opposite – qarshisida.
+8|MC|He is standing ___ me. (yonimda)|next to|between;under;in front|next to – yonida.
+8|MC|The garden is ___ the house. (orqasida)|behind|in front;between;on|behind – orqasida.
+8|MC|She is ___ school now. (maktabda)|at|on;under;between|at school – maktabda.
+8|TY|The lamp is ___ the bed. (yonida)|next to/beside/near||next to – yonida.
+8|TY|The dog is sitting ___ the door. (oldida)|in front of||in front of – oldida.
+8|TY|The picture is ___ the wall.|on||Devor ustida: on.
+8|TY|My bag is ___ the desk. (ostida)|under||under – ostida.
+8|TY|There is a cat ___ the tree. (orqasida)|behind||behind – orqasida.
+9|MC|I get up ___ 7 o'clock.|at|on;in;from|Soat bilan at.
+9|MC|We have English ___ Monday.|on|at;in;to|Kun bilan on.
+9|MC|My birthday is ___ May.|in|on;at;from|Oy bilan in.
+9|MC|He was born ___ 2010.|in|on;at;from|Yil bilan in.
+9|MC|I go to bed ___ night.|at|in;on;from|at night – kechasi.
+9|MC|It is cold ___ winter.|in|on;at;to|Fasl bilan in.
+9|MC|We have a party ___ 5th of June.|on|in;at;to|Sana bilan on.
+9|MC|They work ___ 9 to 5.|from|at;in;on|from ... to ... – dan ... gacha.
+9|MC|I have lunch ___ the afternoon.|in|on;at;from|in the morning/afternoon/evening.
+9|TY|School starts ___ September.|in||Oy bilan in.
+9|TY|I see my friends ___ Saturday.|on||Kun bilan on.
+9|TY|The film starts ___ 8 p.m.|at||Soat bilan at.
+9|TY|We play football ___ the morning.|in||in the morning.
+9|TY|I don't work ___ the weekend.|at/on||at the weekend (UK) / on the weekend (US).
+10|MC|___ apples are there?|How many|How much;How long;How old|apples – sanaladi: How many.
+10|MC|___ milk do you want?|How much|How many;How long;How old|milk – sanalmaydi: How much.
+10|MC|___ is this T-shirt? (narxi)|How much|How many;How long;How old|Narx: How much.
+10|MC|___ students are in your class?|How many|How much;How long;How old|students – sanaladi.
+10|MC|How much ___ do you need?|sugar|apples;books;eggs|much + sanalmaydigan ot.
+10|MC|How many ___ are there?|chairs|water;money;bread|many + sanaladigan ko'plik ot.
+10|MC|___ time do you have?|How much|How many;How long;How old|time – sanalmaydi.
+10|MC|___ brothers have you got?|How many|How much;How long;How old|brothers – sanaladi.
+10|TR|Bu qancha turadi?|How much is it?|How many is it?;How much it is?;How many it costs?|Narx: How much is it?
+10|TY|___ eggs do you need?|How many||eggs – sanaladi.
+10|TY|___ water is in the bottle?|How much||water – sanalmaydi.
+10|TY|___ is the bread? – It's 2 dollars.|How much||Narx so'raladi.
+10|TY|___ people are in the room?|How many||people – sanaladi.
+10|TY|___ money have you got?|How much||money – sanalmaydi.
+11|MC|I ___ visit my grandma tomorrow.|am going to|is going to;are going to;going to|I bilan am going to.
+11|MC|She ___ buy a new bag.|is going to|am going to;are going to;go to|she bilan is going to.
+11|MC|They ___ play football.|aren't going to|isn't going to;don't going to;not going to|they + aren't going to.
+11|MC|___ you going to study tonight?|Are|Do;Is;Does|you bilan Are.
+11|MC|Look at the clouds! It ___ rain.|is going to|will to;are going to;going to|Belgiga asoslangan bashorat: is going to.
+11|MC|Which is correct?|He is going to travel.|He is going travel.;He going to travel.;He goes to travel.|am/is/are + going to + fe'l.
+11|MC|What ___ you going to do?|are|do;is;does|you bilan are.
+11|MC|We ___ going to have a picnic.|are|is;am;do|we bilan are.
+11|TR|Men ertaga kino ko'rmoqchiman.|I am going to watch a film tomorrow.|I going to watch a film tomorrow.;I am go to watch a film tomorrow.;I going watch a film tomorrow.|am going to + fe'l.
+11|TY|I ___ going to cook dinner.|am||I bilan am.
+11|TY|He ___ (not) going to come.|isn't/is not||he + isn't going to.
+11|TY|___ she going to call you?|Is||she bilan Is.
+11|TY|We are going to ___ (travel) by train.|travel||going to + V1.
+11|TY|Are they going ___ buy a house?|to||going to + fe'l.
+12|MC|She loves ___.|swimming|swim;swims;to swimming|love + fe'l-ing.
+12|MC|He hates ___ up early.|getting|get;gets;got|hate + fe'l-ing.
+12|MC|They ___ playing chess.|love|loves;are love;loving|they bilan love.
+12|MC|My sister ___ dancing.|likes|like;are like;liking|sister – she: likes.
+12|MC|I don't like ___ vegetables.|eating|eat;ate;eats|like + fe'l-ing.
+12|MC|Do you like ___ TV?|watching|watch;watched;to watching|like + fe'l-ing.
+12|MC|Which is correct?|I hate washing the dishes.|I hate wash the dishes.;I hating washing dishes.;I hates washing the dishes.|hate + fe'l-ing.
+12|MC|___ he like swimming?|Does|Do;Is;Are|he bilan Does.
+12|TR|Men kitob o'qishni yaxshi ko'raman.|I love reading books.|I love read books.;I am love reading books.;I loves reading books.|love + fe'l-ing.
+12|TY|She likes ___ (draw) pictures.|drawing||like + fe'l-ing.
+12|TY|I hate ___ (run) in the rain.|running||run → running.
+12|TY|We love ___ (swim) in summer.|swimming||swim → swimming.
+12|TY|He ___ (not/like) cleaning his room.|doesn't like/does not like||he + doesn't like.
+12|TY|My dad likes ___ (cook).|cooking||like + fe'l-ing.
+13|MC|You ___ stop at a red light.|must|mustn't;shall;may|Majburiyat: must.
+13|MC|You ___ smoke here. (taqiq)|mustn't|must;have to;shall|Taqiq: mustn't.
+13|MC|I ___ go to school every day.|have to|must to;has to;mustn't|I bilan have to.
+13|MC|She ___ get up early on Sundays. (shart emas)|doesn't have to|mustn't;hasn't to;don't have to|she + doesn't have to.
+13|MC|___ I open the window? (taklif)|Shall|May;Must;Have|Shall I ...? – taklif.
+13|MC|___ I come in? (ruxsat)|May|Shall;Must;Have|May I ...? – ruxsat so'rash.
+13|MC|He ___ wear a uniform at school.|has to|have to;must to;mustn't to|he bilan has to.
+13|MC|We ___ be late for school.|mustn't|don't must;mustn't to;haven't must|Taqiq: mustn't.
+13|TR|Maktabga kech qolmasligimiz kerak.|We mustn't be late for school.|We don't must be late for school.;We mustn't to be late for school.;We haven't be late for school.|mustn't + fe'l.
+13|TY|You ___ cross the road here. It's dangerous! (taqiq)|mustn't/must not||Taqiq: mustn't.
+13|TY|She ___ (have to) work on Saturday.|has to||she bilan has to.
+13|TY|___ I borrow your pen? (ruxsat so'rash)|May||May I ...?
+13|TY|I ___ to wear glasses.|have||I have to + fe'l.
+13|TY|___ we dance? (taklif)|Shall||Shall we ...? – taklif.
+14|MC|I ___ at home yesterday.|was|were;am;is|I bilan was.
+14|MC|They ___ in London last week.|were|was;are;is|they bilan were.
+14|MC|She ___ happy yesterday.|wasn't|weren't;isn't;didn't|she + wasn't.
+14|MC|___ you at school yesterday?|Were|Was;Are;Did|you bilan Were.
+14|MC|___ he tired last night?|Was|Were;Is;Did|he bilan Was.
+14|MC|We ___ at the cinema.|were|was;are;did|we bilan were.
+14|MC|The weather ___ cold.|was|were;is;did|weather – birlik: was.
+14|MC|Which is correct?|They weren't at home.|They wasn't at home.;They aren't at home yesterday.;They didn't be at home.|they + weren't.
+14|TR|Kecha men charchagan edim.|I was tired yesterday.|I were tired yesterday.;I am tired yesterday.;I did tired yesterday.|I bilan was.
+14|TY|He ___ in the garden an hour ago.|was||he bilan was.
+14|TY|You ___ late yesterday.|were||you bilan were.
+14|TY|It ___ (not) a good film.|wasn't/was not||it + wasn't.
+14|TY|___ she a doctor last year?|Was||she bilan Was.
+14|TY|We ___ (not) at school on Sunday.|weren't/were not||we + weren't.
+15|MC|I ___ a bike when I was ten.|had|have;has;did|have → had.
+15|MC|She ___ swim when she was five.|could|can;cans;can to|can → could.
+15|MC|He ___ drive last year.|couldn't|can't;didn't can;couldn't to|could inkori: couldn't.
+15|MC|We ___ a big house in 2015.|had|have;has;were|2015 – o'tgan: had.
+15|MC|___ you swim when you were young?|Could|Can;Did can;Do|Savol: Could you ...?
+15|MC|They didn't ___ time yesterday.|have|had;has;having|didn't + V1.
+15|MC|Which is correct?|I couldn't find my keys.|I didn't could find my keys.;I can't found my keys.;I couldn't found my keys.|couldn't + V1.
+15|MC|___ you have a dog when you were a child?|Did|Were;Had;Do|had savoli: Did you have ...?
+15|TR|U besh yoshida o'qiy olardi.|He could read when he was five.|He can read when he was five.;He couldn't read when he was five.;He could to read when he was five.|could + V1.
+15|TY|Yesterday I ___ a headache. (have)|had||have → had.
+15|TY|She ___ (can) run fast when she was young.|could||can → could.
+15|TY|He ___ (not/can) speak English last year.|couldn't/could not||could inkori.
+15|TY|___ they have a car? (past)|Did||Savol: Did + have.
+15|TY|We didn't ___ lunch. (have)|have||didn't + V1.
+16|MC|She ___ the piano yesterday.|played|play;plays;playing|+ed.
+16|MC|I ___ my homework last night.|finished|finish;finishs;finishing|+ed.
+16|MC|They ___ the window.|closed|close;closes;closing|e bilan tugasa +d.
+16|MC|He ___ to school yesterday.|didn't walk|didn't walked;doesn't walk;not walked|didn't + V1.
+16|MC|___ you watch TV last night?|Did|Do;Does;Were|Savol: Did + V1.
+16|MC|study → past|studied|studyed;studed;studys|Undosh+y → ied.
+16|MC|stop → past|stopped|stoped;stopt;stoppd|Qisqa unli+undosh: ikkilanadi.
+16|MC|Which is correct?|Did she call you?|Did she called you?;Does she called you?;Was she call you?|Did + V1.
+16|TR|Biz kecha futbol o'ynadik.|We played football yesterday.|We play football yesterday.;We did played football yesterday.;We were play football yesterday.|+ed: played.
+16|TY|He ___ (visit) his uncle last week.|visited||+ed.
+16|TY|I ___ (not/clean) my room.|didn't clean/did not clean||didn't + V1.
+16|TY|carry → past|carried||Undosh+y → ied.
+16|TY|Did they ___ (help) you?|help||Did + V1.
+16|TY|She ___ (cry) a lot yesterday.|cried||Undosh+y → ied.
+17|MC|I ___ to the market yesterday.|went|go;goed;gone|go → went.
+17|MC|She ___ a new dress last week. (buy)|bought|buyed;buy;buys|buy → bought.
+17|MC|They ___ a film last night. (see)|saw|seed;seen;see|see → saw.
+17|MC|He ___ breakfast at 7. (eat)|ate|eated;eaten;eat|eat → ate.
+17|MC|We ___ him at the party. (meet)|met|meeted;meet;meets|meet → met.
+17|MC|She ___ a letter. (write)|wrote|writed;written;writes|write → wrote.
+17|MC|I ___ my keys. (lose)|lost|losed;lose;loses|lose → lost.
+17|MC|Which is correct?|I didn't see him.|I didn't saw him.;I not see him.;I don't saw him.|didn't + V1.
+17|TR|U kecha menga kitob berdi.|He gave me a book yesterday.|He gived me a book yesterday.;He give me a book yesterday.;He did gave me a book yesterday.|give → gave.
+17|TY|come → past|came||come → came.
+17|TY|drink → past|drank||drink → drank.
+17|TY|take → past|took||take → took.
+17|TY|I ___ (not/go) to school yesterday.|didn't go/did not go||didn't + V1.
+17|TY|Did you ___ (see) the film?|see||Did + V1.
+18|MC|I ___ help you.|will|am;do;did|will + V1: va'da.
+18|MC|It ___ rain tomorrow.|won't|isn't;doesn't;don't|will not = won't.
+18|MC|___ you come to my party?|Will|Do;Are;Did|Savol: Will you ...?
+18|MC|She ___ be 12 next year.|will|is;does;did|next year – kelajak: will.
+18|MC|I think it ___ be sunny.|will|does;is;did|Bashorat: will.
+18|MC|Which is correct?|He will go tomorrow.|He will goes tomorrow.;He wills go tomorrow.;He will to go tomorrow.|will + V1.
+18|MC|Don't worry. I ___ call you.|will|am;do;did|Va'da: will.
+18|MC|They ___ be late.|won't|aren't;don't;didn't|Inkor kelajak: won't.
+18|TR|Men ertaga kelaman.|I will come tomorrow.|I will came tomorrow.;I will to come tomorrow.;I come will tomorrow.|will + V1.
+18|TY|We ___ (go) to London next week. (will)|will go/'ll go||will + V1.
+18|TY|She ___ (not/come) to the party.|won't come/will not come||will not = won't.
+18|TY|___ it rain tomorrow?|Will||Savol: Will + ega + V1?
+18|TY|I'll = I ___|will||'ll = will.
+18|TY|Tomorrow I ___ (visit) my aunt.|will visit/'ll visit||will + V1.
+19|MC|___ is your name?|What|Who;Where;When|Ism – what.
+19|MC|___ do you live? – In Tashkent.|Where|When;Who;Why|Joy – where.
+19|MC|___ is that man? – My uncle.|Who|What;Where;Why|Kim – who.
+19|MC|___ do you go to bed? – At 10.|What time|Where;Who;Why|Soat nechada – what time.
+19|MC|___ are you crying? – Because I'm sad.|Why|Where;Who;When|Sabab – why.
+19|MC|___ is your birthday? – In May.|When|Where;Who;Why|Vaqt – when.
+19|MC|___ old are you?|How|What;Who;Where|How old – necha yoshda.
+19|MC|___ bag is this? – It's Ali's.|Whose|Who;Which;Where|Kimning – whose.
+19|MC|___ do you prefer, tea or coffee?|Which|Who;Where;Why|Tanlov: which.
+19|TY|___ are you from? (qayerdan)|Where||Joy – where.
+19|TY|___ do you get up? – At 7 o'clock.|What time||Soat – what time.
+19|TY|___ do you go to school? – By bus.|How||Qanday – how.
+19|TY|___ is she? – She's my sister.|Who||Kim – who.
+19|TY|___ do you like this film? – Because it's funny.|Why||Sabab – why.
+20|MC|She is a ___ girl.|beautiful|beautifully;beauty;beautifuly|Ot oldidan sifat.
+20|MC|He runs ___.|fast|fastly;quick;quickness|fast – sifat ham, ravish ham.
+20|MC|She sings ___.|beautifully|beautiful;beauty;beautifuly|Fe'ldan keyin ravish.
+20|MC|He is a ___ driver.|careful|carefully;care;carefulness|Ot oldidan sifat.
+20|MC|Drive ___!|carefully|careful;care;carefuly|Fe'ldan keyin ravish.
+20|MC|good (ravish) →|well|goodly;gooder;best|good → well.
+20|MC|He speaks English ___.|well|good;goodly;best|Fe'ldan keyin well.
+20|MC|Which is correct?|She works hard.|She works hardly.;She works hards.;She work hardly.|hard – ravish ham.
+20|TR|U sekin gapiradi.|He speaks slowly.|He speaks slow.;He speaks slowness.;He speak slowly.|Fe'ldan keyin ravish: slowly.
+20|TY|quick → adverb|quickly||+ly.
+20|TY|happy → adverb|happily||y → ily.
+20|TY|He is a good singer. He sings ___.|well||good → well.
+20|TY|danger → adjective|dangerous||danger → dangerous.
+20|TY|The baby sleeps ___. (quiet)|quietly||Fe'ldan keyin ravish.
+21|MC|Tom is ___ than Ali. (tall)|taller|tallest;more tall;tall|Qisqa sifat + er.
+21|MC|This is the ___ day of the year. (hot)|hottest|hotter;most hot;hotest|the + sifat + est; undosh ikkilanadi.
+21|MC|A car is ___ than a bike. (expensive)|more expensive|expensiver;most expensive;expensivest|Uzun sifat: more.
+21|MC|She is the ___ girl in the class. (clever)|cleverest|cleverer;most clever;clevererest|the + sifat + est.
+21|MC|good → better → ___|best|goodest;most good;betterest|Qoidasiz: good, better, best.
+21|MC|bad → ___ → worst|worse|badder;more bad;worser|Qoidasiz: bad, worse, worst.
+21|MC|He is as tall ___ his brother.|as|than;that;like|as ... as.
+21|MC|This book is ___ interesting than that one.|more|most;much;very|Uzun sifat: more ... than.
+21|MC|Which is correct?|My house is bigger than yours.|My house is more big than yours.;My house is biger than yours.;My house is bigger that yours.|big → bigger; than.
+21|TY|big → comparative|bigger||Undosh ikkilanadi.
+21|TY|happy → superlative|happiest||y → iest.
+21|TY|beautiful → comparative|more beautiful||Uzun sifat: more.
+21|TY|Elephants are ___ (heavy) than horses.|heavier||y → ier.
+21|TY|This is the ___ (good) film.|best||good → best.
+22|MC|I like tea ___ coffee.|and|but;or;because|Qo'shish: and.
+22|MC|I like tea, ___ I don't like coffee.|but|and;or;because|Qarama-qarshilik: but.
+22|MC|Do you want tea ___ coffee?|or|and;but;because|Tanlov: or.
+22|MC|I stayed at home ___ it was raining.|because|and;but;or|Sabab: because.
+22|MC|She is poor ___ she is happy.|but|and;or;because|Qarama-qarshilik: but.
+22|MC|He is tall ___ strong.|and|but;or;because|Qo'shish: and.
+22|MC|We can walk ___ take a bus.|or|and;but;because|Tanlov: or.
+22|MC|I'm tired ___ I worked hard.|because|and;but;or|Sabab: because.
+22|MC|He wanted to go, ___ he had no money.|but|and;or;because|Qarama-qarshilik: but.
+22|TR|Men mushuk va it saqlayman.|I have a cat and a dog.|I have a cat but a dog.;I have a cat because a dog.;I have a cat or a dog.|Qo'shish: and.
+22|TY|I have a cat ___ a dog. (va)|and||and – va.
+22|TY|She didn't come ___ she was ill.|because||because – chunki.
+22|TY|Is it red ___ blue?|or||or – yoki.
+22|TY|I like apples, ___ I don't like bananas.|but||but – lekin.
+22|TY|Ali ___ Vali are brothers.|and||and – va.

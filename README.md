@@ -36,3 +36,11 @@ GitHub'ga yuklang (push) → **Actions → Build APK** → tugagach pastdagi **A
 - Ma'lumotlar: `app/src/main/assets/words.txt`, format: `Harf|Inglizcha|O'zbekcha|O'zbekcha o'qilishi`.
   Tarjima yoki talaffuzni shu faylda o'zgartirish yoki yangi qator qo'shish mumkin (kod o'zgarmaydi).
 - Dastur logikasi: `Words.kt`, ekranlar: `MainActivity.kt` (showWordMenu / showWordQuestion / showWordResult).
+
+## Grammatika testlari (New Round-Up 2, v1.5)
+- 22 ta mavzu (Personal Pronouns ... And–But–Or–Because), har birida qisqa qoida (o'zbekcha) va 14 ga yaqin savol, jami 308 ta.
+- Savol turlari: variantli (MC), o'zbekchadan inglizcha gap tanlash (TR), yozish (TY). Har javobdan keyin qisqa tushuntirish chiqadi.
+- Takrorlash: 1–7, 8–14, 15–22 mavzular aralash, hamma mavzular aralash va "Xato savollar".
+- Mavzu natijasi 80% dan past bo'lsa "Takrorlash kerak" deb belgilanadi.
+- Savollar: `app/src/main/assets/grammar.txt` (format: `mavzu|tur|savol|to'g'ri javob|noto'g'ri variantlar (;)|tushuntirish`, qoida: `R|mavzu|matn`). Kodga tegmasdan tahrirlash mumkin.
+- Mantiq: `Grammar.kt`, ekranlar: `MainActivity.kt` (showGrammarMenu / showUnitIntro / showGrammarQuestion / showGrammarResult).

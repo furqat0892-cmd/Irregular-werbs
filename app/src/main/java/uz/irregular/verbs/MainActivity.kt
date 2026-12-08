@@ -51,6 +51,7 @@ class MainActivity : Activity() {
         prefs = getSharedPreferences("verbs", Context.MODE_PRIVATE)
         count = prefs.getInt("count", 20)
         Words.load(this)
+        Grammar.load(this)
         tts = TextToSpeech(this) { status ->
             if (status == TextToSpeech.SUCCESS) {
                 val r = tts?.setLanguage(Locale.US)
@@ -212,13 +213,18 @@ class MainActivity : Activity() {
             col.addView(c, lp(10))
         }
 
+        val gc = box { showGrammarMenu() }
+        gc.addView(tv("Grammatika testlari (Round-Up 2)", 17f, cText, true))
+        gc.addView(tv("22 ta mavzu: qisqa qoida, test va takrorlash", 13f, cMuted), lp(2))
+        col.addView(gc, lp(18))
+
         val wc = box { showWordMenu() }
         wc.addView(tv("So'zlar testi (Word List)", 17f, cText, true))
         wc.addView(
             tv("Round Up 2 lug'ati: A–Z harflar bo'yicha, ${Words.all.size} ta so'z, talaffuz bilan", 13f, cMuted),
             lp(2)
         )
-        col.addView(wc, lp(18))
+        col.addView(wc, lp(10))
 
         val list = box { showList() }
         list.addView(tv("Fe'llar ro'yxati", 17f, cText, true))
@@ -737,6 +743,313 @@ class MainActivity : Activity() {
         val menu = btn("So'zlar menyusi", cCard, cText, 17f)
         menu.background = rounded(cCard, 14, cLine)
         menu.setOnClickListener { showWordMenu() }
+        col.addView(menu, lp(10))
+
+        setContentView(page(col))
+    }
+
+    // ---------- Grammatika testlari (New Round-Up 2) ----------
+
+    private fun gTitle(key: String) = when {
+        key == "*" -> "Hamma mavzular aralash"
+        key == "!" -> "Xato savollar"
+        key.startsWith("u") -> "${key.substring(1)}-mavzu"
+        key.startsWith("m") -> "${key.substring(1)}-mavzular aralash"
+        else -> key
+    }
+
+    private fun gid(q: GQ) = "${q.unit}#${q.q}"
+
+    private fun showGrammarMenu() {
+        onMenu = false
+        backAction = { showMenu() }
+        val col = vertical()
+        val back = tv("← Menyu", 15f, cAccent, true)
+        back.setOnClickListener { showMenu() }
+        col.addView(back, lp())
+        col.addView(tv("Grammatika testlari", 26f, cText, true), lp(10))
+        col.addView(
+            tv("New Round-Up 2 · ${Grammar.units.size} ta mavzu · ${Grammar.qs.size} ta savol", 13f, cMuted),
+            lp(4)
+        )
+        if (Grammar.qs.isEmpty()) {
+            col.addView(tv("Savollar fayli (assets/grammar.txt) topilmadi.", 15f, cRed), lp(20))
+            setContentView(page(col))
+            return
+        }
+
+        col.addView(tv("Takrorlash (eski mavzular tez unutiladi)", 13f, cMuted), lp(20))
+        val reps = listOf(
+            "m1-7" to "1–7 mavzular aralash",
+            "m8-14" to "8–14 mavzular aralash",
+            "m15-22" to "15–22 mavzular aralash",
+            "*" to "Hamma mavzular aralash"
+        )
+        for ((k, t) in reps) {
+            val c = box { startGrammarQuiz(k) }
+            c.addView(tv(t, 17f, cText, true))
+            val best = prefs.getInt("gbest_$k", -1)
+            c.addView(
+                tv(if (best >= 0) "20 ta tasodifiy savol · eng yaxshi: $best%" else "20 ta tasodifiy savol", 13f, cMuted),
+                lp(2)
+            )
+            col.addView(c, lp(8))
+        }
+        val gn = prefs.getStringSet("gwrong", emptySet())!!.size
+        val wrongCard = box { startGrammarQuiz("!") }
+        wrongCard.addView(tv("Xato savollar", 17f, cText, true))
+        wrongCard.addView(tv("Oldin xato qilgan savollaringiz: $gn ta", 13f, cMuted), lp(2))
+        col.addView(wrongCard, lp(8))
+
+        col.addView(tv("Mavzular (qoida + test)", 13f, cMuted), lp(20))
+        Grammar.units.forEachIndexed { idx, (en, uz) ->
+            val u = idx + 1
+            val c = box { showUnitIntro(u) }
+            c.addView(tv("$u. $en", 16f, cEn, true))
+            c.addView(tv(uz, 13f, cMuted), lp(2))
+            val best = prefs.getInt("gbest_u$u", -1)
+            val st = when {
+                best < 0 -> "Hali yechilmagan"
+                best >= 80 -> "✓ $best%"
+                else -> "Takrorlash kerak · $best%"
+            }
+            val sc = when {
+                best < 0 -> cMuted
+                best >= 80 -> Color.parseColor("#4ADE80")
+                else -> Color.parseColor("#FBBF24")
+            }
+            c.addView(tv(st, 12f, sc), lp(4))
+            col.addView(c, lp(8))
+        }
+        setContentView(page(col))
+    }
+
+    private fun showUnitIntro(u: Int) {
+        onMenu = false
+        backAction = { showGrammarMenu() }
+        val (en, uz) = Grammar.units[u - 1]
+        val n = Grammar.qs.count { it.unit == u }
+        val col = vertical()
+        val back = tv("← Mavzular", 15f, cAccent, true)
+        back.setOnClickListener { showGrammarMenu() }
+        col.addView(back, lp())
+        col.addView(tv("$u. $en", 22f, cEn, true), lp(10))
+        col.addView(tv(uz, 14f, cMuted), lp(2))
+        col.addView(tv("Qisqa qoida", 13f, cMuted), lp(20))
+        val b = box()
+        b.addView(tv(Grammar.rules[u] ?: "—", 16f, cText))
+        col.addView(b, lp(8))
+        val start = btn("Testni boshlash ($n ta savol)", cAccent, cBg, 17f)
+        start.setOnClickListener { startGrammarQuiz("u$u") }
+        col.addView(start, lp(22))
+        setContentView(page(col))
+    }
+
+    private fun startGrammarQuiz(key: String) {
+        val all = Grammar.qs
+        val pool: List<GQ> = when {
+            key == "*" -> all.shuffled().take(20)
+            key == "!" -> {
+                val w = prefs.getStringSet("gwrong", emptySet())!!
+                all.filter { gid(it) in w }.shuffled()
+            }
+            key.startsWith("u") -> {
+                val u = key.substring(1).toInt()
+                all.filter { it.unit == u }.shuffled()
+            }
+            key.startsWith("m") -> {
+                val r = key.substring(1).split("-").map { it.toInt() }
+                all.filter { it.unit in r[0]..r[1] }.shuffled().take(20)
+            }
+            else -> emptyList()
+        }
+        if (pool.isEmpty()) {
+            Toast.makeText(this, "Hozircha xato savol yo'q — avval mavzu testini yeching!", Toast.LENGTH_LONG).show()
+            return
+        }
+        showGrammarQuestion(key, pool, 0, 0, mutableListOf())
+    }
+
+    private fun showGrammarQuestion(key: String, qs: List<GQ>, i: Int, score: Int, wrong: MutableList<GQ>) {
+        onMenu = false
+        backAction = { showGrammarMenu() }
+        val q = qs[i]
+        var answered = false
+        var now = score
+
+        val col = vertical()
+
+        val head = LinearLayout(this)
+        head.orientation = LinearLayout.HORIZONTAL
+        head.addView(
+            tv("${gTitle(key)} · ${i + 1} / ${qs.size}", 14f, cMuted),
+            LinearLayout.LayoutParams(0, WRAP, 1f)
+        )
+        head.addView(tv("✔ $score", 14f, cAccent, true))
+        col.addView(head, lp())
+
+        val bar = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal)
+        bar.max = qs.size
+        bar.progress = i
+        col.addView(bar, lp(8, dp(8)))
+
+        val kind = when (q.type) {
+            "TY" -> "Yozing"
+            "TR" -> "Inglizchasini tanlang"
+            else -> "To'g'ri javobni tanlang"
+        }
+        val pc = box()
+        pc.gravity = Gravity.CENTER_HORIZONTAL
+        pc.addView(tv("${q.unit}-mavzu · $kind", 13f, cAccent, false, true), lp())
+        pc.addView(tv(q.q, 22f, if (q.type == "TR") cText else cEn, true, true), lp(12))
+        col.addView(pc, lp(18))
+
+        val first = q.answer.split("/")[0]
+        val full = if ("___" in q.q) q.q.replace("___", first) else first
+
+        val fb = tv("", 16f, cText, true, true)
+        fb.visibility = View.GONE
+        val ex = tv(q.expl, 15f, cText, false, true)
+        ex.visibility = View.GONE
+        ex.setPadding(dp(8), dp(10), dp(8), dp(2))
+        val speak = tv("🔊 To'g'ri javobni eshitish", 15f, cAccent, true, true)
+        speak.visibility = View.GONE
+        speak.setPadding(dp(12), dp(10), dp(12), dp(4))
+        speak.setOnClickListener { say(full) }
+
+        val next = btn(if (i + 1 < qs.size) "Keyingisi →" else "Natijani ko'rish", cAccent, cBg, 17f)
+        next.visibility = View.GONE
+        next.setOnClickListener {
+            if (i + 1 < qs.size) showGrammarQuestion(key, qs, i + 1, now, wrong)
+            else showGrammarResult(key, qs.size, now, wrong)
+        }
+
+        fun afterAnswer(ok: Boolean) {
+            answered = true
+            if (ok) now++ else wrong.add(q)
+            val set = prefs.getStringSet("gwrong", emptySet())!!.toMutableSet()
+            if (ok) {
+                if (key == "!") set.remove(gid(q))
+            } else {
+                set.add(gid(q))
+            }
+            prefs.edit().putStringSet("gwrong", set).apply()
+            fb.text = if (ok) "To'g'ri! ✓" else "Xato ✗   To'g'ri javob: ${q.shownAnswer()}"
+            fb.setTextColor(if (ok) Color.parseColor("#4ADE80") else Color.parseColor("#F87171"))
+            fb.visibility = View.VISIBLE
+            ex.visibility = View.VISIBLE
+            speak.visibility = View.VISIBLE
+            next.visibility = View.VISIBLE
+        }
+
+        if (q.type != "TY") {
+            val opts = q.options()
+            val bs = ArrayList<Button>()
+            for (o in opts) {
+                val b = btn(o, cCard, cEn, 17f)
+                b.background = rounded(cCard, 14, cLine)
+                bs.add(b)
+                b.setOnClickListener {
+                    if (answered) return@setOnClickListener
+                    val ok = o == q.answer
+                    for (k in opts.indices) {
+                        if (opts[k] == q.answer) {
+                            bs[k].background = rounded(cGreen, 14)
+                            bs[k].setTextColor(Color.WHITE)
+                        }
+                    }
+                    if (!ok) {
+                        b.background = rounded(cRed, 14)
+                        b.setTextColor(Color.WHITE)
+                    }
+                    afterAnswer(ok)
+                }
+                col.addView(b, lp(10))
+            }
+        } else {
+            val imm = getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager
+            val e = EditText(this)
+            e.hint = "Javobni yozing"
+            e.setHintTextColor(cMuted)
+            e.setTextColor(cEn)
+            e.textSize = 22f
+            e.background = rounded(cCard, 14, cLine)
+            e.setPadding(dp(16), dp(12), dp(16), dp(12))
+            e.setSingleLine(true)
+            e.inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
+            e.imeOptions = EditorInfo.IME_ACTION_DONE
+            val check = btn("Tekshirish", cAccent, cBg, 17f)
+
+            fun doCheck() {
+                if (answered) return
+                val s = e.text.toString().trim()
+                if (s.isEmpty()) {
+                    Toast.makeText(this, "Javobni yozing", Toast.LENGTH_SHORT).show()
+                    return
+                }
+                e.isEnabled = false
+                imm.hideSoftInputFromWindow(col.windowToken, 0)
+                check.visibility = View.GONE
+                afterAnswer(q.check(s))
+            }
+            e.setOnEditorActionListener { _, _, _ ->
+                doCheck()
+                true
+            }
+            check.setOnClickListener { doCheck() }
+            col.addView(e, lp(14))
+            col.addView(check, lp(14))
+            e.requestFocus()
+            e.postDelayed({ imm.showSoftInput(e, InputMethodManager.SHOW_IMPLICIT) }, 250)
+        }
+
+        col.addView(fb, lp(18))
+        col.addView(ex, lp(4))
+        col.addView(speak, lp(4))
+        col.addView(next, lp(12))
+
+        setContentView(page(col))
+    }
+
+    private fun showGrammarResult(key: String, total: Int, score: Int, wrong: List<GQ>) {
+        onMenu = false
+        backAction = { showGrammarMenu() }
+        val pct = score * 100 / total
+        val bk = "gbest_$key"
+        if (pct > prefs.getInt(bk, -1)) prefs.edit().putInt(bk, pct).apply()
+
+        val msg = when {
+            pct >= 90 -> "Ajoyib! 🏆"
+            pct >= 70 -> "Yaxshi! 👍"
+            pct >= 50 -> "Yomon emas, davom eting 💪"
+            else -> "Qoidani qayta o'qib, yana urinib ko'ring 📚"
+        }
+
+        val col = vertical()
+        col.addView(tv(gTitle(key), 14f, cMuted, false, true), lp())
+        col.addView(tv("$pct%", 56f, cAccent, true, true), lp(16))
+        col.addView(tv("$score / $total to'g'ri", 18f, cText, false, true), lp(4))
+        col.addView(tv(msg, 18f, cText, true, true), lp(8))
+
+        if (wrong.isNotEmpty()) {
+            col.addView(tv("Xatolar", 13f, cMuted), lp(26))
+            val b = box()
+            wrong.distinctBy { gid(it) }.forEachIndexed { k, q ->
+                val item = vertical()
+                item.addView(tv(q.q, 16f, if (q.type == "TR") cText else cEn, true))
+                item.addView(tv("To'g'ri: ${q.shownAnswer()}", 14f, Color.parseColor("#4ADE80")), lp(2))
+                item.addView(tv(q.expl, 13f, cMuted), lp(2))
+                b.addView(item, lp(if (k == 0) 0 else 14))
+            }
+            col.addView(b, lp(8))
+        }
+
+        val again = btn("Qayta boshlash", cAccent, cBg, 17f)
+        again.setOnClickListener { startGrammarQuiz(key) }
+        col.addView(again, lp(26))
+        val menu = btn("Mavzular", cCard, cText, 17f)
+        menu.background = rounded(cCard, 14, cLine)
+        menu.setOnClickListener { showGrammarMenu() }
         col.addView(menu, lp(10))
 
         setContentView(page(col))
