@@ -1,0 +1,157 @@
+# Speaking mashqlari (New Round-Up 2 mavzulari bo'yicha)
+# Q|mavzu|savol|namunaviy javob|o'zbekcha ma'nosi   — savol-javob (savolni eshiting, javobni ovoz chiqarib ayting)
+# D|mavzu|kim|inglizcha gap|o'zbekcha   — dialog (A va B ning qatorlari)
+Q|1|What is your name?|My name is Ali. I am twelve years old.|Ismingiz nima? – Mening ismim Ali. Men o'n ikki yoshdaman.
+Q|1|Have you got a brother or a sister?|Yes, I have got a sister. She is ten.|Akangiz yoki singlingiz bormi? – Ha, singlim bor. U o'n yoshda.
+Q|1|Can you swim?|Yes, I can. I can swim very well.|Suza olasizmi? – Ha, juda yaxshi suza olaman.
+D|1|A|Hi! I am Tom. Who are you?|Salom! Men Tom. Siz kimsiz?
+D|1|B|I am Sara. I can speak English.|Men Saraman. Men inglizcha gapira olaman.
+D|1|A|Have you got a pen?|Sizda ruchka bormi?
+D|1|B|Yes, I have. Here you are.|Ha, bor. Marhamat.
+Q|2|What are these?|These are my books and pens.|Bular nima? – Bular mening kitob va ruchkalarim.
+Q|2|What is that?|That is a big tree.|Anavi nima? – Anavi katta daraxt.
+Q|2|Are those your friends?|Yes, they are my classmates.|Anavilar do'stlaringizmi? – Ha, ular sinfdoshlarim.
+D|2|A|Look at those shoes!|Anavi tuflilarga qarang!
+D|2|B|Which ones? These?|Qaysilariga? Mana bularnimi?
+D|2|A|No, those red ones.|Yo'q, anavi qizillariga.
+D|2|B|They are really nice.|Ular juda chiroyli ekan.
+Q|3|Whose bag is this?|It is mine. It is my bag.|Bu kimning sumkasi? – Meniki. Bu mening sumkam.
+Q|3|Is this your pen?|No, it isn't mine. It is Anna's.|Bu sizning ruchkangizmi? – Yo'q, meniki emas. Bu Annaniki.
+Q|3|What is your teacher's name?|My teacher's name is Mrs Brown.|O'qituvchingizning ismi nima? – Mrs Brown.
+D|3|A|Whose phone is this?|Bu kimning telefoni?
+D|3|B|It isn't mine. Is it yours?|Meniki emas. Seningmi?
+D|3|A|No, it's Tom's.|Yo'q, bu Tomniki.
+D|3|B|Let's give it to him.|Keling, unga beraylik.
+Q|4|Is there a park near your house?|Yes, there is. It is very big.|Uyingiz yaqinida bog' bormi? – Ha, bor. U juda katta.
+Q|4|How many rooms are there in your house?|There are four rooms in my house.|Uyingizda nechta xona bor? – Uyimda to'rtta xona bor.
+Q|4|What is there in your bag?|There are some books and a pen in my bag.|Sumkangizda nima bor? – Sumkamda bir nechta kitob va bitta ruchka bor.
+D|4|A|Is there any milk in the fridge?|Muzlatgichda sut bormi?
+D|4|B|Yes, there is some milk.|Ha, ozgina sut bor.
+D|4|A|Are there any eggs?|Tuxum bormi?
+D|4|B|No, there aren't any eggs.|Yo'q, tuxum yo'q.
+Q|5|What are you doing now?|I am answering your question.|Hozir nima qilyapsiz? – Savolingizga javob berayapman.
+Q|5|What is your mother doing now?|She is cooking dinner.|Onangiz hozir nima qilyapti? – U kechki ovqat pishiryapti.
+Q|5|Is it raining now?|No, it isn't. It is sunny.|Hozir yomg'ir yog'yaptimi? – Yo'q, quyoshli.
+D|5|A|Hello, Sam! What are you doing?|Salom, Sam! Nima qilyapsan?
+D|5|B|I am watching TV.|Televizor ko'ryapman.
+D|5|A|Are you busy?|Bandmisan?
+D|5|B|No, I am not. Come over!|Yo'q. Kel!
+Q|6|What time do you get up?|I get up at seven o'clock.|Soat nechada turasiz? – Soat yettida turaman.
+Q|6|What do you do after school?|I do my homework and play with my friends.|Maktabdan keyin nima qilasiz? – Uy vazifamni qilaman va do'stlarim bilan o'ynayman.
+Q|6|Does your father work?|Yes, he does. He works in a bank.|Otangiz ishlaydimi? – Ha, u bankda ishlaydi.
+D|6|A|Do you like sports?|Sportni yoqtirasanmi?
+D|6|B|Yes, I do. I play football every day.|Ha. Har kuni futbol o'ynayman.
+D|6|A|Does your brother play too?|Akang ham o'ynaydimi?
+D|6|B|No, he doesn't. He swims.|Yo'q. U suzadi.
+Q|7|How do you make tea?|Boil the water. Put a tea bag in the cup. Add the water.|Choy qanday damlanadi? – Suvni qaynating. Choy paketini piyolaga soling. Suv quying.
+Q|7|Where is the school?|Go straight. Turn left. The school is on your right.|Maktab qayerda? – To'g'ri boring. Chapga buriling. Maktab o'ng tomoningizda.
+Q|7|What must you do in the library?|Be quiet. Don't eat. Read books.|Kutubxonada nima qilish kerak? – Jim bo'ling. Ovqat yemang. Kitob o'qing.
+D|7|A|Let's go to the park.|Keling, bog'ga boraylik.
+D|7|B|Great idea! Take the ball.|Ajoyib fikr! To'pni ol.
+D|7|A|Don't forget your coat.|Paltongni unutma.
+D|7|B|OK. Let's go!|Xo'p. Ketdik!
+Q|8|Where is your school?|It is next to the park, opposite the bank.|Maktabingiz qayerda? – Bog' yonida, bankning qarshisida.
+Q|8|Where is your phone?|It is on the table, next to my book.|Telefoningiz qayerda? – Stol ustida, kitobim yonida.
+Q|8|Where do you sit in class?|I sit in front of Ali and behind Sara.|Sinfda qayerda o'tirasiz? – Alining oldida va Saraning orqasida.
+D|8|A|Excuse me, where is the post office?|Kechirasiz, pochta qayerda?
+D|8|B|It is opposite the bank.|Bankning qarshisida.
+D|8|A|Is it near here?|Bu yerdan yaqinmi?
+D|8|B|Yes, it is next to the school.|Ha, maktab yonida.
+Q|9|When is your birthday?|My birthday is on the fifth of May.|Tug'ilgan kuningiz qachon? – Beshinchi mayda.
+Q|9|What time do you have lunch?|I have lunch at one o'clock.|Tushlikni soat nechada qilasiz? – Soat birda.
+Q|9|What do you do on Sundays?|On Sundays I visit my grandparents.|Yakshanba kunlari nima qilasiz? – Buvi va bobomnikiga boraman.
+D|9|A|When is the English lesson?|Ingliz tili darsi qachon?
+D|9|B|It is on Monday at ten o'clock.|Dushanba kuni soat o'nda.
+D|9|A|And the test?|Test-chi?
+D|9|B|It is in the afternoon.|Tushdan keyin.
+Q|10|How many people are there in your family?|There are five people in my family.|Oilangizda necha kishi bor? – Oilamizda besh kishi bor.
+Q|10|How much is a bottle of water?|It is about two thousand sum.|Bir shisha suv qancha? – Taxminan ikki ming so'm.
+Q|10|How much milk do you drink every day?|I drink a glass of milk every day.|Har kuni qancha sut ichasiz? – Har kuni bir stakan.
+D|10|A|How much is this bag?|Bu sumka qancha?
+D|10|B|It is twenty dollars.|Yigirma dollar.
+D|10|A|How many bags have you got?|Nechta sumkangiz bor?
+D|10|B|We have got a lot of bags.|Bizda ko'p sumka bor.
+Q|11|What are you going to do tomorrow?|I am going to visit my friends.|Ertaga nima qilmoqchisiz? – Do'stlarimnikiga bormoqchiman.
+Q|11|Are you going to study English tonight?|Yes, I am. I am going to learn ten new words.|Bugun kechqurun ingliz tilini o'qimoqchimisiz? – Ha, o'nta yangi so'z o'rganmoqchiman.
+Q|11|What is your family going to do at the weekend?|We are going to have a picnic.|Oilangiz dam olish kunlari nima qilmoqchi? – Pikniq qilmoqchimiz.
+D|11|A|What are you going to do this summer?|Bu yozda nima qilmoqchisan?
+D|11|B|I am going to travel to Samarkand.|Samarqandga sayohat qilmoqchiman.
+D|11|A|Are you going to go by train?|Poyezdda borasanmi?
+D|11|B|Yes, we are.|Ha.
+Q|12|What do you like doing in your free time?|I like reading books and playing football.|Bo'sh vaqtingizda nima qilishni yoqtirasiz? – Kitob o'qishni va futbol o'ynashni.
+Q|12|Do you like cooking?|No, I don't. I hate cooking, but I love eating!|Ovqat pishirishni yoqtirasizmi? – Yo'q, lekin yeyishni yaxshi ko'raman!
+Q|12|What does your friend enjoy doing?|He enjoys swimming and drawing.|Do'stingiz nimadan zavqlanadi? – Suzish va rasm chizishdan.
+D|12|A|Do you like dancing?|Raqsga tushishni yoqtirasanmi?
+D|12|B|Yes, I love dancing.|Ha, juda yaxshi ko'raman.
+D|12|A|Does your sister like dancing too?|Opang ham yoqtiradimi?
+D|12|B|No, she hates it.|Yo'q, u yomon ko'radi.
+Q|13|What must you do at school?|I must listen to the teacher and do my homework.|Maktabda nima qilishingiz kerak? – O'qituvchini tinglashim va uy vazifasini qilishim kerak.
+Q|13|What mustn't you do in the library?|I mustn't talk loudly.|Kutubxonada nima qilish mumkin emas? – Baland ovozda gapirish mumkin emas.
+Q|13|Do you have to wear a uniform?|Yes, I do. I have to wear a uniform every day.|Forma kiyishingiz kerakmi? – Ha, har kuni kiyishim kerak.
+D|13|A|May I use your phone?|Telefoningizdan foydalansam bo'ladimi?
+D|13|B|Sure. Here you are.|Albatta. Marhamat.
+D|13|A|Shall I open the window?|Derazani ochaymi?
+D|13|B|Yes, please. It's hot.|Ha, iltimos. Issiq.
+Q|14|Where were you yesterday?|I was at home yesterday. I was tired.|Kecha qayerda edingiz? – Uyda edim. Charchagan edim.
+Q|14|Was the weather nice yesterday?|Yes, it was. It was sunny and warm.|Kecha ob-havo yaxshi edimi? – Ha, quyoshli va iliq edi.
+Q|14|Were you at school last Sunday?|No, I wasn't. I was at home.|O'tgan yakshanba maktabda edingizmi? – Yo'q, uyda edim.
+D|14|A|Where were you last night?|Kecha kechqurun qayerda eding?
+D|14|B|I was at my grandmother's house.|Buvimnikida edim.
+D|14|A|Was it fun?|Qiziq bo'ldimi?
+D|14|B|Yes, it was. We were very happy.|Ha, juda xursand edik.
+Q|15|What did you have for breakfast?|I had bread and tea.|Nonushtada nima yedingiz? – Non va choy.
+Q|15|Could you ride a bike when you were six?|Yes, I could. I could ride a bike very well.|Olti yoshingizda velosiped minib bilarmidingiz? – Ha, juda yaxshi minardim.
+Q|15|Did you have a pet when you were a child?|Yes, I did. I had a cat.|Bolaligingizda uy hayvoningiz bormidi? – Ha, mushugim bor edi.
+D|15|A|Did you have a bike when you were young?|Yoshligingda velosipeding bormidi?
+D|15|B|Yes, I did. I could ride it fast.|Ha, uni tez minardim.
+D|15|A|Could you swim too?|Suza ham olarmiding?
+D|15|B|No, I couldn't.|Yo'q, suza olmasdim.
+Q|16|What did you do yesterday?|I cleaned my room and played football.|Kecha nima qildingiz? – Xonamni tozaladim va futbol o'ynadim.
+Q|16|Did you watch TV last night?|Yes, I did. I watched a film.|Kecha televizor ko'rdingizmi? – Ha, film ko'rdim.
+Q|16|Who did you visit last weekend?|I visited my grandmother.|O'tgan dam olish kunlari kimnikiga bordingiz? – Buvimnikiga.
+D|16|A|Did you study yesterday?|Kecha o'qiding?
+D|16|B|Yes, I studied English for two hours.|Ha, ikki soat ingliz tilini o'qidim.
+D|16|A|Did you watch TV?|Televizor ko'rdingmi?
+D|16|B|No, I didn't.|Yo'q.
+Q|17|Where did you go last summer?|I went to the mountains with my family.|O'tgan yozda qayerga bordingiz? – Oilam bilan tog'ga bordim.
+Q|17|What did you eat for dinner?|I ate rice and salad.|Kechki ovqatga nima yedingiz? – Palov va salat yedim.
+Q|17|Did you see your friends yesterday?|Yes, I did. We met in the park.|Kecha do'stlaringizni ko'rdingizmi? – Ha, bog'da uchrashdik.
+D|17|A|What did you do on Saturday?|Shanba kuni nima qilding?
+D|17|B|I went shopping and bought a new bag.|Xarid qildim va yangi sumka sotib oldim.
+D|17|A|Did you take your friend?|Do'sting bilan bordingmi?
+D|17|B|Yes, we took the bus together.|Ha, avtobusda birga bordik.
+Q|18|What will you do next year?|I will study at a new school.|Kelasi yil nima qilasiz? – Yangi maktabda o'qiyman.
+Q|18|Will it rain tomorrow?|I don't think so. It will be sunny.|Ertaga yomg'ir yog'adimi? – Menimcha yo'q. Quyoshli bo'ladi.
+Q|18|Will you be at home tonight?|Yes, I will. I will watch a film.|Bugun kechqurun uyda bo'lasizmi? – Ha, film ko'raman.
+D|18|A|The phone is ringing!|Telefon jiringlayapti!
+D|18|B|I will answer it.|Men javob beraman.
+D|18|A|Will you call me later?|Keyinroq menga qo'ng'iroq qilasanmi?
+D|18|B|Yes, I will.|Ha, qilaman.
+Q|19|Where do you live?|I live in Tashkent, near the park.|Qayerda yashaysiz? – Toshkentda, bog' yaqinida.
+Q|19|Why do you study English?|Because I want to travel.|Nega ingliz tilini o'rganasiz? – Chunki sayohat qilmoqchiman.
+Q|19|Who is your best friend?|My best friend is Ali. He is kind and funny.|Eng yaqin do'stingiz kim? – Ali. U mehribon va kulgili.
+D|19|A|What is your favourite subject?|Sevimli faning qaysi?
+D|19|B|English. It is interesting.|Ingliz tili. U qiziqarli.
+D|19|A|Why do you like it?|Nega yoqtirasan?
+D|19|B|Because I like speaking.|Chunki gapirishni yoqtiraman.
+Q|20|Can you run fast?|Yes, I can. I run very fast.|Tez yugura olasizmi? – Ha, men juda tez yuguraman.
+Q|20|How do you speak English?|I speak English slowly but carefully.|Inglizchani qanday gapirasiz? – Sekin, lekin ehtiyotkorlik bilan.
+Q|20|What is your best friend like?|She is kind and clever. She sings beautifully.|Eng yaqin do'stingiz qanday? – U mehribon va aqlli. U chiroyli kuylaydi.
+D|20|A|Does your brother drive?|Akang mashina haydaydimi?
+D|20|B|Yes, he drives carefully.|Ha, u ehtiyotkorlik bilan haydaydi.
+D|20|A|Is he a good driver?|U yaxshi haydovchimi?
+D|20|B|Yes, he is. He drives well.|Ha, u yaxshi haydaydi.
+Q|21|Who is taller, you or your friend?|My friend is taller than me.|Kim balandroq, siz yoki do'stingiz? – Do'stim mendan balandroq.
+Q|21|What is the most interesting subject at school?|English is the most interesting subject for me.|Maktabdagi eng qiziqarli fan qaysi? – Men uchun ingliz tili.
+Q|21|Which is bigger, a cat or a dog?|A dog is bigger than a cat.|Qaysi biri kattaroq: mushukmi yoki it? – It mushukdan kattaroq.
+D|21|A|Is this book better than that one?|Bu kitob anavidan yaxshiroqmi?
+D|21|B|Yes, it is more interesting.|Ha, bu qiziqarliroq.
+D|21|A|Is it the best book in the shop?|Bu do'kondagi eng yaxshi kitobmi?
+D|21|B|Yes, it is the best.|Ha, eng yaxshisi.
+Q|22|Do you like tea or coffee?|I like tea, but I don't like coffee.|Choyni yoqtirasizmi yoki qahvanimi? – Choyni, lekin qahvani yoqtirmayman.
+Q|22|Why do you like summer?|I like summer because it is hot and I can swim.|Nega yozni yoqtirasiz? – Chunki issiq va men suzaman.
+Q|22|What do you do on Saturdays?|I play football and I meet my friends.|Shanba kunlari nima qilasiz? – Futbol o'ynayman va do'stlarim bilan uchrashaman.
+D|22|A|Do you want tea or coffee?|Choy xohlaysizmi yoki qahva?
+D|22|B|Tea, please, because I don't like coffee.|Choy, iltimos, chunki qahvani yoqtirmayman.
+D|22|A|Do you want sugar and milk?|Shakar va sut xohlaysizmi?
+D|22|B|Sugar, but no milk.|Shakar, lekin sutsiz.

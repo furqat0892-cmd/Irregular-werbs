@@ -1,0 +1,254 @@
+# New Round-Up 2 — darslik: formulalar, misollar, tipik xatolar
+# Qisqa tushuntirish matni grammar.txt dagi  R|mavzu|matn  qatorlarida turadi.
+# F|mavzu|nomi|formula        — formula
+# X|mavzu|inglizcha gap|o'zbekcha — misol (bosilsa ovoz chiqadi)
+# W|mavzu|xato|to'g'ri|izoh   — ko'p uchraydigan xato
+F|1|be (+)|I am · He/She/It is · We/You/They are
+F|1|be (−)|S + am/is/are + not  (isn't, aren't)
+F|1|be (?)|Am/Is/Are + S ...?
+F|1|have got (+)|I/You/We/They + have got · He/She/It + has got
+F|1|have got (−, ?)|haven't/hasn't got · Have/Has + S + got ...?
+F|1|can|S + can + V1 · S + can't + V1 · Can + S + V1?
+X|1|I am a student.|Men talabaman.
+X|1|She has got a red bike.|Uning qizil velosipedi bor.
+X|1|Can you swim?|Suza olasanmi?
+X|1|They aren't at home.|Ular uyda emas.
+W|1|He can to swim.|He can swim.|can dan keyin to kerak emas.
+W|1|She cans swim.|She can swim.|can ga -s qo'shilmaydi.
+W|1|He have got a car.|He has got a car.|he/she/it bilan has got.
+F|2|Ko'plik|ot + s (book → books)
+F|2|-es|s, x, ch, sh + es (box → boxes, watch → watches)
+F|2|-ies|undosh + y → ies (baby → babies)
+F|2|Qoidasiz|man → men · woman → women · child → children · foot → feet · tooth → teeth
+F|2|Yaqin|This + birlik · These + ko'plik
+F|2|Uzoq|That + birlik · Those + ko'plik
+X|2|These are my books.|Bular mening kitoblarim.
+X|2|That man is my uncle.|Anavi kishi mening amakim.
+X|2|Those children are happy.|Anavi bolalar xursand.
+X|2|I can see two tomatoes.|Men ikkita pomidorni ko'ryapman.
+W|2|two childs|two children|child ko'pligi qoidasiz.
+W|2|These book|This book / These books|These ko'plik bilan keladi.
+W|2|Those is my bag.|That is my bag. / Those are my bags.|Birlik–ko'plikni moslang.
+F|3|Egalik sifati|my, your, his, her, its, our, their + ot
+F|3|Egalik 's|ega + 's + ot (Tom's bag) · ko'plik: the boys' room
+F|3|Egalik olmoshi|mine, yours, his, hers, ours, theirs (ot kelmaydi)
+F|3|So'roq|Whose + ot + is/are ...? — It's mine / Tom's.
+X|3|This is my book.|Bu mening kitobim.
+X|3|The bag is hers.|Sumka uniki (qiznikidir).
+X|3|Whose pen is this?|Bu kimning ruchkasi?
+X|3|It's Anna's.|Bu Annaniki.
+W|3|This is mine book.|This is my book. / This book is mine.|mine dan keyin ot yo'q.
+W|3|The dog wags it's tail.|The dog wags its tail.|its (egalik) da apostrof yo'q.
+W|3|the girl bag|the girl's bag|Egalikda 's kerak.
+F|4|(+) birlik|There is a/an + ot · There is some + sanalmaydigan ot
+F|4|(+) ko'plik|There are + (some) ko'plik ot
+F|4|(−)|There isn't a/any ... · There aren't any ...
+F|4|(?)|Is there a/any ...? · Are there any ...?
+F|4|Qisqa javob|Yes, there is/are. · No, there isn't/aren't.
+F|4|some / any|some – darak gapda · any – inkor va so'roq gapda
+X|4|There is a park near my house.|Uyim yaqinida bog' bor.
+X|4|There are some apples on the table.|Stolda bir nechta olma bor.
+X|4|Is there any milk in the fridge?|Muzlatgichda sut bormi?
+X|4|There aren't any chairs.|Stullar yo'q.
+W|4|There is two cats.|There are two cats.|Ko'plikda are.
+W|4|I haven't some money.|I haven't any money.|Inkorda any.
+F|5|(+)|S + am/is/are + V-ing
+F|5|(−)|S + am/is/are + not + V-ing
+F|5|(?)|Am/Is/Are + S + V-ing?
+F|5|Imlo|make → making · run → running · lie → lying
+F|5|Belgilar|now, at the moment, today, Look!, Listen!
+X|5|She is reading a book now.|U hozir kitob o'qiyapti.
+X|5|They aren't playing football.|Ular futbol o'ynamayapti.
+X|5|Are you listening to me?|Meni tinglayapsizmi?
+X|5|Look! It is raining.|Qarang! Yomg'ir yog'yapti.
+W|5|He is play.|He is playing.|am/is/are dan keyin -ing.
+W|5|She is runing.|She is running.|Qisqa undosh ikkilanadi.
+W|5|I am knowing the answer.|I know the answer.|know, like, want holat fe'llari Continuous da ishlatilmaydi.
+F|6|(+)|I/You/We/They + V1 · He/She/It + V1 + s/es
+F|6|(−)|S + don't/doesn't + V1
+F|6|(?)|Do/Does + S + V1?
+F|6|-s qoidasi|go → goes · watch → watches · study → studies · have → has
+F|6|Belgilar|always, usually, often, sometimes, never, every day
+X|6|He plays tennis every day.|U har kuni tennis o'ynaydi.
+X|6|She doesn't like coffee.|U qahvani yoqtirmaydi.
+X|6|Do you live near here?|Siz shu yaqinda yashaysizmi?
+X|6|My mother watches TV in the evening.|Onam kechqurun televizor ko'radi.
+W|6|He don't like tea.|He doesn't like tea.|he/she/it bilan doesn't.
+W|6|Does she likes tea?|Does she like tea?|does dan keyin V1 (-s yo'q).
+W|6|She go to school.|She goes to school.|he/she/it + -s/-es.
+F|7|(+)|V1 (+ ...): Open the door.
+F|7|(−)|Don't + V1: Don't run!
+F|7|Taklif|Let's + V1 (Let's go!) · Let's not + V1
+F|7|be bilan|Be + sifat: Be careful! · Don't be late!
+F|7|Xushmuomalalik|Please + V1 · V1, please.
+X|7|Sit down, please.|Iltimos, o'tiring.
+X|7|Don't touch it!|Unga tegmang!
+X|7|Let's play football.|Futbol o'ynaylik.
+X|7|Be quiet!|Jim bo'ling!
+W|7|Don't to run!|Don't run!|Don't dan keyin to yo'q.
+W|7|Lets go.|Let's go.|Let's = Let us (apostrof kerak).
+F|8|Joy|in (ichida) · on (ustida) · at (nuqta: at school, at the bus stop)
+F|8|Holat|under · behind · in front of · next to · near · between · opposite
+F|8|between|between A and B (ikkisi orasida)
+F|8|Tuzilma|S + be + joy predlogi + the + ot: The cat is under the table.
+X|8|The cat is under the table.|Mushuk stol ostida.
+X|8|The book is on the desk.|Kitob parta ustida.
+X|8|The bank is opposite the school.|Bank maktab qarshisida.
+X|8|I am at the bus stop.|Men avtobus bekatidaman.
+W|8|She is in the bus stop.|She is at the bus stop.|Bekat – nuqta, at.
+W|8|The pen is between the box.|The pen is between the box and the book.|between ikki narsa bilan.
+F|9|at|at + soat · at night · at noon · at the weekend
+F|9|on|on + kun / sana: on Monday, on 5th May, on Monday morning
+F|9|in|in + oy, yil, fasl, kun qismi: in May, in 2020, in winter, in the morning
+F|9|Oraliq|from ... to ... · between ... and ...
+X|9|I get up at seven o'clock.|Men soat yettida turaman.
+X|9|My birthday is on the fifth of May.|Tug'ilgan kunim 5-mayda.
+X|9|We go to school in the morning.|Biz ertalab maktabga boramiz.
+X|9|She works from nine to five.|U to'qqizdan beshgacha ishlaydi.
+W|9|in Monday|on Monday|Kun bilan on.
+W|9|at the morning|in the morning|Kun qismi bilan in.
+W|9|on 2020|in 2020|Yil bilan in.
+F|10|How many|How many + sanaladigan ko'plik ot + ...?
+F|10|How much|How much + sanalmaydigan ot + ...?
+F|10|Narx|How much is/are + narsa?
+F|10|Miqdor|a lot of (ikkalasi) · a few (ko'plik) · a little (sanalmaydigan)
+X|10|How many students are there in your class?|Sinfingizda nechta o'quvchi bor?
+X|10|How much water do you drink?|Qancha suv ichasiz?
+X|10|How much are these shoes?|Bu tuflilar qancha turadi?
+X|10|I have a few friends here.|Bu yerda bir nechta do'stim bor.
+W|10|How much apples?|How many apples?|apple – sanaladigan.
+W|10|How many money?|How much money?|money – sanalmaydigan.
+F|11|(+)|S + am/is/are + going to + V1
+F|11|(−)|S + am/is/are + not + going to + V1
+F|11|(?)|Am/Is/Are + S + going to + V1?
+F|11|Ma'no 1|Reja: I'm going to visit my aunt.
+F|11|Ma'no 2|Belgiga asoslangan bashorat: Look! It's going to rain.
+F|11|Belgilar|tomorrow, tonight, next week, soon
+X|11|I am going to study tonight.|Bugun kechqurun o'qimoqchiman.
+X|11|She isn't going to come.|U kelmoqchi emas.
+X|11|Are you going to cook dinner?|Kechki ovqat pishirmoqchimisiz?
+X|11|Look at the clouds! It is going to rain.|Bulutlarga qarang! Yomg'ir yog'adi.
+W|11|She going to study.|She is going to study.|am/is/are tushib qolmasin.
+W|11|I'm going to goes.|I'm going to go.|going to dan keyin V1.
+F|12|(+)|S + like/love/hate/enjoy + V-ing
+F|12|(−)|S + don't/doesn't + like + V-ing
+F|12|(?)|Do/Does + S + like + V-ing?
+F|12|Boshqa|don't mind, be good at + V-ing · would like + to V1
+X|12|I like swimming.|Men suzishni yoqtiraman.
+X|12|She hates getting up early.|U erta turishni yomon ko'radi.
+X|12|Do you enjoy reading?|O'qishdan zavqlanasizmi?
+X|12|He doesn't like cooking.|U ovqat pishirishni yoqtirmaydi.
+W|12|I like to swimming.|I like swimming.|like dan keyin V-ing.
+W|12|She likes play.|She likes playing.|V-ing kerak.
+F|13|must|S + must + V1 (kerak) · Must + S + V1?
+F|13|mustn't|S + mustn't + V1 (mumkin emas, taqiq)
+F|13|have to|I/You/We/They have to + V1 · He/She/It has to + V1
+F|13|don't have to|S + don't/doesn't have to + V1 (shart emas)
+F|13|Shall|Shall I/we + V1? (taklif)
+F|13|May|May I + V1? (ruxsat so'rash)
+X|13|You must wear a seat belt.|Xavfsizlik kamarini taqishingiz kerak.
+X|13|You mustn't smoke here.|Bu yerda chekish mumkin emas.
+X|13|On Sunday we don't have to go to school.|Yakshanba kuni maktabga borish shart emas.
+X|13|May I come in?|Kirsam bo'ladimi?
+W|13|He must to go.|He must go.|must dan keyin to yo'q.
+W|13|She have to go.|She has to go.|she bilan has to.
+W|13|You mustn't come. (shart emas)|You don't have to come.|mustn't = taqiq, don't have to = shart emas.
+F|14|(+)|I/He/She/It + was · You/We/They + were
+F|14|(−)|S + wasn't / weren't
+F|14|(?)|Was/Were + S ...?
+F|14|Belgilar|yesterday, last night/week/year, two days ago, in 2010
+X|14|I was at school yesterday.|Kecha maktabda edim.
+X|14|They weren't at home.|Ular uyda emas edi.
+X|14|Were you tired?|Charchagan edingizmi?
+X|14|She was a teacher.|U o'qituvchi edi.
+W|14|I were at home.|I was at home.|I bilan was.
+W|14|Was they late?|Were they late?|they bilan were.
+F|15|had|S + had · S + didn't have · Did + S + have ...?
+F|15|could (+)|S + could + V1 (qila olardi)
+F|15|could (−, ?)|S + couldn't + V1 · Could + S + V1?
+F|15|Eslatma|could / had oldidan did kerak emas (didn't could ✗)
+X|15|We had a big dog.|Bizda katta it bor edi.
+X|15|I didn't have time yesterday.|Kecha menda vaqt yo'q edi.
+X|15|She could swim when she was five.|U besh yoshida suza olardi.
+X|15|Could you help me?|Menga yordam bera olasizmi?
+W|15|I didn't had time.|I didn't have time.|didn't dan keyin V1.
+W|15|She didn't could come.|She couldn't come.|could o'zi o'tgan zamon.
+F|16|(+)|S + V-ed
+F|16|Imlo|play → played · like → liked · study → studied · stop → stopped
+F|16|(−)|S + didn't + V1
+F|16|(?)|Did + S + V1?
+F|16|Talaffuz|-ed: /t/ worked · /d/ played · /id/ wanted
+X|16|We played football yesterday.|Biz kecha futbol o'ynadik.
+X|16|She didn't study the lesson.|U darsni o'qimadi.
+X|16|Did you watch TV last night?|Kecha televizor ko'rdingizmi?
+X|16|He stopped the car.|U mashinani to'xtatdi.
+W|16|She didn't played.|She didn't play.|didn't dan keyin V1.
+W|16|Did he worked?|Did he work?|Did dan keyin V1.
+W|16|studyed|studied|Undosh + y → ied.
+F|17|(+)|S + V2 (go → went)
+F|17|(−)|S + didn't + V1
+F|17|(?)|Did + S + V1?
+F|17|Wh-savol|Wh + did + S + V1? (Where did you go?)
+F|17|Ko'p uchraydigan|go–went · see–saw · eat–ate · buy–bought · take–took · have–had · come–came · make–made
+X|17|I saw him yesterday.|Men uni kecha ko'rdim.
+X|17|She went to Samarkand.|U Samarqandga bordi.
+X|17|We didn't eat breakfast.|Biz nonushta qilmadik.
+X|17|Where did you go last week?|O'tgan hafta qayerga bordingiz?
+W|17|I goed home.|I went home.|go – noto'g'ri fe'l.
+W|17|He didn't went.|He didn't go.|didn't dan keyin V1.
+W|17|Did you saw him?|Did you see him?|Did dan keyin V1.
+F|18|(+)|S + will + V1  (I'll, he'll)
+F|18|(−)|S + will not (won't) + V1
+F|18|(?)|Will + S + V1?
+F|18|Ma'no|va'da · shu zahoti qaror · fikr/bashorat (I think ...)
+F|18|Belgilar|tomorrow, next week, soon, in a year, I think
+X|18|I will help you.|Men sizga yordam beraman.
+X|18|It won't rain tomorrow.|Ertaga yomg'ir yog'maydi.
+X|18|Will she come to the party?|U ziyofatga keladimi?
+X|18|I think he will win.|Menimcha, u g'alaba qozonadi.
+W|18|She will goes.|She will go.|will dan keyin V1.
+W|18|I will to call you.|I will call you.|will dan keyin to yo'q.
+F|19|Oddiy savol|Wh + do/does/did + S + V1 ...?
+F|19|be bilan|Wh + am/is/are/was/were + S ...?
+F|19|Ega haqida|Who + fe'l-s ...? (Who lives here?)
+F|19|So'zlar|What, Who, Where, When, Why, How, Which, Whose
+F|19|How + ...|How old · How much · How many · How long · How often
+X|19|Where do you live?|Qayerda yashaysiz?
+X|19|What does she do?|U nima ish qiladi?
+X|19|Why did he leave?|U nega ketdi?
+X|19|Who lives next door?|Yonimizda kim yashaydi?
+W|19|Where you live?|Where do you live?|do/does/did kerak.
+W|19|What he does?|What does he do?|Tartib: Wh + does + ega + V1.
+F|20|Sifat|sifat + ot: a quick dog · be + sifat: He is quick.
+F|20|Ravish|fe'l + ravish: He runs quickly.
+F|20|Yasalishi|sifat + ly (slow → slowly) · y → ily (happy → happily)
+F|20|Qoidasiz|good → well · fast → fast · hard → hard · late → late
+X|20|She is a careful driver.|U ehtiyotkor haydovchi.
+X|20|She drives carefully.|U ehtiyotkorlik bilan haydaydi.
+X|20|He speaks English well.|U inglizchani yaxshi gapiradi.
+X|20|They run quickly.|Ular tez yuguradi.
+W|20|He speaks English good.|He speaks English well.|Fe'lni ravish bezaydi: well.
+W|20|She sings beautiful.|She sings beautifully.|sifat + ly.
+F|21|Qisqa sifat|adj + er + than · the + adj + est
+F|21|Uzun sifat|more + adj + than · the most + adj
+F|21|Imlo|big → bigger → biggest · happy → happier → happiest · nice → nicer → nicest
+F|21|Qoidasiz|good → better → best · bad → worse → worst
+F|21|Tenglik|as + adj + as · not as + adj + as
+X|21|My brother is taller than me.|Akam mendan balandroq.
+X|21|This is the most beautiful flower.|Bu eng chiroyli gul.
+X|21|She is better than me.|U mendan yaxshiroq.
+X|21|He is as tall as his father.|U otasiday baland.
+W|21|more taller|taller|more va -er birga kelmaydi.
+W|21|gooder|better|good qoidasiz.
+W|21|bigger that me|bigger than me|Taqqoslashda than.
+F|22|and|A and B – qo'shish: tea and coffee
+F|22|but|A but B – qarama-qarshilik: I like tea but I don't like coffee.
+F|22|or|A or B – tanlov: tea or coffee?
+F|22|because|... because + to'liq gap – sabab
+F|22|so|..., so + natija: I was tired, so I went to bed.
+X|22|She can sing and dance.|U kuylay va raqsga tusha oladi.
+X|22|I was tired but I went out.|Charchagan edim, lekin tashqariga chiqdim.
+X|22|Do you want tea or coffee?|Choy xohlaysizmi yoki qahva?
+X|22|I'm happy because it's Friday.|Men xursandman, chunki juma.
+W|22|I like cats and I don't like dogs.|I like cats but I don't like dogs.|Qarama-qarshilik uchun but.
+W|22|Tea and coffee? (tanlash kerak bo'lsa)|Tea or coffee?|Savolda tanlov: or.

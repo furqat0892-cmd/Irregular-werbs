@@ -1,0 +1,103 @@
+# Harflarning o'qilish qoidalari
+# H|bo'lim nomi|kirish matni
+# P|harf yoki birikma|qanday o'qilishi|so'z=o'zbekcha o'qilishi;so'z=...|qo'shimcha izoh (ixtiyoriy)
+# O'qilishlar o'zbek harflarida yaqinlashtirilgan (r, ö, θ, ð belgilari "Ilovadagi belgilar" bo'limida).
+H|1. Alifbo (A–Z)|Inglizcha alifboda 26 ta harf bor. Harf nomi bilan so'zdagi tovushi har doim bir xil emas: masalan C harfi «si» deyiladi, lekin cat so'zida «k» o'qiladi.
+P|A, B, C, D, E|ey, bi, si, di, i|A=ey;B=bi;C=si;D=di;E=i
+P|F, G, H, I, J|ef, ji, eych, ay, jey|F=ef;G=ji;H=eych;I=ay;J=jey
+P|K, L, M, N, O|key, el, em, en, ou|K=key;L=el;M=em;N=en;O=ou
+P|P, Q, R, S, T|pi, kyu, a(r), es, ti|P=pi;Q=kyu;R=aa;S=es;T=ti
+P|U, V, W, X, Y, Z|yu, vi, dablyu, eks, vay, zed|U=yu;V=vi;W=dablyu;X=eks;Y=vay;Z=zed|Amerikada Z «zi» deb ham aytiladi.
+H|2. Unlilar: qisqa va cho'ziq|Unlilar: a, e, i, o, u. Undosh bilan tugagan bo'g'inda (cat, sit) unli qisqa o'qiladi. So'z oxirida «jim e» bo'lsa (cake, bike), unli o'z nomi bilan, cho'ziq o'qiladi.
+P|a (qisqa)|«e» va «a» oralig'idagi ochiq tovush|cat=ket;map=mep;hand=hend;bag=beg
+P|e (qisqa)|«e»|bed=bed;pen=pen;red=red;ten=ten
+P|i (qisqa)|qisqa «i»|sit=sit;big=big;fish=fish;six=siks
+P|o (qisqa)|qisqa «o»|hot=hot;dog=dog;box=boks;stop=stop
+P|u (qisqa)|«a» ga yaqin|cup=kap;bus=bas;sun=san;run=ran
+P|a + undosh + e|«ey» (jim e o'qilmaydi)|cake=keyk;name=neym;make=meyk;late=leyt
+P|i + undosh + e|«ay»|bike=bayk;time=taym;like=layk;five=fayv
+P|o + undosh + e|«ou»|home=houm;nose=nouz;note=nout;phone=foun
+P|u + undosh + e|«yu»|cube=kyub;use=yuz;cute=kyut;tube=tyub
+P|e + undosh + e|«i» (kam uchraydi)|these=diz;Pete=pit;complete=komplit
+H|3. Ochiq bo'g'in|Bir bo'g'inli qisqa so'zlar unli bilan tugasa, unli o'z nomi bilan o'qiladi.
+P|-o|«ou»|go=gou;no=nou;so=sou;hello=helou
+P|-e|«i»|he=hi;she=shi;me=mi;we=vi;be=bi
+P|-i, -y|«ay»|hi=hay;my=may;fly=flay;why=vay
+H|4. Unli birikmalar|Ikki unli yonma-yon kelsa, odatda bitta cho'ziq tovush hosil qiladi.
+P|ee|cho'ziq «i»|see=si;tree=tri;green=grin;meet=mit
+P|ea|asosan cho'ziq «i»|eat=it;tea=ti;read=rid;beach=bich
+P|ea (istisno)|«e» – qisqa|bread=bred;head=hed;breakfast=brekfast;healthy=helθi
+P|ai, ay|«ey»|rain=reyn;train=treyn;day=dey;play=pley
+P|oa, ow|«ou»|boat=bout;road=roud;snow=snou;yellow=yelou
+P|ou, ow|«au»|house=haus;out=aut;now=nau;brown=braun
+P|oo (cho'ziq)|cho'ziq «u»|food=fud;moon=mun;school=skul;cool=kul
+P|oo (qisqa)|qisqa «u»|book=buk;look=luk;good=gud;foot=fut
+P|aw, au, all, alk|cho'ziq «o»|saw=so;draw=dro;ball=bol;tall=tol;walk=vok;talk=tok
+P|oi, oy|«oy»|coin=koyn;boy=boy;toy=toy;enjoy=injoy
+P|ie, igh|«ay»|pie=pay;light=layt;night=nayt;high=hay
+P|ie (o'rtada)|cho'ziq «i»|field=fild;piece=pis;chief=chif
+P|ue, ew|«yu»|blue=blyu;new=nyu;few=fyu;true=tru
+P|ar|cho'ziq «a» (r deyarli eshitilmaydi)|car=kaa;star=staa;park=paak;farm=faam
+P|or|cho'ziq «o»|for=fo;door=do;sport=spot;morning=moning
+P|er, ir, ur|cho'ziq «ö»|her=hö;bird=börd;girl=göl;turn=tön;nurse=nös
+P|ear, eer|«ir»|ear=ir;near=nir;hear=hir;beer=bir
+P|air, are|«ye» (ochiq «e» + zaif tovush)|air=ye;chair=chye;care=kye;share=shye
+H|5. Undoshlar: c, g, s|Ba'zi undoshlar keyingi unliga qarab o'zgaradi.
+P|c + a, o, u|«k»|cat=ket;cup=kap;coat=kout;cold=kould
+P|c + e, i, y|«s»|city=siti;nice=nays;cycle=saykl;centre=sente
+P|g + a, o, u|«g»|go=gou;game=geym;gum=gam;green=grin
+P|g + e, i, y|ko'pincha «j»|gym=jim;giant=jayent;page=peyj;orange=orinj|Istisno: get=get, give=giv, girl=göl.
+P|s|so'z boshida «s»; unlilar orasida ko'pincha «z»|sun=san;sit=sit;rose=rouz;music=myuzik
+H|6. Undosh birikmalar|Ikki harf bitta tovushni beradi.
+P|th (jarangsiz)|til uchi tishlar orasida, «s» ga o'xshash (θ)|think=θink;three=θri;thank=θenk;bath=baθ
+P|th (jarangli)|til tishlar orasida, «z» ga o'xshash (ð)|this=ðis;that=ðet;mother=maðe;the=ðe
+P|sh|«sh»|ship=ship;fish=fish;shop=shop;she=shi
+P|ch, tch|«ch»|chair=chye;chicken=chikin;watch=voch;match=mech
+P|ck|«k»|black=blek;duck=dak;clock=klok;back=bek
+P|ph, gh|«f»|phone=foun;photo=foutou;laugh=laf;enough=inaf
+P|ng|burun orqali «ng» (g alohida o'qilmaydi)|sing=sing;long=long;song=song;morning=moning
+P|nk|«nk»|bank=benk;drink=drink;thank=θenk;think=θink
+P|wh|«v» (w)|what=vot;when=ven;where=vye;why=vay
+P|qu|«kv»|quick=kvik;queen=kvin;quiet=kvayet;question=kveschn
+P|x|«ks»|box=boks;six=siks;fox=foks;taxi=teksi
+H|7. W, V, Y, H, R|Bu harflar o'zbekchadagidan biroz farq qiladi.
+P|w|lablar dumaloq – o'zbekcha «v» emas (w)|we=vi;was=voz;water=vote;window=vindou
+P|v|pastki lab yuqori tishga tegadi (v)|very=veri;visit=vizit;five=fayv;seven=sevn
+P|y (so'z boshida)|undosh «y»|yes=yes;year=yir;yellow=yelou;you=yu
+P|y (so'z oxirida)|bir bo'g'inli so'zda «ay», ko'p bo'g'inlida «i»|my=may;fly=flay;happy=hepi;baby=beybi
+P|h|nafas bilan yengil «h»|hat=het;home=houm;help=help;house=haus
+P|r|til uchi tegmaydi, yumshoq «r»|red=red;run=ran;read=rid;green=grin
+H|8. O'qilmaydigan (jim) harflar|Ba'zi so'zlarda harf yoziladi, lekin o'qilmaydi.
+P|kn|k jim, «n» o'qiladi|know=nou;knife=nayf;knee=ni;knock=nok
+P|wr|w jim, «r» o'qiladi|write=rayt;wrong=rong;wrap=rep;wrist=rist
+P|mb (oxirida)|b jim|lamb=lem;climb=klaym;thumb=θam;bomb=bom
+P|gn|g jim|sign=sayn;design=dizayn;foreign=forin;gnome=noum
+P|st, tl, ft|t jim|listen=lisn;castle=kasl;often=ofn;Christmas=krismes
+P|h (jim)|so'z boshida h jim|hour=aue;honest=onist;honour=one;heir=ye
+P|l|l jim|half=haf;calm=kam;would=vud;could=kud
+P|boshqa|esda saqlash kerak|Wednesday=venzdey;island=ayland;answer=anse;sword=sod
+H|9. So'z oxiri qo'shimchalari|Qo'shimchalar doim bir xil o'qiladi, shuning uchun ularni bir marta yodlab oling.
+P|-s / -es|3 xil: «s» (k, p, t dan keyin), «z» (unli va jarangli undoshdan keyin), «iz» (s, x, ch, sh dan keyin)|cats=kets;books=buks;dogs=dogz;boys=boyz;buses=basiz;watches=vochiz
+P|-ed|3 xil: «t» (jarangsiz undoshdan keyin), «d» (jarangli/unlidan keyin), «id» (t, d dan keyin)|worked=vökt;washed=vosht;played=pleyd;cleaned=klind;wanted=vontid;needed=nidid
+P|-tion, -sion|«shn»|station=steyshn;action=ekshn;education=edyukeyshn;information=infomeyshn
+P|-ture|«che»|picture=pikche;future=fyuche;nature=neyche;adventure=edvenche
+P|-ous|«es»|famous=feymes;serious=sirias;dangerous=deynjres;nervous=növes
+P|-ough|bir xil yozilib turlicha o'qiladi|though=ðou;through=θru;enough=inaf;cough=kof;bought=bot;thought=θot
+P|-ight|«ayt» (gh jim)|light=layt;night=nayt;right=rayt;eight=eyt
+P|-er|zaif «e»|teacher=tiche;sister=siste;water=vote;mother=maðe
+P|-le|zaif «l»|table=teybl;little=litl;apple=epl;people=pipl
+P|-age|«ij»|village=vilij;message=mesij;package=pekij;image=imij
+H|10. So'z urg'usi (stress)|Inglizchada har so'zda bitta bo'g'in kuchliroq aytiladi. Quyida kuchli bo'g'in KATTA harflarda.
+P|2 bo'g'inli ot va sifat|urg'u ko'pincha 1-bo'g'inda|table=TEYbl;teacher=TIche;happy=HEpi;doctor=DOKte;mother=MAðe
+P|2 bo'g'inli fe'l|urg'u ko'pincha 2-bo'g'inda|begin=biGIN;repeat=riPIT;decide=diSAYD;relax=riLEKS;invite=inVAYT
+P|-tion, -sion|urg'u undan oldingi bo'g'inda|education=edyuKEYshn;information=infoMEYshn;pollution=poLUshn;competition=kompiTIshn
+H|11. Ilovadagi belgilar|Ilovada so'zlarning yonida qavs ichida o'zbekcha harflarda o'qilishi yozilgan, masalan go (gou). Bu taxminiy o'qilish: ingliz tovushlariga eng yaqin o'zbek harflari tanlangan.
+P|ey|«ey» kabi|make=meyk;day=dey
+P|ou|«o'u» kabi, cho'zib|go=gou;home=houm
+P|ay|«ay» kabi|buy=bay;night=nayt
+P|ö|«yo» va «ö» oralig'idagi cho'ziq tovush|learn=lörn;bird=börd
+P|e|«e» va «a» oralig'idagi ochiq tovush|sat=set;cat=ket
+P|θ|til uchini tishlar orasiga qo'yib «s» ga o'xshash|think=θink;three=θri
+P|ð|til uchini tishlar orasiga qo'yib «z» ga o'xshash|this=ðis;that=ðet
+P|v|inglizcha «w» – lablarni dumaloq qilib|was=voz;we=vi
+P|a|qisqa, «a» ga yaqin|come=kam;cup=kap

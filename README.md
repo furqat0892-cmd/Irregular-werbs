@@ -37,10 +37,16 @@ GitHub'ga yuklang (push) → **Actions → Build APK** → tugagach pastdagi **A
   Tarjima yoki talaffuzni shu faylda o'zgartirish yoki yangi qator qo'shish mumkin (kod o'zgarmaydi).
 - Dastur logikasi: `Words.kt`, ekranlar: `MainActivity.kt` (showWordMenu / showWordQuestion / showWordResult).
 
-## Grammatika testlari (New Round-Up 2, v1.5)
-- 22 ta mavzu (Personal Pronouns ... And–But–Or–Because), har birida qisqa qoida (o'zbekcha) va 14 ga yaqin savol, jami 308 ta.
-- Savol turlari: variantli (MC), o'zbekchadan inglizcha gap tanlash (TR), yozish (TY). Har javobdan keyin qisqa tushuntirish chiqadi.
-- Takrorlash: 1–7, 8–14, 15–22 mavzular aralash, hamma mavzular aralash va "Xato savollar".
-- Mavzu natijasi 80% dan past bo'lsa "Takrorlash kerak" deb belgilanadi.
-- Savollar: `app/src/main/assets/grammar.txt` (format: `mavzu|tur|savol|to'g'ri javob|noto'g'ri variantlar (;)|tushuntirish`, qoida: `R|mavzu|matn`). Kodga tegmasdan tahrirlash mumkin.
-- Mantiq: `Grammar.kt`, ekranlar: `MainActivity.kt` (showGrammarMenu / showUnitIntro / showGrammarQuestion / showGrammarResult).
+## Round Up 2 (v1.6)
+Asosiy menyudagi **Round Up 2** kartasi to'rt bo'limga olib boradi (eski "Grammatika testlari" va "Talaffuz qo'llanmasi" shu yerga birlashtirildi):
+- **Darslik** – 22 mavzu: qisqa tushuntirish, formulalar, misollar (bosilsa ovoz chiqadi) va ko'p uchraydigan xatolar. Fayl: `assets/lessons.txt` (qisqa qoida matni `grammar.txt` dagi `R|` qatorlarida).
+- **Testlar** – 6 xil savol turi: variantli (MC/TR), yozish (TY), so'z tartiblash (ORD), xatoni topish (ER), to'g'ri/xato (TF). Mavzu bo'yicha test, 40 savolli imtihon, takrorlash va xato savollar. Fayl: `assets/grammar.txt`.
+- **Speaking** – har mavzuga 3 ta savol-javob va 4 qatorli dialog. 🔊 eshitish, 🎤 javob berish (telefonning ovoz aniqlashi, namuna bilan solishtiradi). Fayl: `assets/speaking.txt`.
+- **Harflar o'qilishi** – 11 bo'lim, 88 ta qoida (unlilar, birikmalar, jim harflar, qo'shimchalar, urg'u) va "qanday o'qiladi?" mashqi. Fayl: `assets/phonics.txt`.
+- Mantiq: `Lessons.kt`, ekranlar: `MainActivity.kt` (showRoundUp, showLesson, showSpeak, showPhonicsMenu ...).
+
+### Fayl formatlari
+- grammar.txt: `mavzu|tur|savol|to'g'ri javob|noto'g'ri variantlar (;)|tushuntirish`, tur: MC, TR, TY, ORD, ER, TF; qoida: `R|mavzu|matn`
+- lessons.txt: `F|mavzu|nomi|formula`, `X|mavzu|inglizcha|o'zbekcha`, `W|mavzu|xato|to'g'ri|izoh`
+- speaking.txt: `Q|mavzu|savol|namuna javob|o'zbekcha`, `D|mavzu|rol|gap|o'zbekcha`
+- phonics.txt: `H|bo'lim|kirish`, `P|harf|o'qilishi|so'z=o'qilishi;...|izoh`

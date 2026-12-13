@@ -1,6 +1,9 @@
 # New Round-Up 2 — grammatika testlari
 # Savol:  mavzu|tur|savol|to'g'ri javob|noto'g'ri variantlar (;) bilan|tushuntirish
-# tur: MC = variantli (bo'sh joy ___), TR = o'zbekchasini ko'rib inglizcha gapni tanlash, TY = yozish
+# tur: MC = variantli (bo'sh joy ___), TR = o'zbekchasini ko'rib inglizcha gapni tanlash, TY = yozish,
+#      ORD = so'zlarni tartiblab gap tuzish (javob = to'g'ri gap, so'zlar avtomat aralashtiriladi),
+#      ER = xatoli gapni topish (javob = xatoli gap, noto'g'ri variantlar = to'g'ri gaplar),
+#      TF = to'g'ri/noto'g'ri (javob: To'g'ri yoki Noto'g'ri)
 # TY da bir nechta to'g'ri javob "/" bilan ajratiladi (masalan: isn't/is not)
 # Qoida: R|mavzu|matn   (qator ko'chirish uchun \n)
 R|1|Kishilik olmoshlari: I, you, he, she, it, we, you, they.\nbe: I am · he/she/it is · we/you/they are.\nhave got: I/you/we/they have got · he/she/it has got.\ncan + fe'l ("to"siz): I can swim. Inkor: can't. Savol: Can you swim?
@@ -333,3 +336,92 @@ R|22|and – va (qo'shish); but – lekin (qarama-qarshi); or – yoki (tanlov);
 22|TY|Is it red ___ blue?|or||or – yoki.
 22|TY|I like apples, ___ I don't like bananas.|but||but – lekin.
 22|TY|Ali ___ Vali are brothers.|and||and – va.
+# ---------- Qo'shimcha test turlari: ORD (tartiblash), ER (xatoni toping), TF (to'g'ri/noto'g'ri) ----------
+1|ORD|U mening do'stim.|She is my friend.||she bilan is ishlatiladi.
+1|ORD|Ular suza olmaydi.|They can't swim.||can't + V1.
+1|ER|Qaysi gapda xato bor?|He have got a dog.|He has got a dog.;I have got a cat.;They have got a house.|he/she/it bilan has got ishlatiladi: He has got a dog.
+1|TF|Can she plays tennis?|Noto'g'ri||can dan keyin fe'l o'zgarmaydi: Can she play tennis?
+2|ORD|Bu kitoblar meniki.|These books are mine.||These + ko'plik.
+2|ORD|Anavi bola xursand.|That boy is happy.||That + birlik ot.
+2|ER|Qaysi gapda xato bor?|There are two childs in the room.|These are my books.;Those men are tall.;I can see two tomatoes.|child ko'pligi qoidasiz: children.
+2|TF|Those is my bag.|Noto'g'ri||Those ko'plik bilan: Those are my bags. Birlikda: That is my bag.
+3|ORD|Bu mening sumkam.|This is my bag.||my + ot.
+3|ORD|Bu ruchka Annaniki.|This pen is Anna's.||Egalik 's: Anna's.
+3|ER|Qaysi gapda xato bor?|The cat is drinking it's milk.|The dog wags its tail.;This house is ours.;Whose book is this?|its (egalik) da apostrof yo'q. it's = it is.
+3|TF|The bag is mine bag.|Noto'g'ri||mine dan keyin ot kelmaydi: The bag is mine.
+4|ORD|Stolda olmalar bor.|There are some apples on the table.||Ko'plik: There are some ...
+4|ORD|Muzlatgichda sut bormi?|Is there any milk in the fridge?||Savolda any: Is there any milk?
+4|ER|Qaysi gapda xato bor?|There is two books on the desk.|There are some chairs in the room.;Is there a bank near here?;There isn't any juice.|Ko'plik bilan There are: There are two books.
+4|TF|There aren't some eggs in the box.|Noto'g'ri||Inkorda any ishlatiladi: There aren't any eggs.
+5|ORD|U hozir televizor ko'ryapti.|He is watching TV now.||is + V-ing.
+5|ORD|Siz nima qilyapsiz?|What are you doing?||What + are + you + V-ing?
+5|ER|Qaysi gapda xato bor?|She is runing in the park.|He is making a cake.;They are sitting on the sofa.;I am writing a letter.|run → running (n ikkilanadi).
+5|TF|I am knowing the answer.|Noto'g'ri||know – holat fe'li, Continuous da ishlatilmaydi: I know the answer.
+6|ORD|U har kuni maktabga boradi.|She goes to school every day.||she + goes (-es).
+6|ORD|Siz qahva ichasizmi?|Do you drink coffee?||Do + ega + V1?
+6|ER|Qaysi gapda xato bor?|My father don't work on Sundays.|My sister likes pizza.;Do they live here?;He doesn't watch TV.|father = he, shuning uchun doesn't.
+6|TF|He watchs TV in the evening.|Noto'g'ri||ch bilan tugasa +es: watches.
+7|ORD|Eshikni oching.|Open the door.||Buyruq: fe'lning o'zi.
+7|ORD|Kech qolmang!|Don't be late!||Don't + be + sifat.
+7|ER|Qaysi gapda xato bor?|Don't to touch the stove.|Please sit down.;Let's go home.;Be careful!|Don't dan keyin to yo'q: Don't touch.
+7|TF|Let's to play football.|Noto'g'ri||Let's dan keyin to yo'q: Let's play football.
+8|ORD|Mushuk stol ostida.|The cat is under the table.||under – ostida.
+8|ORD|Bank maktab qarshisida.|The bank is opposite the school.||opposite – qarshisida.
+8|ER|Qaysi gapda xato bor?|She is in the bus stop.|The book is on the desk.;He is behind the door.;The shop is next to the bank.|Nuqta: at the bus stop.
+8|TF|The lamp is between the sofa and the table.|To'g'ri||between A and B – ikkisining orasida.
+9|ORD|Men dushanba kuni ishlayman.|I work on Monday.||on + kun.
+9|ORD|U ertalab soat yettida turadi.|She gets up at seven in the morning.||at + soat, in the morning.
+9|ER|Qaysi gapda xato bor?|My birthday is in 5th May.|I was born in 2010.;The shop opens at 9 o'clock.;We go to school on Monday.|Sana bilan on: on 5th May.
+9|TF|We have a party at Saturday.|Noto'g'ri||Kun bilan on: on Saturday.
+10|ORD|Sinfda nechta o'quvchi bor?|How many students are there in the class?||students – sanaladigan: How many.
+10|ORD|Bu qancha turadi?|How much is it?||Narx: How much is it?
+10|ER|Qaysi gapda xato bor?|How many milk do you drink?|How much sugar do you want?;How many eggs are there?;How much are these shoes?|milk – sanalmaydigan: How much milk.
+10|TF|How much money have you got?|To'g'ri||money sanalmaydigan ot: How much.
+11|ORD|Men ertaga xola oldiga boraman.|I am going to visit my aunt tomorrow.||am going to + V1.
+11|ORD|U bugun kechqurun kino ko'rmaydi.|He isn't going to watch a film tonight.||isn't going to + V1.
+11|ER|Qaysi gapda xato bor?|She is going to goes to the park.|We are going to play chess.;Are you going to cook dinner?;I am not going to be late.|going to dan keyin V1: going to go.
+11|TF|They going to buy a new car.|Noto'g'ri||are yetishmayapti: They are going to buy a new car.
+12|ORD|Men suzishni yaxshi ko'raman.|I love swimming.||love + V-ing.
+12|ORD|U erta turishni yomon ko'radi.|She hates getting up early.||hates + V-ing.
+12|ER|Qaysi gapda xato bor?|He likes play football.|I enjoy reading books.;She doesn't like cooking.;Do you like dancing?|likes dan keyin V-ing: likes playing.
+12|TF|I don't like to swimming.|Noto'g'ri||To'g'risi: I don't like swimming.
+13|ORD|Siz bu yerda chekmasligingiz kerak.|You mustn't smoke here.||mustn't – taqiq.
+13|ORD|Kirsam bo'ladimi?|May I come in?||May I ...? – ruxsat so'rash.
+13|ER|Qaysi gapda xato bor?|She must to go now.|You mustn't run in the corridor.;Shall we dance?;He has to wear a uniform.|must dan keyin to yo'q: must go.
+13|TF|On Sunday we don't have to go to school.|To'g'ri||don't have to – shart emas.
+14|ORD|Kecha men uyda edim.|I was at home yesterday.||I + was.
+14|ORD|Ular o'tgan yili Londonda edilar.|They were in London last year.||They + were.
+14|ER|Qaysi gapda xato bor?|They was at the cinema.|She wasn't happy.;Were you at school?;It was cold yesterday.|They bilan were: They were.
+14|TF|Was you tired last night?|Noto'g'ri||you bilan were: Were you tired?
+15|ORD|Kecha menda vaqt yo'q edi.|I didn't have time yesterday.||didn't + have.
+15|ORD|U besh yoshida suzishni bilardi.|She could swim when she was five.||could + V1.
+15|ER|Qaysi gapda xato bor?|He didn't could open the door.|Could you help me?;We had a big dog.;I couldn't hear you.|could ning o'zi o'tgan zamon: couldn't open.
+15|TF|Did you had breakfast?|Noto'g'ri||Did dan keyin V1: Did you have breakfast?
+16|ORD|Biz kecha futbol o'ynadik.|We played football yesterday.||play + ed.
+16|ORD|U darsni o'qimadi.|She didn't study the lesson.||didn't + V1.
+16|ER|Qaysi gapda xato bor?|He studyed English last night.|They watched a film.;I didn't clean my room.;Did you stop the car?|Undosh+y → ied: studied.
+16|TF|Did she worked yesterday?|Noto'g'ri||Did dan keyin V1: Did she work yesterday?
+17|ORD|Men kecha uni ko'rdim.|I saw him yesterday.||see → saw.
+17|ORD|Siz o'tgan hafta qayerga bordingiz?|Where did you go last week?||Where + did + ega + V1?
+17|ER|Qaysi gapda xato bor?|I buyed a new phone.|She went to Samarkand.;We didn't eat breakfast.;Did he take the bus?|buy → bought.
+17|TF|He didn't went to school.|Noto'g'ri||didn't dan keyin V1: He didn't go to school.
+18|ORD|Men sizga yordam beraman.|I will help you.||will + V1.
+18|ORD|Ertaga yomg'ir yog'maydi.|It won't rain tomorrow.||won't + V1.
+18|ER|Qaysi gapda xato bor?|She will comes tomorrow.|Will you call me?;They won't be late.;I think he will win.|will dan keyin V1: will come.
+18|TF|Will you to help me?|Noto'g'ri||will dan keyin to yo'q: Will you help me?
+19|ORD|Siz qayerda yashaysiz?|Where do you live?||Where + do + ega + V1?
+19|ORD|U qanday ish qiladi?|What does she do?||does dan keyin V1: do.
+19|ER|Qaysi gapda xato bor?|Where you go every day?|What is your name?;Why did he leave?;Who lives next door?|do yetishmayapti: Where do you go?
+19|TF|Who does live here?|Noto'g'ri||Ega haqida so'rasak do/does yo'q: Who lives here?
+20|ORD|U chiroyli kuylaydi.|She sings beautifully.||Fe'l + ravish (beautifully).
+20|ORD|Bu tez mashina.|It is a fast car.||fast – sifat.
+20|ER|Qaysi gapda xato bor?|He speaks English good.|She is a careful driver.;They run quickly.;The soup is hot.|good → well (ravish): speaks well.
+20|TF|He works hardly.|Noto'g'ri||hard – ham sifat, ham ravish: He works hard.
+21|ORD|Bu eng chiroyli gul.|This is the most beautiful flower.||Uzun sifat: the most + sifat.
+21|ORD|Akam mendan balandroq.|My brother is taller than me.||tall + er + than.
+21|ER|Qaysi gapda xato bor?|This book is more interesting that that one.|He is the tallest in the class.;She is better than me.;My bag is bigger than yours.|Taqqoslashda than: more interesting than.
+21|TF|Anna is more taller than Mary.|Noto'g'ri||more va -er birga kelmaydi: taller than.
+22|ORD|Men choyni yoqtiraman, lekin qahvani yoqtirmayman.|I like tea but I don't like coffee.||but – qarama-qarshilik.
+22|ORD|U kasal bo'lgani uchun uyda qoldi.|He stayed at home because he was ill.||because – sabab.
+22|ER|Qaysi gapda xato bor?|Which do you want, tea and coffee?|I was tired but I went out.;She can sing and dance.;I'm happy because it's Friday.|Tanlovda or: tea or coffee?
+22|TF|I was late because the bus was late.|To'g'ri||because dan keyin to'liq gap.
