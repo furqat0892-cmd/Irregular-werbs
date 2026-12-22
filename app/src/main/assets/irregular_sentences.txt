@@ -1,0 +1,107 @@
+be|I *was* at home yesterday|Men kecha uyda edim
+become|He *became* a doctor|U shifokor bo'ldi
+begin|The lesson *began* at nine|Dars soat to'qqizda boshlandi
+bend|She *bent* the wire|U simni egdi
+bet|I *bet* five dollars|Men besh dollar tikdim
+bite|A dog *bit* my leg|It oyog'imni tishladi
+bleed|His nose *bled* yesterday|Kecha uning burni qonadi
+blow|The wind *blew* all night|Shamol tun bo'yi esdi
+break|I have *broken* the cup|Men piyolani sindirib qo'ydim
+bring|She *brought* some bread|U non olib keldi
+build|They *built* a new house|Ular yangi uy qurishdi
+burn|He *burnt* the old papers|U eski qog'ozlarni yoqdi
+buy|I *bought* a new phone|Men yangi telefon sotib oldim
+catch|The boy *caught* the ball|Bola to'pni ushladi
+choose|She has *chosen* a red dress|U qizil ko'ylak tanladi
+come|He *came* home late|U uyga kech keldi
+cost|The book *cost* ten dollars|Kitob o'n dollar turdi
+cut|Mother *cut* the apple|Onam olmani kesdi
+deal|She *dealt* with the problem|U muammoni hal qildi
+dig|They *dug* a deep hole|Ular chuqur o'ra kovlashdi
+do|I have *done* my homework|Men uy vazifamni qildim
+draw|He *drew* a big tree|U katta daraxt chizdi
+dream|I *dreamt* about the sea|Men tushimda dengizni ko'rdim
+drink|We *drank* green tea|Biz ko'k choy ichdik
+drive|My father *drove* to work|Otam ishga mashinada bordi
+eat|I have *eaten* my lunch|Men tushlik qilib bo'ldim
+fall|The leaves *fell* from the tree|Barglar daraxtdan to'kildi
+feed|She *fed* the cat|U mushukka ovqat berdi
+feel|I *felt* happy today|Men bugun o'zimni baxtli his qildim
+fight|The two boys *fought* at school|Ikki bola maktabda urishdi
+find|I *found* my keys|Men kalitlarimni topdim
+fly|The bird *flew* away|Qush uchib ketdi
+forbid|My mother *forbade* me to go|Onam borishimni taqiqladi
+forget|I have *forgotten* his name|Men uning ismini unutdim
+forgive|She *forgave* her friend|U do'stini kechirdi
+freeze|The water has *frozen*|Suv muzlab qoldi
+get|I *got* a letter|Men xat oldim
+give|He *gave* me a pen|U menga ruchka berdi
+go|We *went* to the park|Biz bog'ga bordik
+grow|She *grew* flowers in the garden|U bog'da gul o'stirdi
+hang|He *hung* his coat on the door|U paltosini eshikka osdi
+have|We *had* a good time|Biz vaqtni yaxshi o'tkazdik
+hear|I *heard* a strange noise|Men g'alati ovoz eshitdim
+hide|The child *hid* under the bed|Bola karavot tagiga yashirindi
+hit|He *hit* the ball hard|U to'pni qattiq urdi
+hold|She *held* the baby|U chaqaloqni ko'tarib turdi
+hurt|I *hurt* my hand|Men qo'limni og'ritib oldim
+keep|He *kept* the secret|U sirni saqladi
+know|I have *known* him for years|Men uni ko'p yillardan beri bilaman
+lay|She *laid* the book on the table|U kitobni stolga qo'ydi
+lead|He *led* the team|U jamoaga boshchilik qildi
+learn|I *learnt* ten new words|Men o'nta yangi so'z o'rgandim
+leave|They *left* the city|Ular shahardan ketishdi
+lend|My friend *lent* me some money|Do'stim menga qarzga pul berdi
+let|Dad *let* me play outside|Dadam tashqarida o'ynashimga ruxsat berdi
+lie|He *lay* on the sofa|U divanda yotdi
+light|She *lit* a candle|U sham yoqdi
+lose|I have *lost* my bag|Men sumkamni yo'qotib qo'ydim
+make|Mother *made* a cake|Onam tort pishirdi
+mean|I *meant* the other book|Men boshqa kitobni nazarda tutdim
+meet|We *met* at the station|Biz bekatda uchrashdik
+pay|He *paid* for the tickets|U chiptalar uchun pul to'ladi
+put|I *put* the keys on the table|Men kalitlarni stolga qo'ydim
+quit|He *quit* his job|U ishidan bo'shadi
+read|She has *read* this book|U bu kitobni o'qigan
+ride|I *rode* a horse|Men ot mindim
+ring|The phone *rang* twice|Telefon ikki marta jiringladi
+rise|The sun *rose* at six|Quyosh soat oltida chiqdi
+run|He *ran* to school|U maktabga yugurib bordi
+say|She *said* hello to me|U menga salom berdi
+see|I have *seen* that film|Men u filmni ko'rganman
+seek|They *sought* help|Ular yordam izlashdi
+sell|He *sold* his old car|U eski mashinasini sotdi
+send|I *sent* a message|Men xabar yubordim
+set|She *set* the alarm for seven|U budilnikni yettiga qo'ydi
+shake|He *shook* my hand|U qo'limni siqib ko'rishdi
+shine|The sun *shone* all day|Quyosh kun bo'yi charaqladi
+shoot|The hunter *shot* a duck|Ovchi o'rdak otdi
+show|He has *shown* me his photos|U menga rasmlarini ko'rsatdi
+shrink|My shirt *shrank* in hot water|Ko'ylagim issiq suvda kirishib qoldi
+shut|She *shut* the window|U derazani yopdi
+sing|We *sang* a song|Biz qo'shiq kuyladik
+sink|The ship *sank* in the sea|Kema dengizda cho'kdi
+sit|I *sat* near the window|Men deraza yonida o'tirdim
+sleep|The baby *slept* well|Chaqaloq yaxshi uxladi
+slide|The children *slid* on the ice|Bolalar muzda sirpanishdi
+speak|I have *spoken* to the teacher|Men o'qituvchi bilan gaplashdim
+spend|We *spent* all the money|Biz hamma pulni sarfladik
+spread|She *spread* butter on the bread|U nonga sariyog' surtdi
+stand|He *stood* by the door|U eshik yonida turdi
+steal|Someone has *stolen* my bike|Kimdir velosipedimni o'g'irlabdi
+stick|I *stuck* a stamp on the letter|Men xatga marka yopishtirdim
+strike|The clock *struck* twelve|Soat o'n ikkiga bong urdi
+swear|He *swore* to tell the truth|U rost gapirishga qasam ichdi
+sweep|She *swept* the floor|U polni supurdi
+swim|We *swam* in the river|Biz daryoda cho'mildik
+take|He has *taken* my umbrella|U soyabonimni olib ketibdi
+teach|My mother *taught* me to cook|Onam menga ovqat pishirishni o'rgatdi
+tear|She *tore* the paper|U qog'ozni yirtdi
+tell|Grandma *told* us a story|Buvim bizga ertak aytib berdi
+think|I *thought* about you|Men sen haqingda o'yladim
+throw|He *threw* the ball to me|U to'pni menga otdi
+understand|I *understood* the lesson|Men darsni tushundim
+wake|I *woke* up early|Men erta uyg'ondim
+wear|She *wore* a blue dress|U ko'k ko'ylak kiydi
+win|Our team *won* the game|Jamoamiz o'yinda yutdi
+write|I have *written* a letter|Men xat yozdim

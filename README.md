@@ -50,3 +50,7 @@ Asosiy menyudagi **Round Up 2** kartasi to'rt bo'limga olib boradi (eski "Gramma
 - lessons.txt: `F|mavzu|nomi|formula`, `X|mavzu|inglizcha|o'zbekcha`, `W|mavzu|xato|to'g'ri|izoh`
 - speaking.txt: `Q|mavzu|savol|namuna javob|o'zbekcha`, `D|mavzu|rol|gap|o'zbekcha`
 - phonics.txt: `H|bo'lim|kirish`, `P|harf|o'qilishi|so'z=o'qilishi;...|izoh`
+
+## Dars yo'li (v1.7)
+Har dars 10 ta fe'l: 2 ta Pack (kartochka, juftlash, so'z va tarjima tanlash, so'z yig'ish), tinglash, gap tuzish, speaking.
+Kod: `AnglifyActivity.kt`. Gaplar: `assets/irregular_sentences.txt` (`fe'l|gap, fe'l shakli *yulduzcha* ichida|tarjima`).

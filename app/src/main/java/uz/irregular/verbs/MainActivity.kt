@@ -186,6 +186,12 @@ class MainActivity : Activity() {
         col.addView(tv("Irregular Verbs", 30f, cAccent, true))
         col.addView(tv("Noto'g'ri fe'llar testi · ${Verbs.all.size} ta fe'l", 14f, cMuted), lp(4))
 
+        val path = box { startActivity(Intent(this, AnglifyActivity::class.java)) }
+        path.background = rounded(Color.parseColor("#0A7BF5"), 16)
+        path.addView(tv("🗺 Dars yo'li", 20f, Color.WHITE, true))
+        path.addView(tv("Pack'lar, juftlash, so'z yig'ish, tinglash, gap tuzish, speaking", 13f, Color.WHITE), lp(2))
+        col.addView(path, lp(18))
+
         col.addView(tv("Savollar soni", 13f, cMuted), lp(22))
         val row = LinearLayout(this)
         row.orientation = LinearLayout.HORIZONTAL
