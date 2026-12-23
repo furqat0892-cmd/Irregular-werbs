@@ -193,6 +193,12 @@ class MainActivity : Activity() {
         path.addView(tv("5 talik darslar · 14 xil mashq va o'yin · XP", 13f, Color.WHITE), lp(2))
         col.addView(path, lp(18))
 
+        val story = box { startActivity(Intent(this, StoryActivity::class.java)) }
+        story.background = rounded(Color.parseColor("#7C3AED"), 16)
+        story.addView(tv("⚾ Chiroyli o'qish: Baseball Pig", 20f, Color.WHITE, true))
+        story.addView(tv("O'qituvchi ovozi · 5 xil mashq", 13f, Color.WHITE), lp(2))
+        col.addView(story, lp(10))
+
         col.addView(tv("Savollar soni", 13f, cMuted), lp(22))
         val row = LinearLayout(this)
         row.orientation = LinearLayout.HORIZONTAL

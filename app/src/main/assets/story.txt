@@ -1,0 +1,28 @@
+610|2139|There is a little pig.|Bir kichkina cho'chqacha bor.
+3540|7980|The / pig wants to be a baseball player.|Cho'chqacha beysbol o'yinchisi bo'lishni xohlaydi.
+8340|11280|Everyday, he practices baseball.|U har kuni beysbol mashq qiladi.
+11400|13970|He practices hitting a baseball.|U to'pni urishni mashq qiladi.
+14230|17120|He wants to be / a big hitter.|U kuchli zarbachi bo'lishni xohlaydi.
+17710|29320|After ten years of practice, / the pig decides to try out / for the New York Yankees, / the most famous baseball team / in America.|10 yillik mashqdan so'ng cho'chqa Amerikaning eng mashhur jamoasi Nyu-York Yankiziga kirishga harakat qilmoqchi bo'ladi.
+29970|36560|He takes a direct flight to New York, / then rents a car and drives to Yankee Stadium.|U Nyu-Yorkka to'g'ridan-to'g'ri uchadi, so'ng mashina ijaraga olib, Yanki stadioniga boradi.
+37140|42120|He tries out for the Yankees, / but the Yankees reject him.|U Yankiz uchun sinovdan o'tadi, lekin ular uni rad etishadi.
+42520|46210|The Yankees' manager says, / "I'm sorry.|Yankiz menejeri: "Kechirasiz.
+46250|52050|You are an amazing baseball player, but we can't let a pig join our team."|Siz ajoyib o'yinchisiz, lekin cho'chqani jamoamizga qabul qila olmaymiz", deydi.
+52760|55960|The pig / is very unhappy.|Cho'chqa juda xafa.
+56390|60070|He goes home and cries everyday.|U uyiga boradi va har kuni yig'laydi.
+62170|67460|Finally, / his friend says to him, / "Come on, / get a grip!|Nihoyat do'sti unga: "Qo'ysang-chi, o'zingni qo'lga ol!
+67759|71890|Stop crying and try again / with another team."|Yig'lashni bas qil va boshqa jamoada yana urinib ko'r", deydi.
+72619|75210|The pig listens to his friend.|Cho'chqa do'stiga quloq soladi.
+75360|76745|He stops crying.|U yig'lashni to'xtatadi.
+76789|79720|He practices baseball everyday.|U har kuni beysbol mashq qiladi.
+80460|89610|One day, / he is reading the newspaper / and he finds out / that the San Francisco Giants / need new baseball players.|Bir kuni gazeta o'qiyotib, San-Fransisko Jayentsga yangi o'yinchilar kerakligini bilib qoladi.
+89750|93350|The pig / immediately flies to San Francisco.|Cho'chqa darhol San-Fransiskoga uchadi.
+93660|95805|He tries out for the Giants.|U Jayents uchun sinovdan o'tadi.
+95850|98865|The Giants are very impressed with the pig.|Jayentsga cho'chqa juda yoqib qoladi.
+98940|105130|The manager says, / "Wow, / you are the best hitter I have ever seen."|Menejer: "Voy, siz men ko'rgan eng zo'r zarbachisiz", deydi.
+105800|110650|The Giants hire the pig / and pay him / two dollars.|Jayents cho'chqani ishga oladi va unga 2 dollar to'laydi.
+111160|115280|In his first game, the pig hits five home runs!|Birinchi o'yinida cho'chqa 5 ta houm-ran uradi!
+115509|118670|Everyone in San Francisco loves the pig!|San-Fransiskoda hamma cho'chqani yaxshi ko'rib qoladi!
+118770|121875|The Giants give him / a big raise.|Jayents uning maoshini ancha oshiradi.
+121970|127150|They pay him / five hundred forty million dollars!|Ular unga 540 million dollar to'lashadi!
+127410|131860|The pig is rich, / famous, / and happy.|Cho'chqa boy, mashhur va baxtli.
