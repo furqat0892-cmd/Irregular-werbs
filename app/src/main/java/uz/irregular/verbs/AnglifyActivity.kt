@@ -12,6 +12,7 @@ import android.graphics.DashPathEffect
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
+import android.graphics.drawable.ClipDrawable
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.LayerDrawable
@@ -34,6 +35,7 @@ import android.widget.ProgressBar
 import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
+import java.util.Calendar
 import java.util.Locale
 
 /** Dars yo'li: har dars 5 ta fe'l, o'rganish, mashq va o'yinlar. */
@@ -104,6 +106,7 @@ class AnglifyActivity : Activity() {
             if (s == TextToSpeech.SUCCESS) {
                 val r = tts?.setLanguage(Locale.US) ?: TextToSpeech.LANG_NOT_SUPPORTED
                 ttsOk = r >= TextToSpeech.LANG_AVAILABLE
+                tts?.setSpeechRate(0.8f)
             }
         }
         showMap()
@@ -151,7 +154,27 @@ class AnglifyActivity : Activity() {
 
     private fun spoken(v: Verb) = "${v.v1}, ${v.v2}, ${v.v3}"
 
-    private fun addXp(n: Int) = prefs.edit().putInt("xp", prefs.getInt("xp", 0) + n).apply()
+    private fun day(back: Int = 0): String {
+        val c = Calendar.getInstance()
+        c.add(Calendar.DAY_OF_YEAR, -back)
+        return "${c.get(Calendar.YEAR)}-${c.get(Calendar.DAY_OF_YEAR)}"
+    }
+
+    /** XP qo'shadi, ketma-ket kunlar va bugungi XP ni hisoblaydi */
+    private fun addXp(n: Int) {
+        val last = prefs.getString("day", "")
+        val e = prefs.edit().putInt("xp", prefs.getInt("xp", 0) + n)
+        if (last != day()) {
+            e.putString("day", day())
+            e.putInt("streak", if (last == day(1)) prefs.getInt("streak", 0) + 1 else 1)
+            e.putInt("today", n)
+        } else e.putInt("today", prefs.getInt("today", 0) + n)
+        e.apply()
+    }
+
+    private fun streak() = prefs.getString("day", "").let { if (it == day() || it == day(1)) prefs.getInt("streak", 0) else 0 }
+
+    private fun today() = if (prefs.getString("day", "") == day()) prefs.getInt("today", 0) else 0
 
     private fun say(text: String) {
         if (ttsOk) tts?.speak(text.replace("/", ", "), TextToSpeech.QUEUE_FLUSH, null, "a")
@@ -212,6 +235,7 @@ class AnglifyActivity : Activity() {
         t.background = raised(fill, edge, 16)
         t.setPadding(dp(10), dp(13), dp(10), dp(17))
         t.setOnClickListener { click(t) }
+        t.pressable()
         return t
     }
 
@@ -246,13 +270,13 @@ class AnglifyActivity : Activity() {
         col.setPadding(dp(18), dp(16), dp(18), dp(28))
         val s = ScrollView(this)
         s.isFillViewport = true
+        s.background = Pattern(resources.displayMetrics.density)
         s.addView(col)
         return s
     }
 
     private fun show(col: LinearLayout) {
         val s = scroll(col)
-        s.setBackgroundColor(bg)
         screen(s)
     }
 
@@ -261,6 +285,13 @@ class AnglifyActivity : Activity() {
         r.gravity = Gravity.CENTER_VERTICAL
         val p = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal)
         p.max = 100
+        p.progress = pct
+        val fill = ClipDrawable(gradient("#22C55E", "#06B6D4", 8), Gravity.START, ClipDrawable.HORIZONTAL)
+        val bars = LayerDrawable(arrayOf(shape(Color.parseColor("#DDDAF0"), 8), fill))
+        bars.setId(0, android.R.id.background)
+        bars.setId(1, android.R.id.progress)
+        p.progressDrawable = bars
+        p.progress = 0
         p.progress = pct
         r.addView(p, LinearLayout.LayoutParams(0, dp(12), 1f))
         val t = tv("  $pct%", 15f, Color.parseColor("#FFB300"))
@@ -337,14 +368,37 @@ class AnglifyActivity : Activity() {
         val col = vertical()
         header("Dars yo'li", col) { finish() }
         val done = lessons.indices.count { lessonPct(it) == 100 }
-        col.addView(hero("⭐ ${prefs.getInt("xp", 0)} XP", "👑 $done / ${lessons.size} dars · ${Verbs.all.size} ta fe'l · har darsda 5 ta"), lp(0))
+        val top = hero("🔥 ${streak()} kun    ⭐ ${prefs.getInt("xp", 0)} XP", "👑 $done / ${lessons.size} dars · ${Verbs.all.size} ta fe'l")
+        top.addView(tv("🎯 Bugungi maqsad: ${minOf(today(), 50)} / 50 XP", 14f, Color.WHITE), lp(12))
+        top.addView(progressRow(minOf(100, today() * 2)), lp(6))
+        col.addView(top, lp(0))
+        col.addView(mascot(when {
+            today() >= 50 -> "Bugungi maqsad bajarildi! Zo'rsiz! 🎉"
+            today() > 0 -> "Yaxshi ketyapsiz, yana ${50 - today()} XP qoldi!"
+            else -> "Salom! Bugun 5 ta fe'lni zabt etamizmi?"
+        }), lp(14))
         val icons = listOf("🚀", "🌟", "🍀", "🔥", "💎", "🎨", "⚽", "🌈", "🦊", "🐬", "🍉")
         val palette = listOf("#8B5CF6", "#0EA5E9", "#10B981", "#F59E0B", "#EC4899")
         val current = lessons.indices.firstOrNull { lessonPct(it) < 100 } ?: -1
         var currentView: View? = null
+        val worlds = listOf(
+            Triple("🌳 Yashil o'rmon", "#16A34A", "#84CC16"),
+            Triple("🌊 Moviy okean", "#0369A1", "#22D3EE"),
+            Triple("🏜 Oltin sahro", "#D97706", "#FBBF24"),
+            Triple("🏔 Muzli tog'", "#4F46E5", "#93C5FD"),
+            Triple("🌋 Olov vodiysi", "#BE123C", "#FB923C"),
+            Triple("🚀 Koinot", "#312E81", "#A855F7")
+        )
         for (l in lessons.indices) {
+            if (l % 4 == 0) {
+                val (name, a, b) = worlds[(l / 4) % worlds.size]
+                val banner = tv("$name\n${l + 1}–${minOf(l + 4, lessons.size)}-darslar", 18f, Color.WHITE, true, true)
+                banner.background = gradient(a, b, 22)
+                banner.setPadding(dp(12), dp(16), dp(12), dp(16))
+                col.addView(banner, lp(22))
+            }
             val left = l % 2 == 0
-            if (l > 0) col.addView(Dashes(!left), lp(0, dp(46))) else col.addView(View(this), lp(0, dp(16)))
+            if (l % 4 > 0) col.addView(Dashes(!left), lp(0, dp(46))) else col.addView(View(this), lp(0, dp(14)))
             val node = Node(lessonPct(l), icons[l % icons.size], "${l + 1}-dars", Color.parseColor(palette[l % palette.size]))
             node.setOnClickListener { showLesson(l) }
             val names = tv(lessons[l].joinToString("\n") { it.v1 }, 14f, muted)
@@ -368,11 +422,44 @@ class AnglifyActivity : Activity() {
                 currentView = tip
             }
             col.addView(row, lp())
+            if (l == current) pulse(node)
         }
         show(col)
         val target = currentView ?: return
         val scroller = col.parent as ScrollView
         scroller.post { if (current > 1) scroller.scrollTo(0, target.top - dp(90)) }
+    }
+
+    private fun mascot(text: String): LinearLayout {
+        val r = LinearLayout(this)
+        r.gravity = Gravity.CENTER_VERTICAL
+        val owl = tv("🦉", 46f)
+        r.addView(owl, LinearLayout.LayoutParams(WRAP, WRAP))
+        val bubble = tv(text, 15f)
+        bubble.background = shape(Color.WHITE, 18, Color.parseColor("#C4B5FD"))
+        bubble.setPadding(dp(14), dp(10), dp(14), dp(10))
+        val p = LinearLayout.LayoutParams(0, WRAP, 1f)
+        p.leftMargin = dp(10)
+        r.addView(bubble, p)
+        pulse(owl)
+        return r
+    }
+
+    private fun pulse(v: View) {
+        val a = ValueAnimator.ofFloat(1f, 1.08f)
+        a.duration = 800
+        a.repeatCount = ValueAnimator.INFINITE
+        a.repeatMode = ValueAnimator.REVERSE
+        a.addUpdateListener {
+            v.scaleX = it.animatedValue as Float
+            v.scaleY = it.animatedValue as Float
+        }
+        a.start()
+        // screen() eski animatsiyalarni to'xtatgandan keyin ro'yxatga qo'shiladi
+        v.addOnAttachStateChangeListener(object : View.OnAttachStateChangeListener {
+            override fun onViewAttachedToWindow(x: View) {}
+            override fun onViewDetachedFromWindow(x: View) = a.cancel()
+        })
     }
 
     private fun showLesson(l: Int) {
@@ -382,6 +469,7 @@ class AnglifyActivity : Activity() {
         hw.addView(progressRow(lessonPct(l)), lp(10))
         col.addView(hw, lp(4))
 
+        var order = 0
         for ((title, list) in sections) {
             col.addView(tv(title, 19f), lp(20))
             for (pair in list.chunked(2)) {
@@ -394,7 +482,10 @@ class AnglifyActivity : Activity() {
                     t.setPadding(dp(14), dp(12), dp(14), dp(17))
                     t.addView(tv(ex.icon, 30f, Color.WHITE))
                     t.addView(tv(ex.name, 15f, Color.WHITE), lp(4))
-                    t.addView(tv(if (b < 0) "Boshlash ▶" else if (b == 100) "✅ 100%" else "$b%", 13f, Color.WHITE), lp(4))
+                    val stars = if (b >= 100) 3 else if (b >= 70) 2 else if (b >= 40) 1 else 0
+                    t.addView(tv(if (b < 0) "Boshlash ▶" else "${"⭐".repeat(stars)}${"☆".repeat(3 - stars)}  $b%", 13f, Color.WHITE), lp(4))
+                    t.pressable()
+                    t.enter(order++ * 45L)
                     t.setOnClickListener { start(l, ex.key) }
                     val p = LinearLayout.LayoutParams(0, MATCH, 1f)
                     p.setMargins(dp(4), 0, dp(4), 0)
@@ -441,7 +532,6 @@ class AnglifyActivity : Activity() {
         col.addView(button("Davom etish") { showLesson(l) }, lp(28))
         col.addView(option("🔁 Yana bir marta") { start(l, key) }, lp(12))
         val root = FrameLayout(this)
-        root.setBackgroundColor(bg)
         root.addView(scroll(col))
         if (pct >= 80) root.addView(Confetti(this))
         screen(root)
@@ -504,7 +594,6 @@ class AnglifyActivity : Activity() {
                     .hideSoftInputFromWindow(col.windowToken, 0)
             }
             val root = vertical()
-            root.setBackgroundColor(bg)
             root.addView(scroll(col), LinearLayout.LayoutParams(MATCH, 0, 1f))
             root.addView(sheet, lp())
             screen(root)
@@ -522,32 +611,69 @@ class AnglifyActivity : Activity() {
         col.addView(c, lp(16))
     }
 
-    /** Bo'laklardan yig'ish: bosilgan bo'lak javobga o'tadi, qayta bosilsa qaytadi. */
+    /** Bo'laklardan yig'ish. Pastdagi so'zlar joyidan qimirlamaydi, tanlangani o'rnida bo'sh katak qoladi. */
     private fun tiles(col: LinearLayout, pieces: List<String>, answer: List<String>, done: (Boolean, String) -> Unit, correct: String) {
         val chosen = mutableListOf<Int>()
         val shuffled = pieces.shuffled()
+        var locked = false
         val result = card()
         val pool = vertical()
-        var locked = false
+
+        fun cells(into: LinearLayout): List<TextView> {
+            var row = LinearLayout(this)
+            return shuffled.indices.map { i ->
+                if (i % 3 == 0) {
+                    row = LinearLayout(this)
+                    into.addView(row, lp())
+                }
+                val t = tv("", 16f, ink, true, true)
+                t.maxLines = 2
+                val p = LinearLayout.LayoutParams(0, dp(58), 1f)
+                p.setMargins(dp(3), dp(3), dp(3), dp(3))
+                row.addView(t, p)
+                if (i == shuffled.lastIndex) repeat(2 - i % 3) {
+                    val q = LinearLayout.LayoutParams(0, 1, 1f)
+                    q.setMargins(dp(3), 0, dp(3), 0)
+                    row.addView(View(this), q)
+                }
+                t
+            }
+        }
+
+        // javob maydoni oldindan to'liq balandlikda, shuning uchun pastdagilar siljimaydi
+        val slots = cells(result)
+        val words = cells(pool)
+
         fun redraw() {
-            result.removeAllViews()
-            pool.removeAllViews()
-            if (chosen.isEmpty()) result.addView(tv("…", 20f, muted, false, true))
-            val inResult = chosen.toList()
-            val rest = shuffled.indices.filter { it !in chosen }
-            fun grid(into: LinearLayout, ids: List<Int>, tap: (Int) -> Unit) {
-                for (row in ids.chunked(3)) {
-                    val r = LinearLayout(this)
-                    for (i in row) {
-                        val p = LinearLayout.LayoutParams(0, WRAP, 1f)
-                        p.setMargins(dp(3), dp(3), dp(3), dp(3))
-                        r.addView(option(shuffled[i]) { if (!locked) tap(i) }, p)
-                    }
-                    into.addView(r, lp())
+            words.forEachIndexed { i, t ->
+                val used = i in chosen
+                t.text = if (used) "" else shuffled[i]
+                t.background = if (used) shape(Color.parseColor("#E4E2F5"), 16) else raised(Color.WHITE, line, 16)
+            }
+            slots.forEachIndexed { k, t ->
+                val i = chosen.getOrNull(k)
+                t.text = if (i == null) "" else shuffled[i]
+                t.visibility = if (i == null) View.INVISIBLE else View.VISIBLE
+                t.background = raised(Color.parseColor("#EDE9FE"), Color.parseColor("#A78BFA"), 16)
+            }
+        }
+        words.forEachIndexed { i, t ->
+            t.setOnClickListener {
+                if (!locked && i !in chosen) {
+                    Sfx.pop()
+                    chosen.add(i)
+                    redraw()
+                    slots[chosen.size - 1].bounce()
                 }
             }
-            grid(result, inResult) { chosen.remove(it); redraw() }
-            grid(pool, rest) { chosen.add(it); redraw() }
+        }
+        slots.forEachIndexed { k, t ->
+            t.setOnClickListener {
+                if (!locked && k < chosen.size) {
+                    chosen.removeAt(k)
+                    redraw()
+                }
+            }
         }
         redraw()
         col.addView(result, lp(16))

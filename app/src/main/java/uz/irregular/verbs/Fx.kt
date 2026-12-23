@@ -4,6 +4,10 @@ import android.animation.ObjectAnimator
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.ColorFilter
+import android.graphics.PixelFormat
+import android.graphics.drawable.Drawable
+import android.view.MotionEvent
 import android.graphics.Paint
 import android.media.AudioAttributes
 import android.media.AudioFormat
@@ -106,4 +110,64 @@ class Confetti(context: Context) : View(context) {
         }
         postInvalidateOnAnimation()
     }
+}
+
+/** Bosilganda tugma biroz botadi */
+fun View.pressable() {
+    setOnTouchListener { v, e ->
+        when (e.action) {
+            MotionEvent.ACTION_DOWN -> v.animate().scaleX(0.95f).scaleY(0.95f).setDuration(70).start()
+            MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> v.animate().scaleX(1f).scaleY(1f).setDuration(120).start()
+        }
+        false
+    }
+}
+
+/** Pastdan sirg'alib chiqish */
+fun View.enter(delay: Long) {
+    alpha = 0f
+    translationY = 60f
+    animate().alpha(1f).translationY(0f).setStartDelay(delay).setDuration(260).start()
+}
+
+/** Orqa fon: och rangli shakllar naqshi */
+class Pattern(private val d: Float) : Drawable() {
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val colors = listOf("#C4B5FD", "#7DD3FC", "#F9A8D4", "#86EFAC").map { Color.parseColor(it) }
+
+    override fun draw(canvas: Canvas) {
+        canvas.drawColor(Color.parseColor("#F5F5FD"))
+        val step = 74 * d
+        val r = 9 * d
+        paint.style = Paint.Style.STROKE
+        paint.strokeWidth = 3 * d
+        var row = 0
+        var y = step / 2
+        while (y < bounds.height()) {
+            var x = if (row % 2 == 0) step / 2 else step
+            var col = 0
+            while (x < bounds.width()) {
+                paint.color = colors[(row + col) % colors.size]
+                paint.alpha = 70
+                when ((row * 3 + col) % 3) {
+                    0 -> canvas.drawCircle(x, y, r, paint)
+                    1 -> canvas.drawRect(x - r, y - r, x + r, y + r, paint)
+                    else -> {
+                        canvas.drawLine(x - r, y - r, x + r, y + r, paint)
+                        canvas.drawLine(x - r, y + r, x + r, y - r, paint)
+                    }
+                }
+                x += step
+                col++
+            }
+            y += step
+            row++
+        }
+    }
+
+    override fun setAlpha(alpha: Int) {}
+    override fun setColorFilter(colorFilter: ColorFilter?) {}
+
+    @Deprecated("Deprecated in Java")
+    override fun getOpacity() = PixelFormat.OPAQUE
 }

@@ -60,6 +60,7 @@ class MainActivity : Activity() {
                 val r = tts?.setLanguage(Locale.US)
                 ttsOk = r != null && r != TextToSpeech.LANG_MISSING_DATA &&
                         r != TextToSpeech.LANG_NOT_SUPPORTED
+                tts?.setSpeechRate(0.8f)
             }
         }
         showMenu()
