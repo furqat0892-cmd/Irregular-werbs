@@ -189,7 +189,7 @@ class MainActivity : Activity() {
         val path = box { startActivity(Intent(this, AnglifyActivity::class.java)) }
         path.background = rounded(Color.parseColor("#0A7BF5"), 16)
         path.addView(tv("🗺 Dars yo'li", 20f, Color.WHITE, true))
-        path.addView(tv("Pack'lar, juftlash, so'z yig'ish, tinglash, gap tuzish, speaking", 13f, Color.WHITE), lp(2))
+        path.addView(tv("5 talik darslar · 14 xil mashq va o'yin · XP", 13f, Color.WHITE), lp(2))
         col.addView(path, lp(18))
 
         col.addView(tv("Savollar soni", 13f, cMuted), lp(22))
@@ -323,11 +323,12 @@ class MainActivity : Activity() {
             prefs.edit().putStringSet("wrong", set).apply()
             val cp = if (q.correctPron.isEmpty()) "" else "\n${q.correctPron}"
             fb.text = if (ok) "To'g'ri! ✓   ${q.correct}$cp" else "Xato ✗   To'g'ri javob: ${q.correct}$cp"
+            if (ok) Sfx.good() else Sfx.bad()
             fb.setTextColor(if (ok) Color.parseColor("#4ADE80") else Color.parseColor("#F87171"))
             fb.visibility = View.VISIBLE
             detail.text = triple(q.verb)
             detail.visibility = View.VISIBLE
-            sayVerb(q.verb)
+            col.postDelayed({ if (col.isAttachedToWindow) sayVerb(q.verb) }, 500)
             next.visibility = View.VISIBLE
         }
 
