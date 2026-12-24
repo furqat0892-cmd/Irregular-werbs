@@ -1,5 +1,5 @@
 610|2139|There is a little pig.|Bir kichkina cho'chqacha bor.
-3540|7980|The / pig wants to be a baseball player.|Cho'chqacha beysbol o'yinchisi bo'lishni xohlaydi.
+3540|7980|The pig wants to be a baseball player.|Cho'chqacha beysbol o'yinchisi bo'lishni xohlaydi.
 8340|11280|Everyday, he practices baseball.|U har kuni beysbol mashq qiladi.
 11400|13970|He practices hitting a baseball.|U to'pni urishni mashq qiladi.
 14230|17120|He wants to be / a big hitter.|U kuchli zarbachi bo'lishni xohlaydi.

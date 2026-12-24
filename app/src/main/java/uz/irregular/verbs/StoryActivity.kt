@@ -269,8 +269,8 @@ class StoryActivity : Activity() {
             t.background = shape(if (v == speed) Color.parseColor("#7C3AED") else Color.WHITE, soft)
             t.setTextColor(if (v == speed) Color.WHITE else ink)
         }
-        for ((v, name) in listOf(0.7f to "🐢 Sekin", 0.85f to "🚶 O'rtacha", 1f to "🎙 Asl")) {
-            val t = tv(name, 14f)
+        for ((v, name) in listOf(0.7f to "🐢\nSekin", 0.78f to "👌\nMos", 0.85f to "🚶\nO'rtacha", 1f to "🎙\nAsl")) {
+            val t = tv(name, 13f)
             t.gravity = Gravity.CENTER
             t.setPadding(0, dp(10), 0, dp(10))
             t.setOnClickListener {
