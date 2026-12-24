@@ -199,6 +199,12 @@ class MainActivity : Activity() {
         story.addView(tv("O'qituvchi ovozi · 5 xil mashq", 13f, Color.WHITE), lp(2))
         col.addView(story, lp(10))
 
+        val vocab = box { startActivity(Intent(this, VocabActivity::class.java)) }
+        vocab.background = rounded(Color.parseColor("#059669"), 16)
+        vocab.addView(tv("📘 Darslar lug'ati", 20f, Color.WHITE, true))
+        vocab.addView(tv("O'tilgan darslar so'zlari · 10 tadan testlar", 13f, Color.WHITE), lp(2))
+        col.addView(vocab, lp(10))
+
         col.addView(tv("Savollar soni", 13f, cMuted), lp(22))
         val row = LinearLayout(this)
         row.orientation = LinearLayout.HORIZONTAL
