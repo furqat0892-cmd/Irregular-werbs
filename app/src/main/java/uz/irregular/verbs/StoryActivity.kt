@@ -30,7 +30,7 @@ import android.widget.Toast
 import java.io.File
 import java.util.Locale
 
-/** "Baseball Pig" matnini o'qituvchidek chiroyli o'qishni mashq qilish. */
+/** Hikoyalarni o'qituvchidek chiroyli o'qishni mashq qilish. */
 class StoryActivity : Activity() {
 
     private class Line(val from: Int, val to: Int, val en: String, val uz: String) {
@@ -43,7 +43,31 @@ class StoryActivity : Activity() {
     private val MATCH = ViewGroup.LayoutParams.MATCH_PARENT
     private val WRAP = ViewGroup.LayoutParams.WRAP_CONTENT
 
-    private lateinit var lines: List<Line>
+    private class Story(val title: String, val text: String, val audio: String, val testKey: String, val words: List<Pair<String, String>>)
+
+    private val stories = listOf(
+        Story("⚾ Baseball Pig 🐷", "story.txt", "story.m4a", "test", listOf(
+            "practices" to "prektisiz", "baseball" to "beysbol", "hitter" to "hiter", "famous" to "feymes",
+            "direct flight" to "dayrekt flayt", "drives" to "drayvz", "Stadium" to "steydiom", "Yankees" to "yenkiz",
+            "reject" to "rijekt", "manager" to "menejer", "amazing" to "emeyzing", "finally" to "faynali",
+            "get a grip" to "get e grip", "newspaper" to "nyuzpeyper", "immediately" to "imiidiotli",
+            "impressed" to "imprest", "hire" to "hayer", "raise" to "reyz", "million" to "milyon"
+        )),
+        Story("🐛 Starving Bug 🍔", "bug.txt", "bug.m4a", "test_bug", listOf(
+            "starving" to "starving · juda och", "restaurant" to "restront · restoran",
+            "hostess" to "houstis · mehmon kutib oluvchi", "waitress" to "veytris · ofitsiant ayol",
+            "waitress'll" to "veytrisl · waitress will", "shortly" to "shortli · tez orada",
+            "french fries" to "french frayz · kartoshka fri", "puts down" to "puts daun · qo'yadi",
+            "waves his hands" to "veyvz hiz hendz · qo'l silkitadi", "attention" to "etenshn · e'tibor",
+            "I'd like" to "ayd layk · men istayman", "vegetable" to "vejtebl · sabzavot",
+            "that's it" to "dets it · shu, boshqa yo'q", "check on" to "chek on · xabar olmoq",
+            "immediately" to "imiidiotli · darhol", "throws" to "θrouz · otadi",
+            "outta" to "auta · out of", "upset" to "apset · xafa", "I'm full" to "aym ful · to'ydim",
+            "at last" to "et last · nihoyat"
+        ))
+    )
+    private var story = stories[0]
+    private var lines: List<Line> = emptyList()
     private lateinit var prefs: SharedPreferences
     private val handler = Handler(Looper.getMainLooper())
     private var player: MediaPlayer? = null
@@ -63,21 +87,13 @@ class StoryActivity : Activity() {
         window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR
         prefs = getSharedPreferences("story", Context.MODE_PRIVATE)
         speed = prefs.getFloat("speed", 0.85f)
-        lines = assets.open("story.txt").bufferedReader().readLines().mapNotNull {
-            val p = it.split("|")
-            if (p.size < 4) null else Line(p[0].toInt(), p[1].toInt(), p[2], p[3])
-        }
-        player = MediaPlayer().apply {
-            assets.openFd("story.m4a").use { setDataSource(it.fileDescriptor, it.startOffset, it.length) }
-            prepare()
-        }
         tts = TextToSpeech(this) { st ->
             if (st == TextToSpeech.SUCCESS) {
                 tts?.setLanguage(Locale.US)
                 tts?.setSpeechRate(0.8f)
             }
         }
-        showMenu()
+        showStories()
     }
 
     override fun onPause() {
@@ -292,16 +308,41 @@ class StoryActivity : Activity() {
         return if (b < 0) "" else "  ·  eng yaxshi $b%"
     }
 
-    private fun showMenu() {
+    private fun open(st: Story) {
+        stopAll()
+        player?.release()
+        story = st
+        lines = assets.open(st.text).bufferedReader().readLines().mapNotNull {
+            val p = it.split("|")
+            if (p.size < 4) null else Line(p[0].toInt(), p[1].toInt(), p[2], p[3])
+        }
+        player = MediaPlayer().apply {
+            assets.openFd(st.audio).use { setDataSource(it.fileDescriptor, it.startOffset, it.length) }
+            prepare()
+        }
+        showMenu()
+    }
+
+    private fun showStories() {
         val col = page("Chiroyli o'qish") { finish() }
         back = null
-        col.addView(tv("⚾ Baseball Pig 🐷", 30f), lp())
+        col.addView(tv("Hikoyani tanlang", 15f, muted), lp())
+        val colors = listOf("#7C3AED", "#059669", "#0284C7", "#D97706")
+        stories.forEachIndexed { i, st ->
+            col.addView(button(st.title, colors[i % colors.size]) { open(st) }, lp(14))
+        }
+        show(col)
+    }
+
+    private fun showMenu() {
+        val col = page("Chiroyli o'qish") { showStories() }
+        col.addView(tv(story.title, 28f), lp())
         col.addView(tv("${lines.size} ta gap · o'qituvchi ovozi bilan. Tartib bilan bajaring:", 14f, muted), lp(4))
         val items = listOf(
             Triple("1. 🗣 Qiyin so'zlar", "Avval talaffuzi qiyin so'zlarni o'rganing", "#D97706") to { showWords() },
             Triple("2. 🎧 Gapma-gap", "Eshiting, o'qing, yozib solishtiring", "#7C3AED") to { showRepeat(0) },
             Triple("3. 👥 Birga o'qish", "O'qituvchi bilan bir vaqtda o'qing", "#0284C7") to { showShadow() },
-            Triple("4. 🎯 Talaffuz testi", "Telefon sizni qanchalik tushunishini tekshiring${stars("test")}", "#DC2626") to { showTest(0, mutableListOf()) },
+            Triple("4. 🎯 Talaffuz testi", "Telefon sizni qanchalik tushunishini tekshiring${stars(story.testKey)}", "#DC2626") to { showTest(0, mutableListOf()) },
             Triple("5. 🎙 To'liq o'qish", "Butun matnni yozib oling va eshiting", "#059669") to { showFull() }
         )
         for ((info, go) in items) {
@@ -328,14 +369,7 @@ class StoryActivity : Activity() {
     private fun showWords() {
         val col = page("Qiyin so'zlar") { showMenu() }
         col.addView(tv("Bosib eshiting (telefon ovozi), keyin 3 marta takrorlang", 14f, muted, false), lp())
-        val list = listOf(
-            "practices" to "prektisiz", "baseball" to "beysbol", "hitter" to "hiter", "famous" to "feymes",
-            "direct flight" to "dayrekt flayt", "drives" to "drayvz", "Stadium" to "steydiom", "Yankees" to "yenkiz",
-            "reject" to "rijekt", "manager" to "menejer", "amazing" to "emeyzing", "finally" to "faynali",
-            "get a grip" to "get e grip", "newspaper" to "nyuzpeyper", "immediately" to "imiidiotli",
-            "impressed" to "imprest", "hire" to "hayer", "raise" to "reyz", "million" to "milyon"
-        )
-        for ((en, uz) in list) {
+        for ((en, uz) in story.words) {
             val c = card("🔊 $en", 20f).first
             c.addView(tv(uz, 16f, Color.parseColor("#0A7BF5")), lp(4))
             c.setOnClickListener { tts?.speak(en, TextToSpeech.QUEUE_FLUSH, null, "w") }
@@ -428,7 +462,16 @@ class StoryActivity : Activity() {
 
     // ---------- Talaffuz testi va to'liq o'qish ----------
 
-    private fun words(s: String): List<String> = s.lowercase()
+    private val numbers = listOf(
+        "thirty nine" to "39", "forty seven" to "47", "twenty eight" to "28", "nineteen" to "19", "fifteen" to "15",
+        "twenty" to "20", "thirty" to "30", "three" to "3", "one" to "1"
+    )
+
+    private fun words(s: String): List<String> = numbers.fold(s.lowercase().replace("-", " ")) { text, (word, digit) ->
+        text.replace(Regex("\\b$word\\b"), digit)
+    }
+        .replace("outta", "out of").replace("waitress'll", "waitress will")
+        .replace("milk shake", "milkshake").replace("mc donald", "mcdonald")
         .replace("five hundred forty", "540").replace("five hundred and forty", "540")
         .replace(Regex("\\$(\\d+)( million)?")) { "${it.groupValues[1]}${it.groupValues[2]} dollars" }
         .replace("dollars dollars", "dollars")
@@ -450,7 +493,7 @@ class StoryActivity : Activity() {
         val col = page("Talaffuz testi  ${i + 1}/${lines.size}") { showMenu() }
         if (i == lines.size) {
             val pct = scores.sum() / maxOf(1, scores.size)
-            finishScreen("test", pct, if (pct >= 80) "Juda aniq o'qidingiz!" else "Yana mashq qiling", "O'rtacha aniqlik: $pct%")
+            finishScreen(story.testKey, pct, if (pct >= 80) "Juda aniq o'qidingiz!" else "Yana mashq qiling", "O'rtacha aniqlik: $pct%")
             return
         }
         val l = lines[i]

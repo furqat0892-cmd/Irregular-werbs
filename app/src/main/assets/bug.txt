@@ -1,0 +1,55 @@
+3740|4900|There's a bug.|Bir qo'ng'iz bor.
+5500|8660|He's a very, very big bug.|U juda, juda katta qo'ng'iz.
+9180|10940|He's hungry.|Uning qorni och.
+11280|13780|In fact, He's starving!|Aslida u ochdan o'lyapti!
+14090|18060|So, / the giant bug / goes to a bug restaurant.|Shunday qilib, ulkan qo'ng'iz qo'ng'izlar restoraniga boradi.
+18540|21655|This restaurant's / only for bugs.|Bu restoran faqat qo'ng'izlar uchun.
+21730|24450|No one else / can go.|Boshqa hech kim kira olmaydi.
+25130|27810|The bug / goes into the restaurant.|Qo'ng'iz restoranga kiradi.
+28850|31750|The hostess says, "Hi. / How many?"|Kutib oluvchi: "Salom. Necha kishi?" deydi.
+32509|35690|The giant bug says, / "Just one."|Ulkan qo'ng'iz: "Faqat bitta", deydi.
+36680|38950|The hostess says, / "Follow me"|Kutib oluvchi: "Ortimdan yuring", deydi.
+40100|43020|The giant bug follows the hostess.|Ulkan qo'ng'iz uning ortidan boradi.
+43290|46360|The hostess takes him to a table in the corner.|U qo'ng'izni burchakdagi stolga olib boradi.
+46700|48100|He sits down.|U o'tiradi.
+48240|51750|"The waitress'll be with you shortly", / says the hostess.|"Ofitsiant hozir keladi", deydi kutib oluvchi.
+52470|54830|The giant bug looks at the menu.|Ulkan qo'ng'iz menyuga qaraydi.
+55070|56830|He's very hungry.|U juda och.
+57150|66120|He decides to order soup, / a salad, / a hamburger, a steak, / french fries, green beans, / and a milkshake.|U sho'rva, salat, gamburger, bifshteks, kartoshka fri, loviya va sut kokteyli buyurishga qaror qiladi.
+66800|70740|He puts down the menu / and waits for the waitress.|U menyuni qo'yib, ofitsiantni kutadi.
+71470|73300|He waits five minutes.|U 5 daqiqa kutadi.
+73899|76190|The waitress / doesn't come.|Ofitsiant kelmaydi.
+77190|85930|He waits ten minutes, / then twenty, / then thirty minutes... / but the waitress still doesn't come.|U 10, keyin 20, keyin 30 daqiqa kutadi, lekin ofitsiant hali ham kelmaydi.
+86690|90130|Now / he's really starving.|Endi u rostdan ham juda och.
+90699|94160|He waves his hands to get the waitress' attention.|U ofitsiant e'tiborini tortish uchun qo'l silkitadi.
+95210|101830|Finally, / after thirty nine minutes, / she comes to his table.|Nihoyat, 39 daqiqadan keyin u stoliga keladi.
+102130|104350|She says, "Can I take your order?"|U: "Buyurtmangizni olsam bo'ladimi?" deydi.
+105350|117330|The bug says, "Yes! / I'd like a large vegetable soup, / a salad, / three hamburgers, / two steaks, / french fries, and green beans."|Qo'ng'iz: "Ha! Katta sabzavotli sho'rva, salat, 3 ta gamburger, 2 ta bifshteks, kartoshka va loviya istayman", deydi.
+117789|121110|The waitress says, / "Would you like anything to drink?"|Ofitsiant: "Ichishga biror narsa istaysizmi?" deydi.
+121669|128620|The bug says, / "Ah, yes. / I'll have a large milkshake, two Cokes, and a coffee"|Qo'ng'iz: "Ha. Katta kokteyl, 2 ta kola va kofe", deydi.
+129259|131760|The waitress says, / "Anything else?"|Ofitsiant: "Yana biror narsa?" deydi.
+132170|134740|"No, that's it", says the bug.|"Yo'q, shu", deydi qo'ng'iz.
+135450|139380|The waitress leaves and takes the bug's order to the kitchen.|Ofitsiant ketib, buyurtmani oshxonaga olib boradi.
+139960|141310|The bug waits.|Qo'ng'iz kutadi.
+141900|145900|He waits fifteen minutes... / but no food.|U 15 daqiqa kutadi, lekin ovqat yo'q.
+146359|150400|He waits nineteen minutes, / but no food.|U 19 daqiqa kutadi, ovqat yo'q.
+150500|154940|He waits twenty eight minutes, / but no food.|U 28 daqiqa kutadi, ovqat yo'q.
+155250|157680|The bug is starving.|Qo'ng'iz ochdan o'lyapti.
+157690|159370|He wants to eat!|U ovqat yemoqchi!
+159620|163250|He sees the waitress and calls her over to his table.|U ofitsiantni ko'rib, stoliga chaqiradi.
+164290|169785|"Excuse me, can you check on my food please? / I'm starving!", he says.|"Kechirasiz, ovqatimdan xabar olasizmi? Juda ochman!" deydi u.
+169850|172060|"Sure", the waitress says.|"Albatta", deydi ofitsiant.
+172829|177550|The waitress returns with a large bowl / of vegetable soup.|Ofitsiant katta kosada sho'rva bilan qaytadi.
+178010|180950|"The rest of your food is coming soon", she says.|"Qolgan ovqatingiz tez orada keladi", deydi u.
+181670|183510|The bug's very happy.|Qo'ng'iz juda xursand.
+183510|186720|He / immediately starts eating the soup.|U darhol sho'rvani icha boshlaydi.
+187280|190450|But / there's a problem.|Lekin bir muammo bor.
+191260|194560|There's a small person in his soup!|Uning sho'rvasida kichkina odam bor!
+194560|196140|He can't believe it.|U ko'zlariga ishonmaydi.
+196210|199940|He yells, / "Ahhhh, / there's a person in my soup".|U: "Aaa, sho'rvamda odam bor!" deb baqiradi.
+200260|204590|He throws the bowl on the floor and runs outta the restaurant.|U kosani yerga otib, restorandan yugurib chiqadi.
+205120|209380|Now he's really upset, / and he's still starving!|Endi u juda xafa va hali ham och!
+209989|212149|The bug runs to McDonalds.|Qo'ng'iz McDonald'sga yuguradi.
+212239|216300|He gets / forty seven hamburgers / and eats them all.|U 47 ta gamburger olib, hammasini yeydi.
+217579|226540|He smiles and says, / "Ahhh, / I'm full. / I couldn't eat another bite."|U jilmayib: "To'ydim. Boshqa bir luqma ham yeyolmayman", deydi.
+227470|233490|He's very happy / because he got some food / at last.|U nihoyat ovqatlangani uchun juda xursand.

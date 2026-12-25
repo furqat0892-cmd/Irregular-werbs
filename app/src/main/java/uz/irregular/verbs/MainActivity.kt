@@ -195,8 +195,8 @@ class MainActivity : Activity() {
 
         val story = box { startActivity(Intent(this, StoryActivity::class.java)) }
         story.background = rounded(Color.parseColor("#7C3AED"), 16)
-        story.addView(tv("⚾ Chiroyli o'qish: Baseball Pig", 20f, Color.WHITE, true))
-        story.addView(tv("O'qituvchi ovozi · 5 xil mashq", 13f, Color.WHITE), lp(2))
+        story.addView(tv("📖 Chiroyli o'qish", 20f, Color.WHITE, true))
+        story.addView(tv("Baseball Pig · Starving Bug · o'qituvchi ovozi", 13f, Color.WHITE), lp(2))
         col.addView(story, lp(10))
 
         val vocab = box { startActivity(Intent(this, VocabActivity::class.java)) }
