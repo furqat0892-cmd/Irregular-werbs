@@ -1,0 +1,121 @@
+Father|Ota
+Mother|Ona
+Parents|Ota-ona
+Dad|Dada
+Daddy|Dada (erkalab)
+Mum|Oyi
+Mommy|Oyijon
+Son|O‘g‘il
+Daughter|Qiz
+Brother|Aka / Uka
+Sister|Opa / Singil
+Sibling|Tug‘ishgan aka-uka yoki opa-singil
+Husband|Er
+Wife|Xotin / Rafiqa
+Spouse|Turmush o‘rtog‘i
+Children|Farzandlar
+Child|Farzand / bola
+Only child|Yolg‘iz farzand
+Grandfather|Bobo
+Grandmother|Buvi
+Grandparents|Bobo va buvi
+Grandson|Nevara (o‘g‘il)
+Granddaughter|Nevara (qiz)
+Grandchildren|Nevaralar
+Uncle|Amaki / Tog‘a
+Aunt|Amma / Xola
+Cousin|Amakivachcha / Tog‘avachcha / Xolavachcha
+Nephew|Jiyan (o‘g‘il)
+Niece|Jiyan (qiz)
+Great-grandfather|Katta bobo
+Great-grandmother|Katta buvi
+Great-grandparents|Katta bobo va buvi
+Father-in-law|Qaynota
+Mother-in-law|Qaynona
+Parents-in-law|Qaynota va qaynona
+Son-in-law|Kuyov
+Daughter-in-law|Kelin
+Brother-in-law|Qayin aka / uka
+Sister-in-law|Qayin opa / singil
+Co-father-in-law|Quda
+Co-mother-in-law|Quda ayol
+Stepfather|O‘gay ota
+Stepmother|O‘gay ona
+Stepson|O‘gay o‘g‘il
+Stepdaughter|O‘gay qiz
+Half-brother|Bir ota yoki bir onadan bo‘lgan aka-uka
+Half-sister|Bir ota yoki bir onadan bo‘lgan opa-singil
+Adoptive parents|Farzandlikka olgan ota-ona
+Adopted child|Asrab olingan farzand
+Twin|Egizak
+Twins|Egizaklar
+Triplets|Uch egizak
+Relative|Qarindosh
+Relatives|Qarindoshlar
+Ancestor|Ajdod
+Descendant|Avlod
+Orphan|Yetim
+Widow|Beva ayol
+Widower|Beva erkak
+I come from a big family|Men katta oiladanman
+I come from a small family|Men kichik oiladanman
+There are five people in my family|Oilamda besh kishi bor
+I have two siblings|Mening ikkita aka-uka yoki opa-singlim bor
+I am an only child|Men oilada yolg‘iz farzandman
+I have an older brother|Mening akam bor
+I have a younger sister|Mening singlim bor
+I am the eldest child|Men oiladagi eng katta farzandman
+I am the youngest in my family|Men oiladagi eng kichik farzandman
+I am the middle child|Men oilaning o‘rtancha farzandiman
+We get along well|Biz yaxshi chiqishamiz
+We are very close|Biz juda inoqmiz
+We are always there for each other|Biz doimo bir-birimizni qo‘llab-quvvatlaymiz
+We have a lot in common|Bizning umumiy jihatlarimiz ko‘p
+We sometimes argue|Biz ba’zida tortishib qolamiz
+We don’t always agree with each other|Biz har doim ham bir fikrda bo‘lmaymiz
+I look up to my father|Men otamni hurmat qilaman va unga havas qilaman
+I take after my mother|Men onamga o‘xshayman
+I am close to my sister|Men opam/singlim bilan juda yaqinman
+He is my favourite relative|U mening eng sevimli qarindoshim
+My father works as a teacher|Otam o‘qituvchi bo‘lib ishlaydi
+My mother takes care of the family|Onam oilaga g‘amxo‘rlik qiladi
+My parents support me|Ota-onam meni qo‘llab-quvvatlaydi
+My parents are quite strict|Ota-onam ancha qattiqqo‘l
+My parents are easy-going|Ota-onam juda ko‘ngilchan
+My father is responsible|Otam mas’uliyatli
+My mother is very caring|Onam juda mehribon va g‘amxo‘r
+I make my parents proud|Men ota-onamni faxrlantiraman
+I spend a lot of time with my parents|Men ota-onam bilan ko‘p vaqt o‘tkazaman
+We have meals together|Biz birga ovqatlanamiz
+We spend quality time together|Biz birgalikda mazmunli vaqt o‘tkazamiz
+We go on family trips|Biz oilaviy sayohatlarga boramiz
+We celebrate special occasions together|Biz maxsus kunlarni birga nishonlaymiz
+We visit our relatives regularly|Biz qarindoshlarimiznikiga muntazam boramiz
+We have family gatherings|Biz oilaviy yig‘ilishlar o‘tkazamiz
+We have dinner together every evening|Biz har oqshom birga kechki ovqat qilamiz
+We help each other with household chores|Biz uy yumushlarida bir-birimizga yordam beramiz
+We have a family tradition|Bizda oilaviy an’ana bor
+Family means everything to me|Oila men uchun hamma narsadan muhim
+A close-knit family|Ahil oila
+A loving family|Mehribon oila
+A supportive family|Qo‘llab-quvvatlovchi oila
+Family background|Oilaviy kelib chiqish
+Family values|Oilaviy qadriyatlar
+Family responsibilities|Oilaviy majburiyatlar
+Household chores|Uy yumushlari
+Bring up children|Farzandlarni tarbiyalamoq
+Raise a family|Oila qurib, farzand tarbiyalamoq
+Spend time together|Birga vaqt o‘tkazmoq
+Keep in touch|Aloqada bo‘lib turmoq
+Get on someone’s nerves|Birovning asabiga tegmoq
+Have a family resemblance|Oilaviy o‘xshashlikka ega bo‘lmoq
+Set a good example|Yaxshi o‘rnak bo‘lmoq
+Make sacrifices for someone|Birov uchun fidoyilik qilmoq
+Have a family reunion|Oilaviy uchrashuv o‘tkazmoq
+I have two younger brothers|Mening ikkita ukam bor
+I get along with my parents|Men ota-onam bilan yaxshi chiqishaman
+I look up to my grandfather|Men bobomni hurmat qilaman va unga havas qilaman
+I take after my father|Men otamga o‘xshayman
+We usually have dinner together|Biz odatda kechki ovqatni birga yeymiz
+My family is very supportive|Oilam meni juda qo‘llab-quvvatlaydi
+One thing I love about my family is our traditions|Oilamda yoqtirgan narsalarimdan biri — an’analarimiz
