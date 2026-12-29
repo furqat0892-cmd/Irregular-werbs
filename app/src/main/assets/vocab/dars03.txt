@@ -1,0 +1,53 @@
+What are your hobbies?|Hobbilaringiz nima?
+I like reading books and watching movies because they are interesting|Men kitob o‘qish va kino ko‘rishni yoqtiraman, chunki ular qiziqarli
+How often do you do your hobbies?|Hobbilaringiz bilan qanchalik tez-tez shug‘ullanasiz?
+I do my hobbies every day because life is boring without them|Men hobbilarim bilan har kuni shug‘ullanaman, chunki ularsiz hayot zerikarli
+I drink tea without sugar every day|Men har kuni shakarsiz choy ichaman
+Do you like sports?|Sizga sport yoqadimi?
+Of course! I love it because it is useful for my health|Albatta! Men uni juda yaxshi ko‘raman, chunki u sog‘lig‘imga foydali
+What is your favourite sport?|Sevimli sport turingiz qaysi?
+Well, my favourite sport is football because it is very energetic|Xo‘sh, sevimli sportim futbol, chunki u juda shiddatli
+Do you play any musical instruments?|Biror musiqa asbobini chalasizmi?
+No! For one thing it is very hard and for another I don’t have time for it|Yo‘q! Birinchidan, bu juda qiyin, ikkinchidan, bunga vaqtim yo‘q
+What kind of music do you like?|Qanday musiqani yoqtirasiz?
+For me, opera is the best. Because it is really calming|Men uchun opera eng zo‘ri. Chunki u rostdan ham tinchlantiradi
+Do you enjoy watching movies?|Kino ko‘rishdan zavqlanasizmi?
+Yes, I do. Watching movies is really exciting and enjoyable|Ha. Kino ko‘rish juda hayajonli va maroqli
+What is your favourite genre?|Sevimli janringiz qaysi?
+I like fantasy movies because they are way more interesting|Men fantastik filmlarni yoqtiraman, chunki ular ancha qiziqroq
+Do you like reading books?|Kitob o‘qishni yoqtirasizmi?
+To be honest, I hate reading books because it takes a lot of time and it is boring|Rostini aytsam, kitob o‘qishni yomon ko‘raman, chunki ko‘p vaqt oladi va zerikarli
+What is your favourite book?|Sevimli kitobingiz qaysi?
+Harry Potter is my favourite book. I read it every day because it is fascinating and moving|Garri Potter sevimli kitobim. Uni har kuni o‘qiyman, chunki u maftunkor va ta’sirli
+Do you like cooking?|Ovqat pishirishni yoqtirasizmi?
+Definitely, yes! I like it because I am a woman and it is my responsibility|Albatta, ha! Yoqtiraman, chunki men ayolman va bu mening vazifam
+What do you like to cook?|Nima pishirishni yoqtirasiz?
+I like cooking pilaf because it is our traditional meal, and my family members love it|Men palov pishirishni yoqtiraman, chunki u milliy taomimiz va oilam uni yaxshi ko‘radi
+Do you enjoy travelling?|Sayohat qilishni yoqtirasizmi?
+Sure! Travelling is the best way to learn and broaden our horizon|Albatta! Sayohat o‘rganish va dunyoqarashni kengaytirishning eng yaxshi yo‘li
+Where would you like to travel?|Qayerga sayohat qilishni xohlaysiz?
+I would like to travel to America because it is a very developed and modern country|Men Amerikaga sayohat qilmoqchiman, chunki u juda rivojlangan va zamonaviy davlat
+I would like to sleep|Men uxlamoqchiman
+I would like to eat pilaf|Men palov yemoqchiman
+I would like to learn English|Men ingliz tilini o‘rganmoqchiman
+Do you like photography?|Suratga olishni yoqtirasizmi?
+I don’t like it, honestly. Because it is hard to take a good photo|Rostini aytsam, yoqtirmayman. Chunki yaxshi surat olish qiyin
+Do you like drawing?|Rasm chizishni yoqtirasizmi?
+I like drawing, of course. Because I am a creative person|Albatta, rasm chizishni yoqtiraman. Chunki men ijodkor odamman
+Hobby|Hobbi, sevimli mashg‘ulot
+Useful|Foydali
+Energetic|Shiddatli, serg‘ayrat
+For one thing|Birinchidan
+For another|Ikkinchidan
+Calming|Tinchlantiruvchi
+Way more|Ancha ko‘proq
+To be honest|Rostini aytsam
+Honestly|Ochig‘i
+Take a lot of time|Ko‘p vaqt olmoq
+Fascinating|Maftunkor
+Moving|Ta’sirli
+Responsibility|Mas’uliyat, vazifa
+Broaden our horizon|Dunyoqarashimizni kengaytirmoq
+Developed|Rivojlangan
+Modern|Zamonaviy
+Creative|Ijodkor
