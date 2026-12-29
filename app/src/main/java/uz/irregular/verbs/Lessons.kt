@@ -155,7 +155,7 @@ object Lessons {
         val h = tokens(heard).toSet()
         val m = tokens(model)
         if (m.isEmpty()) return Pair(0, emptyList())
-        val flags = m.map { Pair(it, it in h) }
+        val flags = m.map { Pair(it, h.any { x -> Speech.near(it, x) }) }
         val pct = flags.count { it.second } * 100 / m.size
         return Pair(pct, flags)
     }

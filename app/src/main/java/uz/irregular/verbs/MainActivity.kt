@@ -60,7 +60,7 @@ class MainActivity : Activity() {
                 val r = tts?.setLanguage(Locale.US)
                 ttsOk = r != null && r != TextToSpeech.LANG_MISSING_DATA &&
                         r != TextToSpeech.LANG_NOT_SUPPORTED
-                tts?.setSpeechRate(0.8f)
+                tts?.setSpeechRate(0.65f)
             }
         }
         showMenu()
@@ -1346,6 +1346,7 @@ class MainActivity : Activity() {
         val i = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE, "en-US")
+        i.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
         i.putExtra(RecognizerIntent.EXTRA_PROMPT, "Inglizcha javob bering")
         try {
             startActivityForResult(i, 77)
@@ -1362,7 +1363,7 @@ class MainActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         if (requestCode == 77 && resultCode == RESULT_OK) {
-            val heard = data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()
+            val heard = Speech.best(data)
             if (heard != null) speechCb?.invoke(heard)
         }
     }
@@ -1500,6 +1501,7 @@ class MainActivity : Activity() {
         }
         small("🔊 Savol") { say(sq.q) }
         small("🎤 Javob") {
+            Speech.target = sq.model
             listenSpeech { heard ->
                 val (pct, flags) = Lessons.compare(heard, sq.model)
                 val words = flags.joinToString("  ") { (w, ok) -> (if (ok) "✓" else "✗") + w }

@@ -90,7 +90,7 @@ class StoryActivity : Activity() {
         tts = TextToSpeech(this) { st ->
             if (st == TextToSpeech.SUCCESS) {
                 tts?.setLanguage(Locale.US)
-                tts?.setSpeechRate(0.8f)
+                tts?.setSpeechRate(0.65f)
             }
         }
         showStories()
@@ -484,7 +484,7 @@ class StoryActivity : Activity() {
     private fun match(want: List<String>, got: List<String>): Int {
         val t = Array(want.size + 1) { IntArray(got.size + 1) }
         for (i in want.indices) for (j in got.indices) {
-            t[i + 1][j + 1] = if (want[i] == got[j]) t[i][j] + 1 else maxOf(t[i][j + 1], t[i + 1][j])
+            t[i + 1][j + 1] = if (Speech.near(want[i], got[j])) t[i][j] + 1 else maxOf(t[i][j + 1], t[i + 1][j])
         }
         return t[want.size][got.size] * 100 / maxOf(1, maxOf(want.size, got.size))
     }
@@ -506,11 +506,13 @@ class StoryActivity : Activity() {
                 val pct = match(words(l.plain), words(heard))
                 best = maxOf(best, pct)
                 result.text = "Aniqlik: $pct%\nEshitildi: $heard"
-                if (pct >= 70) Sfx.good() else Sfx.bad()
+                if (pct >= 60) Sfx.good() else Sfx.bad()
             }
+            Speech.target = l.plain
             val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
             intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
             intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, "en-US")
+            intent.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
             try {
                 @Suppress("DEPRECATION")
                 startActivityForResult(intent, 79)
@@ -576,7 +578,7 @@ class StoryActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         if (requestCode == 79 && resultCode == RESULT_OK) {
-            data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()?.let { onHeard?.invoke(it) }
+            Speech.best(data)?.let { onHeard?.invoke(it) }
         }
     }
 }

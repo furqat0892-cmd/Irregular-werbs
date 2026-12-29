@@ -106,7 +106,7 @@ class AnglifyActivity : Activity() {
             if (s == TextToSpeech.SUCCESS) {
                 val r = tts?.setLanguage(Locale.US) ?: TextToSpeech.LANG_NOT_SUPPORTED
                 ttsOk = r >= TextToSpeech.LANG_AVAILABLE
-                tts?.setSpeechRate(0.8f)
+                tts?.setSpeechRate(0.65f)
             }
         }
         showMap()
@@ -1229,10 +1229,11 @@ class AnglifyActivity : Activity() {
         else prompt(col, "Gapni ayting: ${s.uz}", s.en, s.en)
         val heard = tv("", 15f, muted, false, true)
         col.addView(button("🎤 Gapirish") {
+            Speech.target = if (three) "${v.v1} ${v.v2} ${v.v3}".replace("/", " ") else s.en
             listen { text ->
                 val words = text.lowercase().split(Regex("[^a-z']+")).toSet()
-                val ok = if (three) listOf(v.v1, v.v2, v.v3).all { heardWord(words, it) }
-                else s.en.split(" ").count { heardWord(words, it) } * 10 >= s.en.split(" ").size * 7 &&
+                val ok = if (three) listOf(v.v1, v.v2, v.v3).count { heardWord(words, it) } >= 2
+                else Speech.score(s.en, text) >= 60 &&
                         heardWord(words, s.answer)
                 heard.text = "Eshitildi: $text"
                 done(ok, "Eshitildi: $text")
@@ -1247,6 +1248,7 @@ class AnglifyActivity : Activity() {
         val i = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE, "en-US")
+        i.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
         try {
             @Suppress("DEPRECATION")
             startActivityForResult(i, 78)
@@ -1259,7 +1261,7 @@ class AnglifyActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         if (requestCode == 78 && resultCode == RESULT_OK) {
-            data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()?.let { speechCb?.invoke(it) }
+            Speech.best(data)?.let { speechCb?.invoke(it) }
         }
     }
 }

@@ -77,7 +77,7 @@ class VocabActivity : Activity() {
         tts = TextToSpeech(this) {
             if (it == TextToSpeech.SUCCESS) {
                 tts?.setLanguage(Locale.US)
-                tts?.setSpeechRate(0.8f)
+                tts?.setSpeechRate(0.65f)
             }
         }
         showLessons()
@@ -382,11 +382,10 @@ class VocabActivity : Activity() {
                 listenButton()
                 col.addView(button("🎤 Ayting", "#DC2626") {
                     onHeard = { heard ->
-                        val want = clean(w.en).split(" ")
-                        val got = clean(heard).split(" ").toSet()
                         toast("Eshitildi: $heard")
-                        check(want.count { it in got } * 10 >= want.size * 7)
+                        check(Speech.score(w.en, heard) >= 60)
                     }
+                    Speech.target = w.en
                     listen()
                 }, lp(10))
                 col.addView(button("O'tkazib yuborish", "#64748B") { check(true) }, lp(10))
@@ -657,6 +656,7 @@ class VocabActivity : Activity() {
         val i = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
         i.putExtra(RecognizerIntent.EXTRA_LANGUAGE, "en-US")
+        i.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5)
         try {
             @Suppress("DEPRECATION")
             startActivityForResult(i, 80)
@@ -669,7 +669,7 @@ class VocabActivity : Activity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         if (requestCode == 80 && resultCode == RESULT_OK) {
-            data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull()?.let { onHeard?.invoke(it) }
+            Speech.best(data)?.let { onHeard?.invoke(it) }
         }
     }
 }
