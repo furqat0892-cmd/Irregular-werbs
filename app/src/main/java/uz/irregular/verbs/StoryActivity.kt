@@ -506,7 +506,7 @@ class StoryActivity : Activity() {
                 val pct = match(words(l.plain), words(heard))
                 best = maxOf(best, pct)
                 result.text = "Aniqlik: $pct%\nEshitildi: $heard"
-                if (pct >= 60) Sfx.good() else Sfx.bad()
+                if (pct >= 45) Sfx.good() else Sfx.bad()
             }
             Speech.target = l.plain
             val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)

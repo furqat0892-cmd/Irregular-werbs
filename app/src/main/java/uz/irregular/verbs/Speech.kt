@@ -17,9 +17,9 @@ object Speech {
         val allowed = when {
             a.length <= 2 || a.any { it.isDigit() } -> 0
             // birinchi harf to'g'ri bo'lsa ko'proq xatoga ruxsat (father ~ fader, lekin mother != brother)
-            b.firstOrNull() != a[0] -> 1
-            a.length <= 4 -> 1
-            a.length <= 9 -> 2
+            b.firstOrNull() != a[0] -> if (a.length <= 6) 1 else 2
+            a.length <= 3 -> 1
+            a.length <= 6 -> 2
             else -> 3
         }
         return distance(a, b) <= allowed

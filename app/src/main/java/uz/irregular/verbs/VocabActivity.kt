@@ -45,6 +45,9 @@ class VocabActivity : Activity() {
         Ex("🐉", "Ajdaho jangi", "#EF4444")
     )
 
+    /** Ko'rsatilmaydigan mashqlar: kartochkalar (0) va xotira o'yini (8) */
+    private val shown = exercises.indices.filter { it != 0 && it != 8 }
+
     private val ink = Color.parseColor("#2B0A4A")
     private val muted = Color.parseColor("#7A7194")
     private val soft = Color.parseColor("#D5D8EA")
@@ -222,7 +225,7 @@ class VocabActivity : Activity() {
 
     private fun key(l: Lesson, p: Int, e: Int) = "${l.id}_all_$e"
 
-    private fun partPct(l: Lesson, p: Int) = exercises.indices.sumOf { prefs.getInt(key(l, p, it), 0) } / exercises.size
+    private fun partPct(l: Lesson, p: Int) = shown.sumOf { prefs.getInt(key(l, p, it), 0) } / shown.size
 
     private fun parts(l: Lesson) = listOf(l.words)
 
@@ -239,8 +242,9 @@ class VocabActivity : Activity() {
     private fun showPart(l: Lesson, p: Int) {
         val col = page("${l.title} · ${l.words.size} ta") { showLessons() }
         var row = LinearLayout(this)
-        exercises.forEachIndexed { e, ex ->
-            if (e % 2 == 0) {
+        shown.forEachIndexed { n, e ->
+            val ex = exercises[e]
+            if (n % 2 == 0) {
                 row = LinearLayout(this)
                 col.addView(row, lp(4))
             }
@@ -249,7 +253,7 @@ class VocabActivity : Activity() {
             t.textSize = 14f
             row.addView(t, cell(MATCH))
         }
-        if (exercises.size % 2 == 1) row.addView(View(this), cell(1))
+        if (shown.size % 2 == 1) row.addView(View(this), cell(1))
         col.addView(tv("Barcha so'zlar (bosib eshiting)", 18f), lp(22))
         for (w in l.words) {
             val c = card("🔊 ${w.en}" to 17f, w.uz to 14f)
@@ -369,7 +373,7 @@ class VocabActivity : Activity() {
                 col.addView(button("🎤 Ayting", "#DC2626") {
                     onHeard = { heard ->
                         toast("Eshitildi: $heard")
-                        check(Speech.score(w.en, heard) >= 60)
+                        check(Speech.score(w.en, heard) >= 40)
                     }
                     Speech.target = w.en
                     listen()

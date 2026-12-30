@@ -1220,7 +1220,7 @@ class AnglifyActivity : Activity() {
 
     private fun heardWord(words: Set<String>, forms: String) = forms.split("/").any { f ->
         val w = f.lowercase()
-        w in words || homophones[w]?.split(" ")?.any { it in words } == true
+        words.any { Speech.near(w, it) } || homophones[w]?.split(" ")?.any { it in words } == true
     }
 
     private fun speakTask(col: LinearLayout, v: Verb, s: Sentence, done: (Boolean, String) -> Unit) {
@@ -1233,7 +1233,7 @@ class AnglifyActivity : Activity() {
             listen { text ->
                 val words = text.lowercase().split(Regex("[^a-z']+")).toSet()
                 val ok = if (three) listOf(v.v1, v.v2, v.v3).count { heardWord(words, it) } >= 2
-                else Speech.score(s.en, text) >= 60 &&
+                else Speech.score(s.en, text) >= 40 &&
                         heardWord(words, s.answer)
                 heard.text = "Eshitildi: $text"
                 done(ok, "Eshitildi: $text")
