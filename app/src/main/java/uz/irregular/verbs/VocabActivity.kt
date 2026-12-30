@@ -391,13 +391,21 @@ class VocabActivity : Activity() {
         show(col)
     }
 
+    /** Uzun gap so'zma-so'z emas, ketma-ket bo'laklarga bo'linadi: ko'pi bilan 5 ta (juda uzun bo'lsa 6 ta) */
+    private fun chunks(text: String): List<String> {
+        val words = text.split(" ")
+        val n = minOf(words.size, if (words.size > 14) 6 else 5)
+        return (0 until n).map { words.subList(it * words.size / n, (it + 1) * words.size / n).joinToString(" ") }
+    }
+
     /** Ibora bo'lsa so'zlardan, bitta so'z bo'lsa harflardan yig'iladi. Bo'laklar joyidan qimirlamaydi. */
     private fun assemble(col: LinearLayout, text: String, done: (Boolean) -> Unit) {
         val phrase = text.contains(" ")
-        val right = if (phrase) text.split(" ") else text.map { it.toString() }
-        val pieces = right.shuffled()
+        val right = if (phrase) chunks(text) else text.map { it.toString() }
+        var pieces = right.shuffled()
+        if (pieces == right) pieces = right.reversed()
         val gap = if (phrase) " " else ""
-        val perRow = if (phrase) 3 else 5
+        val perRow = if (phrase) 2 else 5
         val chosen = mutableListOf<Int>()
         val line = tv("…", 24f, Color.parseColor("#0A7BF5"), true, true)
         line.minLines = 3

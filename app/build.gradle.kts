@@ -11,8 +11,18 @@ android {
         applicationId = "uz.irregular.verbs"
         minSdk = 24
         targetSdk = 34
-        versionCode = 19
-        versionName = "2.8"
+        versionCode = 20
+        versionName = "2.9"
+    }
+
+    // Doimiy kalit: yangi versiya eskisining ustidan o'rnatiladi, natijalar o'chmaydi
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
     }
 
     buildTypes {

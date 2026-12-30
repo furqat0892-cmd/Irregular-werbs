@@ -202,38 +202,8 @@ class MainActivity : Activity() {
         val vocab = box { startActivity(Intent(this, VocabActivity::class.java)) }
         vocab.background = rounded(Color.parseColor("#059669"), 16)
         vocab.addView(tv("📘 Darslar lug'ati", 20f, Color.WHITE, true))
-        vocab.addView(tv("O'tilgan darslar so'zlari · 10 tadan testlar", 13f, Color.WHITE), lp(2))
+        vocab.addView(tv("O'tilgan darslar so'zlari va mashqlar", 13f, Color.WHITE), lp(2))
         col.addView(vocab, lp(10))
-
-        col.addView(tv("Savollar soni", 13f, cMuted), lp(22))
-        val row = LinearLayout(this)
-        row.orientation = LinearLayout.HORIZONTAL
-        for (n in listOf(10, 20, 30)) {
-            val sel = n == count
-            val b = btn("$n", if (sel) cAccent else cCard, if (sel) cBg else cText, 17f)
-            b.setOnClickListener {
-                count = n
-                prefs.edit().putInt("count", n).apply()
-                showMenu()
-            }
-            val p = LinearLayout.LayoutParams(0, dp(48), 1f)
-            p.rightMargin = dp(8)
-            row.addView(b, p)
-        }
-        col.addView(row, lp(8))
-
-        col.addView(tv("Test turlari", 13f, cMuted), lp(22))
-        val wrongCount = prefs.getStringSet("wrong", emptySet())!!.size
-        for (m in Mode.values()) {
-            val c = box { startQuiz(m) }
-            c.addView(tv(m.title, 17f, cText, true))
-            var d = m.desc
-            if (m == Mode.MISTAKES) d = "Xato qilgan fe'llaringiz: $wrongCount ta"
-            c.addView(tv(d, 13f, cMuted), lp(2))
-            val best = prefs.getInt("best_${m.name}", -1)
-            if (best >= 0) c.addView(tv("Eng yaxshi natija: $best%", 12f, cAccent), lp(4))
-            col.addView(c, lp(10))
-        }
 
         val gc = box { showRoundUp() }
         gc.addView(tv("Round Up 2", 17f, cText, true))
