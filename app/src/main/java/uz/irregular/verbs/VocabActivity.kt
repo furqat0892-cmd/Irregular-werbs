@@ -220,44 +220,24 @@ class VocabActivity : Activity() {
 
     // ---------- Menyular ----------
 
-    private fun key(l: Lesson, p: Int, e: Int) = "${l.id}_${p}_$e"
+    private fun key(l: Lesson, p: Int, e: Int) = "${l.id}_all_$e"
 
     private fun partPct(l: Lesson, p: Int) = exercises.indices.sumOf { prefs.getInt(key(l, p, it), 0) } / exercises.size
 
-    private fun parts(l: Lesson) = l.words.chunked(10)
+    private fun parts(l: Lesson) = listOf(l.words)
 
     private fun showLessons() {
         val col = page("Darslar lug'ati") { finish() }
         back = null
         col.addView(tv("${lessons.size} ta dars · ${lessons.sumOf { it.words.size }} ta so'z va ibora", 14f, muted), lp())
         for (l in lessons) {
-            val pct = parts(l).indices.sumOf { partPct(l, it) } / maxOf(1, parts(l).size)
-            col.addView(button("📘 ${l.title}\n${l.words.size} ta · $pct%", "#7C3AED") { showParts(l) }, lp(12))
-        }
-        show(col)
-    }
-
-    private fun showParts(l: Lesson) {
-        val col = page(l.title) { showLessons() }
-        val colors = listOf("#0284C7", "#059669", "#D97706", "#DB2777")
-        parts(l).forEachIndexed { p, words ->
-            val from = p * 10 + 1
-            col.addView(
-                button("$from–${from + words.size - 1}-so'zlar\n${partPct(l, p)}%", colors[p % colors.size]) { showPart(l, p) },
-                lp(12)
-            )
-        }
-        col.addView(tv("Barcha so'zlar (bosib eshiting)", 18f), lp(22))
-        for (w in l.words) {
-            val c = card("🔊 ${w.en}" to 17f, w.uz to 14f)
-            c.setOnClickListener { say(w.en) }
-            col.addView(c, lp(8))
+            col.addView(button("📘 ${l.title}\n${l.words.size} ta · ${partPct(l, 0)}%", "#7C3AED") { showPart(l, 0) }, lp(12))
         }
         show(col)
     }
 
     private fun showPart(l: Lesson, p: Int) {
-        val col = page("${l.title} · ${p + 1}-qism") { showParts(l) }
+        val col = page("${l.title} · ${l.words.size} ta") { showLessons() }
         var row = LinearLayout(this)
         exercises.forEachIndexed { e, ex ->
             if (e % 2 == 0) {
@@ -270,6 +250,12 @@ class VocabActivity : Activity() {
             row.addView(t, cell(MATCH))
         }
         if (exercises.size % 2 == 1) row.addView(View(this), cell(1))
+        col.addView(tv("Barcha so'zlar (bosib eshiting)", 18f), lp(22))
+        for (w in l.words) {
+            val c = card("🔊 ${w.en}" to 17f, w.uz to 14f)
+            c.setOnClickListener { say(w.en) }
+            col.addView(c, lp(8))
+        }
         show(col)
     }
 

@@ -17,6 +17,7 @@ import android.os.Looper
 import android.os.SystemClock
 import android.view.View
 import kotlin.math.PI
+import kotlin.math.exp
 import kotlin.math.min
 import kotlin.math.sin
 import kotlin.random.Random
@@ -26,28 +27,32 @@ object Sfx {
     private const val RATE = 22050
     private val main = Handler(Looper.getMainLooper())
 
-    private val good by lazy { tone(listOf(784 to 90, 1047 to 90, 1319 to 180), false) }
-    private val bad by lazy { tone(listOf(220 to 160, 165 to 260), true) }
-    private val pop by lazy { tone(listOf(660 to 45, 990 to 45), false) }
-    private val win by lazy { tone(listOf(523 to 110, 659 to 110, 784 to 110, 1047 to 340), false) }
+    // Yumshoq, qo'ng'iroqchadek ovozlar: (chastota, boshlanish ms)
+    private val good by lazy { chime(listOf(523 to 0, 659 to 90, 784 to 180), 520, 0.22) }
+    private val bad by lazy { chime(listOf(392 to 0, 330 to 150), 450, 0.16) }
+    private val pop by lazy { chime(listOf(880 to 0), 70, 0.10) }
+    private val win by lazy { chime(listOf(523 to 0, 659 to 120, 784 to 240, 1047 to 360), 900, 0.18) }
 
     fun good() = play(good)
     fun bad() = play(bad)
     fun pop() = play(pop)
     fun win() = play(win)
 
-    private fun tone(notes: List<Pair<Int, Int>>, buzz: Boolean): ShortArray {
-        val out = ArrayList<Short>()
-        for ((hz, ms) in notes) {
-            val n = RATE * ms / 1000
-            for (i in 0 until n) {
-                var s = sin(2 * PI * hz * i / RATE)
-                if (buzz) s = 0.6 * s + 0.25 * sin(2 * PI * hz * 3 * i / RATE)
-                val fade = min(1.0, min(i, n - i) / 200.0)
-                out.add((s * fade * 12000).toInt().toShort())
+    /** Har bir nota ohista boshlanib, asta so'nadi */
+    private fun chime(notes: List<Pair<Int, Int>>, totalMs: Int, volume: Double): ShortArray {
+        val mix = DoubleArray(RATE * totalMs / 1000)
+        for ((hz, startMs) in notes) {
+            val from = RATE * startMs / 1000
+            val len = mix.size - from
+            for (i in 0 until len) {
+                val t = i.toDouble() / RATE
+                val attack = min(1.0, i / (RATE * 0.012))
+                val release = min(1.0, (len - i) / (RATE * 0.03))
+                val wave = sin(2 * PI * hz * t) + 0.15 * sin(4 * PI * hz * t)
+                mix[from + i] += wave * attack * release * exp(-t * 7)
             }
         }
-        return out.toShortArray()
+        return ShortArray(mix.size) { (mix[it] * volume * 32767).coerceIn(-32767.0, 32767.0).toInt().toShort() }
     }
 
     private fun play(data: ShortArray) {
