@@ -1,0 +1,12 @@
+#Receptionist: mehmonxonada
+Good morning. Can I help you, sir?|Xayrli tong. Sizga yordam bera olamanmi, janob?|Good morning. Yes, please. I’d like a room|Xayrli tong. Ha, iltimos. Menga xona kerak
+Ok, sir. What’s your name?|Xo‘p, janob. Ismingiz nima?|My name is John|Ismim John
+Ok. And what’s your last name?|Xo‘p. Familiyangiz nima?|My last name is Smith|Familiyam Smith
+How do you spell that?|U qanday yoziladi?|S-M-I-T-H|Harflab: S, M, I, T, H
+Ok, Mr. Smith. Where are you from?|Xo‘p, janob Smith. Qayerdansiz?|I’m from England|Men Angliyadanman
+And what’s your job?|Kasbingiz nima?|I’m a teacher|Men o‘qituvchiman
+Oh. And how old are you?|Yoshingiz nechada?|I’m twenty-five years old|Men yigirma besh yoshdaman
+Ok. Are you single or married?|Turmush qurganmisiz yoki yo‘qmi?|I’m single|Turmush qurmaganman
+All right. You live in London. What’s your address?|Demak, Londonda yashaysiz. Manzilingiz qanday?|My address is 10 King Street, London|Manzilim: London, King ko‘chasi, 10-uy
+And what’s your phone number?|Telefon raqamingiz-chi?|It’s 020 7946 0958|Raqamim 020 7946 0958
+Ok, done! Have a nice day|Bo‘ldi, tayyor! Kuningiz yaxshi o‘tsin|Thank you. You too!|Rahmat, sizga ham!

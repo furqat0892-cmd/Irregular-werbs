@@ -254,6 +254,14 @@ class VocabActivity : Activity() {
             row.addView(t, cell(MATCH))
         }
         if (shown.size % 2 == 1) row.addView(View(this), cell(1))
+        dialog(l)?.let { d ->
+            col.addView(tv("💬 Qo'shimcha dialog", 18f), lp(22))
+            col.addView(button("📖 ${d.title}\nO'qish va eshitish", "#7C3AED") { showDialog(l, d) }, lp(8))
+            dialogModes.forEachIndexed { m, (name, color) ->
+                val best = prefs.getInt("dlg_${l.id}_$m", -1)
+                col.addView(button("$name\n${if (best < 0) "▶" else "$best%"}", color) { playDialog(l, d, m, 0, 0) }, lp(8))
+            }
+        }
         col.addView(tv("Barcha so'zlar (bosib eshiting)", 18f), lp(22))
         for (w in l.words) {
             val c = card("🔊 ${w.en}" to 17f, w.uz to 14f)
@@ -262,6 +270,155 @@ class VocabActivity : Activity() {
         }
         show(col)
     }
+
+    // ---------- Dialog ----------
+
+    private class Line(val q: String, val qUz: String, val a: String, val aUz: String)
+    private class Dialog(val title: String, val lines: List<Line>)
+
+    private val dialogModes = listOf(
+        "🎯 Javobni tanlang" to "#0284C7", "🛎️ Savolni tanlang (siz receptionistsiz)" to "#059669",
+        "🧩 Javobni yig'ing" to "#D97706", "🎤 Gapirib javob bering" to "#DC2626"
+    )
+
+    /** assets/dialog/darsNN.txt bo'lsa, o'sha darsga dialog qo'shiladi */
+    private fun dialog(l: Lesson): Dialog? {
+        if ("${l.id}.txt" !in (assets.list("dialog") ?: emptyArray())) return null
+        val rows = assets.open("dialog/${l.id}.txt").bufferedReader().readLines()
+        val lines = rows.mapNotNull {
+            val p = it.split("|")
+            if (p.size < 4) null else Line(p[0], p[1], p[2], p[3])
+        }
+        return Dialog(rows.first().removePrefix("#"), lines)
+    }
+
+    /** Telefon raqami bittalab o'qilsin */
+    private fun spoken(s: String) =
+        s.replace(Regex("\\d{3,}")) { it.value.toList().joinToString(" ") }
+
+    private fun bubble(col: LinearLayout, text: String, uz: String, mine: Boolean) {
+        val c = card((if (mine) "🧑 " else "🛎️ ") + text to 17f, uz to 13f)
+        if (mine) c.background = shape(Color.parseColor("#DCFCE7"), Color.parseColor("#86EFAC"))
+        c.setOnClickListener { say(spoken(text)) }
+        val p = lp(8)
+        if (mine) p.leftMargin = dp(32) else p.rightMargin = dp(32)
+        col.addView(c, p)
+    }
+
+    private fun showDialog(l: Lesson, d: Dialog) {
+        val col = page(d.title) { showPart(l, 0) }
+        col.addView(button("🔊 Hammasini eshitish", "#0284C7") {
+            d.lines.flatMap { listOf(it.q, it.a) }.forEachIndexed { i, s ->
+                tts?.speak(spoken(s), if (i == 0) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD, null, "d$i")
+            }
+        }, lp())
+        for (x in d.lines) {
+            bubble(col, x.q, x.qUz, false)
+            bubble(col, x.a, x.aUz, true)
+        }
+        show(col)
+    }
+
+    /** 0: javobni tanlash, 1: savolni tanlash, 2: javobni yig'ish, 3: gapirish */
+    private fun playDialog(l: Lesson, d: Dialog, mode: Int, i: Int, right: Int) {
+        if (i == d.lines.size) {
+            val pct = right * 100 / d.lines.size
+            val key = "dlg_${l.id}_$mode"
+            if (pct > prefs.getInt(key, -1)) prefs.edit().putInt(key, pct).apply()
+            val col = page(d.title) { showPart(l, 0) }
+            col.addView(tv(if (pct >= 80) "🏆" else "💪", 80f, ink, true, true), lp(30))
+            col.addView(tv("$pct%", 40f, ink, true, true), lp(8))
+            col.addView(button("Davom etish", "#7C3AED") { showPart(l, 0) }, lp(28))
+            col.addView(button("🔁 Yana bir marta", "#64748B") { playDialog(l, d, mode, 0, 0) }, lp(10))
+            show(col, pct >= 80)
+            if (pct >= 50) Sfx.win()
+            return
+        }
+        val x = d.lines[i]
+        val col = page("Dialog  ${i + 1}/${d.lines.size}") { showPart(l, 0) }
+        val answer = vertical()
+        var done = false
+        var missed = false
+
+        fun finish(ok: Boolean) {
+            if (done) return
+            done = true
+            val good = ok && !missed
+            val text = if (mode == 1) x.q else x.a
+            feedback(ok, spoken(text))
+            if (mode == 1) bubble(answer, x.q, x.qUz, false) else bubble(answer, x.a, x.aUz, true)
+            answer.addView(button("Davom etish →", if (good) "#15803D" else "#7C3AED") {
+                playDialog(l, d, mode, i + 1, right + if (good) 1 else 0)
+            }, lp(10))
+            val scroll = col.parent as ScrollView
+            scroll.post { scroll.fullScroll(View.FOCUS_DOWN) }
+        }
+
+        fun choose(options: List<String>, correct: String) {
+            for (o in options.shuffled()) {
+                col.addView(option(o) { t ->
+                    if (!done) {
+                        if (o == correct) {
+                            t.background = shape(Color.parseColor("#86EFAC"))
+                            finish(true)
+                        } else {
+                            missed = true
+                            t.background = shape(Color.parseColor("#FFC9CC"))
+                            t.shake()
+                            Sfx.bad()
+                        }
+                    }
+                }, lp(10))
+            }
+        }
+
+        val others = d.lines.filter { it !== x }.shuffled().take(2)
+        if (mode == 1) {
+            bubble(col, x.a, x.aUz, true)
+            col.addView(tv("Bu javobga qaysi savol berilgan?", 15f, muted), lp(14))
+            choose(others.map { it.q } + x.q, x.q)
+        } else {
+            bubble(col, x.q, x.qUz, false)
+            when (mode) {
+                0 -> {
+                    col.addView(tv("Qanday javob berasiz?", 15f, muted), lp(14))
+                    choose(others.map { it.a } + x.a, x.a)
+                }
+                2 -> {
+                    col.addView(tv("Javobni yig'ing: ${x.aUz}", 15f, muted), lp(14))
+                    assemble(col, x.a) { finish(it) }
+                }
+                else -> {
+                    col.addView(tv("Ayting: ${x.aUz}", 15f, muted), lp(14))
+                    col.addView(button("🎤 Javob berish", "#DC2626") {
+                        onHeard = { heard ->
+                            toast("Eshitildi: $heard")
+                            if (Speech.score(numbers(x.a), numbers(heard)) >= 40) finish(true) else {
+                                missed = true
+                                Sfx.bad()
+                            }
+                        }
+                        Speech.target = x.a
+                        listen()
+                    }, lp(10))
+                    col.addView(button("💡 Namunani eshitish", "#0284C7") {
+                        missed = true
+                        say(spoken(x.a))
+                    }, lp(10))
+                    col.addView(button("O'tkazib yuborish", "#64748B") {
+                        missed = true
+                        finish(true)
+                    }, lp(10))
+                }
+            }
+            later(300) { say(spoken(x.q)) }
+        }
+        col.addView(answer, lp(8))
+        show(col)
+    }
+
+    private fun numbers(s: String) =
+        s.lowercase().replace("twenty-five", "25").replace("twenty five", "25").replace("ten ", "10 ")
 
     private fun start(l: Lesson, p: Int, e: Int) {
         val words = parts(l)[p]
