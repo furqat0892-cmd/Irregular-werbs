@@ -64,6 +64,17 @@ class StoryActivity : Activity() {
             "immediately" to "imiidiotli · darhol", "throws" to "θrouz · otadi",
             "outta" to "auta · out of", "upset" to "apset · xafa", "I'm full" to "aym ful · to'ydim",
             "at last" to "et last · nihoyat"
+        )),
+        Story("😈 Evil English Teacher", "evil.txt", "evil.m4a", "test_evil", listOf(
+            "evil" to "iivl · juda yomon, yovuz", "as well as" to "ez vel ez · shuningdek",
+            "as soon as" to "ez suun ez · ...shi bilanoq", "go ahead" to "gou ehed · qani, boshla",
+            "in other words" to "in aðer vərdz · boshqacha aytganda", "hard" to "haard · qattiq",
+            "miserable" to "mizerebl · g'amgin, baxtsiz", "hate" to "heyt · yomon ko'rmoq",
+            "cell phone" to "sel foun · qo'l telefoni", "dials" to "dayelz · raqam teradi",
+            "I'll be right there" to "ayl bi rayt ðer · hozir yetib boraman", "speeds" to "spiidz · tez haydaydi",
+            "bursts" to "børsts · otilib kiradi", "bastard" to "basterd · ablah (qo'pol so'kish)",
+            "beaten" to "biitn · yengilgan", "It's up to you" to "its ap tu yu · o'zing bilasan",
+            "cheer" to "chiir · xursandlikdan qichqirmoq"
         ))
     )
     private var story = stories[0]

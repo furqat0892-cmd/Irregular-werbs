@@ -1,0 +1,46 @@
+0|2800|Evil English Teacher|Yovuz ingliz tili o‘qituvchisi
+3400|5400|There's an evil English teacher.|Bir yovuz ingliz tili o‘qituvchisi bor.
+6150|8700|He's a very bad teacher.|U juda yomon o‘qituvchi.
+8950|10650|He comes into his class.|U sinfiga kirib keladi.
+10750|14450|The students're sitting at their desks, / waiting for him.|O‘quvchilar partalarida uni kutib o‘tirishibdi.
+15100|16950|The teacher says to the class,|O‘qituvchi sinfga aytadi:
+17350|22450|"Everyday, / we'll study English grammar.|«Har kuni ingliz tili grammatikasini o‘rganamiz.
+22700|26700|If you make a mistake, / I'll hit you with a stick."|Xato qilsang, tayoq bilan uraman».
+27100|30400|Then the teacher opens his textbook.|Keyin o‘qituvchi darsligini ochadi.
+30750|36300|He says, "Today we'll learn / the Past Perfect Progressive verb tense,|U aytadi: «Bugun Past Perfect Progressive zamonini o‘rganamiz,
+36800|40350|as well as the Future Conditional."|shuningdek Future Conditional'ni ham».
+41300|46300|He points to a girl and says, / "What's the Past Perfect Progressive?"|U bir qizni ko‘rsatib: «Past Perfect Progressive nima?» deydi.
+46800|53400|The girl's very nervous, / she says, "I don't know."|Qiz juda hayajonda: «Bilmayman», deydi.
+53550|60600|As soon as she finishes speaking, / the evil teacher jumps across the room / with a large stick / and hits her on the head.|U gapini tugatishi bilan yovuz o‘qituvchi katta tayoq bilan xonaning narigi tomoniga sakrab, uning boshiga uradi.
+61200|64750|The girl cries.|Qiz yig‘laydi.
+64950|68000|The other students are very scared.|Boshqa o‘quvchilar juda qo‘rqib ketishadi.
+68450|71900|The teacher points to a boy and says,|O‘qituvchi bir bolani ko‘rsatib aytadi:
+72100|74900|"What is the Future Conditional?"|«Future Conditional nima?»
+75400|77250|The boy says nothing.|Bola hech narsa demaydi.
+77950|79150|The teacher says,|O‘qituvchi aytadi:
+79350|82750|"Go ahead / -- answer! Now!"|«Qani, javob ber! Hoziroq!»
+83250|88350|The boy says, / "But, but.. we haven't learned it yet."|Bola: «Lekin... biz buni hali o‘rganmaganmiz», deydi.
+88950|93950|The evil teacher says, / "In other words, you don't know it!"|Yovuz o‘qituvchi: «Boshqacha aytganda, bilmaysan!» deydi.
+94300|98900|He jumps across the room / and hits the boy hard on the head.|U xona bo‘ylab sakrab, bolaning boshiga qattiq uradi.
+99650|102850|The boy cries.|Bola yig‘laydi.
+103050|107550|All the students are scared and miserable.|Barcha o‘quvchilar qo‘rquvda va g‘amgin.
+107750|110150|They hate the evil teacher.|Ular yovuz o‘qituvchini yomon ko‘rishadi.
+110850|112850|But they're lucky.|Lekin ularning omadi bor.
+113100|115950|One student has a cell phone.|Bir o‘quvchida qo‘l telefoni bor.
+116600|120750|She secretly dials the number of her friend, AJ.|U yashirincha do‘sti AJ'ning raqamini teradi.
+121150|124150|AJ answers the phone, "Hello."|AJ telefonni ko‘taradi: «Allo».
+124950|127100|The student whispers,|O‘quvchi shivirlaydi:
+127350|133700|"This is Kaori. / Help us AJ, please help us. / An evil English teacher is beating us."|«Bu Kaori. Yordam ber, AJ, iltimos. Yovuz ingliz tili o‘qituvchisi bizni uryapti».
+134850|138650|AJ says, / "Don't worry, I'll be right there."|AJ: «Xavotir olma, hozir yetib boraman», deydi.
+139350|143700|AJ jumps on his motorcycle / and speeds to the school.|AJ mototsikliga minib, maktabga yeldek uchadi.
+143900|149800|He runs through the front door, / down the hall, / and bursts into the class.|U asosiy eshikdan yugurib kirib, yo‘lak bo‘ylab o‘tib, sinfga otilib kiradi.
+150350|155650|He says to the evil teacher, / "Stop hitting these students, you bastard!"|U yovuz o‘qituvchiga: «O‘quvchilarni urishni bas qil, ablah!» deydi.
+156350|158450|Then he runs across the room.|Keyin xona bo‘ylab yuguradi.
+158650|162500|He picks up a desk / and hits the evil teacher with it.|Partani ko‘tarib, u bilan yovuz o‘qituvchini uradi.
+163000|165650|The evil teacher falls to the floor.|Yovuz o‘qituvchi polga qulaydi.
+165900|167350|He is beaten.|U yengildi.
+167750|170750|AJ looks at Kaori and says,|AJ Kaoriga qarab aytadi:
+170950|172600|"What do you want me to do with him?"|«Uni nima qilishimni xohlaysan?»
+172850|177250|Kaori says, / "It's up to you. You decide."|Kaori: «O‘zing bilasan. Sen hal qil», deydi.
+177950|187750|AJ throws the evil teacher out the window and says, / "No more evil grammar study. / You are free!"|AJ yovuz o‘qituvchini derazadan uloqtirib: «Endi yovuz grammatika darsi yo‘q. Siz ozodsiz!» deydi.
+187850|193600|The students cheer "Yeah"! / Everyone is very happy.|O‘quvchilar «Yeah!» deb qichqirishadi. Hamma juda xursand.
