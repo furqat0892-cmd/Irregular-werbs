@@ -2,12 +2,14 @@ package uz.irregular.verbs
 
 import android.Manifest
 import android.app.Activity
+import android.app.Dialog
 import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
 import android.content.pm.PackageManager
 import android.graphics.Color
 import android.graphics.Typeface
+import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
 import android.media.MediaPlayer
 import android.media.MediaRecorder
@@ -18,9 +20,16 @@ import android.os.Handler
 import android.os.Looper
 import android.speech.RecognizerIntent
 import android.speech.tts.TextToSpeech
+import android.text.SpannableString
+import android.text.Spanned
+import android.text.TextPaint
+import android.text.method.LinkMovementMethod
+import android.text.style.BackgroundColorSpan
+import android.text.style.ClickableSpan
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
+import android.view.Window
 import android.view.WindowManager
 import android.widget.FrameLayout
 import android.widget.LinearLayout
@@ -367,6 +376,7 @@ class StoryActivity : Activity() {
             c.pressable()
             col.addView(c, lp(12))
         }
+        col.addView(button("⭐ Yodlayotgan so'zlarim (${marked("words_learn").size})", "#EA580C") { showMyWords() }, lp(12))
         val tips = card("✨ Chiroyli o'qish sirlari", 16f).first
         tips.addView(tv("• / belgisida nafas oling\n• Nuqtada ovozni pasaytiring\n• ! va qo'shtirnoq ichini his bilan o'qing\n• Shoshilmang: sekin va aniq o'qing", 14f, ink, false), lp(8))
         col.addView(tips, lp(16))
@@ -436,7 +446,8 @@ class StoryActivity : Activity() {
     private fun showShadow() {
         val col = page("Soya usuli") { showMenu() }
         speedRow(col)
-        val texts = mutableListOf<TextView>()
+        val texts = mutableListOf<View>()
+        val sentences = mutableListOf<Pair<TextView, String>>()
         var from = 0
         lateinit var scroller: ScrollView
         var current = -1
@@ -457,18 +468,136 @@ class StoryActivity : Activity() {
                 if (now >= from) light(now)
             }, { window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON) })
         }
+        fun tapWord(word: String) {
+            val playing = player?.isPlaying == true
+            val at = current
+            stopAll()
+            wordCard(word) {
+                for ((t, en) in sentences) paintWords(t, en) { tapWord(it) }
+                if (playing && at >= 0) start(at)
+            }
+        }
         col.addView(button("▶ Boshidan o'qish", "#0284C7") { start(0) }, lp(12))
         col.addView(button("⏸ To'xtatish", "#64748B") { stopAll() }, lp(8))
-        col.addView(tv("Istalgan gapni bosib, o'sha joydan boshlang", 13f, muted, false), lp(10))
+        col.addView(tv("▶ — shu gapdan o'qiydi. Istalgan so'zni bossangiz, ma'nosi chiqadi", 13f, muted, false), lp(10))
         lines.forEachIndexed { k, l ->
+            val row = LinearLayout(this)
+            row.background = shape(Color.WHITE, soft)
+            row.setPadding(dp(6), dp(6), dp(12), dp(6))
+            val go = tv("▶", 16f, Color.parseColor("#0284C7"))
+            go.setPadding(dp(8), dp(6), dp(12), dp(6))
+            go.setOnClickListener { start(k) }
+            row.addView(go)
             val t = tv(l.en, 17f)
-            t.background = shape(Color.WHITE, soft)
-            t.setPadding(dp(14), dp(12), dp(14), dp(12))
-            t.setOnClickListener { start(k) }
-            texts.add(t)
-            col.addView(t, lp(8))
+            t.setPadding(0, dp(6), 0, dp(6))
+            t.movementMethod = LinkMovementMethod.getInstance()
+            t.highlightColor = Color.TRANSPARENT
+            sentences.add(t to l.en)
+            paintWords(t, l.en) { word -> tapWord(word) }
+            row.addView(t, LinearLayout.LayoutParams(0, WRAP, 1f))
+            row.setOnClickListener { start(k) }
+            texts.add(row)
+            col.addView(row, lp(8))
         }
         scroller = show(col)
+    }
+
+    // ---------- Bosiladigan so'zlar ----------
+
+    private val wordPattern = Regex("[A-Za-z0-9$]+(?:['’-][A-Za-z]+)*")
+
+    /** so'z -> (o'qilishi, o'zbekcha) */
+    private val glossary: Map<String, Pair<String, String>> by lazy {
+        assets.open("glossary.txt").bufferedReader().readLines().mapNotNull {
+            val p = it.split("|")
+            if (p.size < 3) null else p[0] to (p[1] to p[2])
+        }.toMap()
+    }
+
+    private fun marked(set: String): Set<String> = prefs.getStringSet(set, null) ?: emptySet()
+
+    private fun mark(word: String, learn: Boolean) {
+        val toLearn = HashSet(marked("words_learn"))
+        val known = HashSet(marked("words_know"))
+        toLearn.remove(word)
+        known.remove(word)
+        if (learn) toLearn.add(word) else known.add(word)
+        prefs.edit().putStringSet("words_learn", toLearn).putStringSet("words_know", known).apply()
+    }
+
+    /** Har bir so'zni bosiladigan qiladi: o'rganilayotgani sariq, bilingani yashil */
+    private fun paintWords(t: TextView, text: String, tap: (String) -> Unit) {
+        val toLearn = marked("words_learn")
+        val known = marked("words_know")
+        val span = SpannableString(text)
+        for (m in wordPattern.findAll(text)) {
+            val word = m.value.lowercase().replace('’', '\'')
+            val from = m.range.first
+            val to = m.range.last + 1
+            span.setSpan(object : ClickableSpan() {
+                override fun onClick(widget: View) = tap(word)
+                override fun updateDrawState(ds: TextPaint) {
+                    ds.color = if (word in known) Color.parseColor("#047857") else ink
+                    ds.isUnderlineText = false
+                }
+            }, from, to, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            if (word in toLearn) span.setSpan(BackgroundColorSpan(Color.parseColor("#FDBA74")), from, to, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        }
+        t.text = span
+    }
+
+    private fun say(word: String) {
+        tts?.speak(word, TextToSpeech.QUEUE_FLUSH, null, "w")
+    }
+
+    private fun wordCard(word: String, closed: () -> Unit) {
+        val info = glossary[word]
+        val dialog = Dialog(this)
+        dialog.requestWindowFeature(Window.FEATURE_NO_TITLE)
+        val box = vertical()
+        box.background = shape(Color.WHITE, soft)
+        box.setPadding(dp(20), dp(18), dp(20), dp(18))
+        val head = tv("🔊 $word", 26f)
+        head.gravity = Gravity.CENTER
+        head.setOnClickListener { say(word) }
+        box.addView(head, lp())
+        if (info != null) {
+            val read = tv("[${info.first}]", 15f, muted, false)
+            read.gravity = Gravity.CENTER
+            box.addView(read, lp(4))
+            val uz = tv(info.second, 19f, Color.parseColor("#0A7BF5"))
+            uz.gravity = Gravity.CENTER
+            box.addView(uz, lp(10))
+        }
+        val row = LinearLayout(this)
+        val a = LinearLayout.LayoutParams(0, WRAP, 1f)
+        a.rightMargin = dp(5)
+        val b = LinearLayout.LayoutParams(0, WRAP, 1f)
+        b.leftMargin = dp(5)
+        row.addView(button("✅ Bilaman", "#059669") { mark(word, false); dialog.dismiss() }, a)
+        row.addView(button("⭐ O'rganaman", "#D97706") { mark(word, true); dialog.dismiss() }, b)
+        box.addView(row, lp(16))
+        dialog.setContentView(box)
+        dialog.window?.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+        dialog.setOnDismissListener { closed() }
+        dialog.show()
+        dialog.window?.setLayout((resources.displayMetrics.widthPixels * 0.9f).toInt(), WRAP)
+        say(word)
+    }
+
+    private fun showMyWords() {
+        val col = page("Yodlayotgan so'zlarim") { showMenu() }
+        val list = marked("words_learn").sorted()
+        col.addView(tv(if (list.isEmpty()) "Hozircha bo'sh. «Birga o'qish»da so'zni bosib, ⭐ O'rganaman ni tanlang."
+            else "So'zni bosing: eshitasiz. «Bilaman» desangiz ro'yxatdan chiqadi.", 14f, muted, false), lp())
+        for (word in list) {
+            val c = card("🔊 $word", 20f).first
+            glossary[word]?.let { c.addView(tv("${it.first} · ${it.second}", 15f, Color.parseColor("#0A7BF5")), lp(4)) }
+            c.setOnClickListener { wordCard(word) { showMyWords() } }
+            c.pressable()
+            col.addView(c, lp(8))
+        }
+        show(col)
     }
 
     // ---------- Talaffuz testi va to'liq o'qish ----------
